@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-12",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,48 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-11-05",
+      "date": "2026-12-11",
+      "text": "On Friday, Dec. 11, the Supreme Court announced that it will review the Trump administration's practice of installing top federal prosecutors in U.S. attorney's offices without Senate confirmation. The justices will hear a pair of cases from Nevada and New York, including one brought by New York Attorney General Letitia James, in which lower courts found the administration violated federal law governing vacancies in positions that generally require Senate confirmation. The Trump administration asked the court to review those rulings, saying they threaten to \"inject mass confusion\" into thousands of ordinary cases. Arguments are expected in the spring, with a decision likely by late June or early July. The announcement follows a Dec. 9 ruling that the prosecutor running the U.S. attorney's office in Rhode Island was serving unlawfully (see 2026-12-09-07).",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+          "outlet": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-04",
+      "date": "2026-12-11",
+      "text": "On Friday, Dec. 11, a divided three-judge panel of the U.S. Court of Appeals for the District of Columbia Circuit ruled 2-1 that the Pentagon cannot punish Sen. Mark Kelly, D-Ariz., a retired Navy captain, over a video he made with other Democratic lawmakers urging service members to refuse illegal orders. The panel upheld a lower court order blocking Defense Secretary Pete Hegseth from carrying out the punishment, which included a letter of censure and a review of Kelly's retired rank and pay, while Kelly's lawsuit proceeds (see 2026-02-12-02). The majority found that Kelly's statements were protected by the First Amendment and called the government's position \"legally and factually unsupportable\"; Judge Karen L. Henderson dissented, writing that the case \"is about power, not rights.\" Kelly called the decision \"a victory for the Constitution and for the First Amendment rights of millions of retired servicemembers.\" Hegseth posted on X, \"Of course we will appeal. See you at the Supreme Court. Sedition is sedition,\" and a Justice Department spokesperson said the department \"strongly disagrees\" with the ruling.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://www.reuters.com/world/us-court-blocks-punishment-senator-mark-kelly-over-troop-remarks-2026-12-11/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-03",
       "date": "2026-12-11",

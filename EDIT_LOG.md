@@ -19090,3 +19090,10 @@ James approved both (pt237u). Added:
 - `2026-12-11-01`: Senate Appropriations Democrats (Murray, Reed, Merkley, Van Hollen) open an investigation into the use of at least $300 million from TikTok's children's privacy settlement for Trump's D.C. projects; White House says DOJ vetted and found it legal. Follow-up to `2026-12-06-03` and `2026-12-09-22`. Sources: NYT, Reuters, AP. Heading Corruption; tag Conflict of interest.
 - `2026-12-11-02`: AP: Trump hosting the G20 at Trump National Doral next week; White House says the club is hosting at cost and the event doesn't violate the emoluments clauses; Tillis calls it "bad optics." Source: AP. Heading Corruption; tag Conflict of interest.
 Sources stored as {url, outlet} objects. No photos.
+
+## 2026-12-12 ~1:20 PM ET
+
+James approved #2 and #5 only (pt241u); #1, #3, #4 and #6 not added. Added:
+- `2026-12-11-04`: D.C. Circuit rules 2-1 that the Pentagon cannot punish Sen. Mark Kelly over the video urging troops to refuse illegal orders; Hegseth says he will appeal. Follow-up to `2026-02-12-02`. Sources: AP, NYT, Reuters, Washington Post. Heading Abuse of Power; tag Authoritarian overreach.
+- `2026-12-11-05`: Supreme Court agrees to review the administration's installation of U.S. attorneys without Senate confirmation (Nevada and New York cases). References `2026-12-09-07`. Source: NYT. Heading Abuse of Power; tag Authoritarian overreach.
+meta.lastUpdated set to 2026-12-12. No photos. CNAME and Pages settings untouched.
