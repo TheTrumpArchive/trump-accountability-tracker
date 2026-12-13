@@ -96,6 +96,21 @@
   },
   "entries": [
     {
+      "id": "2026-12-12-01",
+      "date": "2026-12-12",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach",
+        "Conflict of interest"
+      ],
+      "text": "A stopgap funding bill passed by the Republican-led Congress (House Dec. 9, Senate Dec. 11) and signed by Trump on Dec. 12, 2026, includes a provision making the Register of Copyrights a presidential appointee subject to Senate confirmation. This shifts the U.S. Copyright Office out from under the Librarian of Congress and into greater executive-branch control. Concerns center on potential influence favoring AI companies, as the current Register (Shira Perlmutter) previously issued a report questioning whether some AI training on copyrighted works constitutes fair use, and the administration had earlier attempted to remove her. Sources: Reuters, The Hill, New York Times.",
+      "sources": [
+        "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
+        "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+        "https://www.staradvertiser.com/2026/12/12/breaking-news/congress-gives-trump-power-over-copyright-office-stoking-ai-fears/"
+      ]
+    },
+    {
       "id": "2026-12-11-08",
       "date": "2026-12-11",
       "heading": "Government Dysfunction",
