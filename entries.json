@@ -96,6 +96,22 @@
   },
   "entries": [
     {
+      "id": "2026-12-11-08",
+      "date": "2026-12-11",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction",
+        "Health and science"
+      ],
+      "text": "On December 11, 2026, Maryland Governor Wes Moore declared a state of emergency in response to AI-driven cyberattacks that forced the state to take its unemployment insurance system (BEACON) offline. Maryland is the first state to issue such a declaration amid attacks affecting unemployment or benefits systems in at least a dozen to 17+ states. The order mobilizes Maryland National Guard cybersecurity specialists and allows rapid regulatory and resource responses. Federal investigation underway by the U.S. Department of Labor. Sources: Reuters, Associated Press, The Hill, Baltimore Sun.",
+      "sources": [
+        "https://www.reuters.com/legal/litigation/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-2026-12-11/",
+        "https://apnews.com/article/eeuu-desempleo-ciberataques-inteligencia-artificial-3782e6bffa468974729d14046ec30393",
+        "https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
+        "https://www.baltimoresun.com/2026/12/11/maryland-umemployment-state-of-emergency-wes-moore/"
+      ]
+    },
+    {
       "id": "2026-12-13-01",
       "date": "2026-12-13",
       "heading": "Government Dysfunction",
