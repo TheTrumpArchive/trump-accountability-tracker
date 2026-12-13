@@ -96,6 +96,22 @@
   },
   "entries": [
     {
+      "id": "2026-12-11-10",
+      "date": "2026-12-11",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction",
+        "Health and science"
+      ],
+      "text": "The Associated Press and others report that a Department of Homeland Security Office of Inspector General report found CISA failed to fully test cybersecurity tools under its Continuous Diagnostics and Mitigation (CDM) program before deploying them to 96 federal agencies. This potentially left critical systems vulnerable. The independent testing agreement lapsed in July 2025 due in part to delays from then-DHS Secretary Kristi Noem\u2019s policy of personally reviewing contracts over $100,000. The program spent nearly $3.9 billion through 2025. CISA has agreed with the IG\u2019s recommendations. CISA has operated without a Senate-confirmed director throughout the Trump administration\u2019s second term. Sources: Associated Press, The Washington Post, DHS OIG report.",
+      "sources": [
+        "https://abcnews.com/US/wireStory/cisa-failed-fully-test-cybersecurity-tools-inspector-general-138860796",
+        "https://www.washingtonpost.com/politics/2026/12/11/cybersecurity-cisa-inspector-general-dhs-noem/559ce32c-f5b0-11f1-86fa-1c77a3d526b5_story.html",
+        "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+        "https://www.oig.dhs.gov"
+      ]
+    },
+    {
       "id": "2026-12-11-09",
       "date": "2026-12-11",
       "heading": "Corruption",
