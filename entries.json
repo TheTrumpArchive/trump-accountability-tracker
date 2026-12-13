@@ -96,22 +96,23 @@
   },
   "entries": [
     {
-      "id": "2026-12-10-01",
+      "id": "2026-12-10-02",
       "date": "2026-12-10",
-      "text": "NBC News reported that a foreign adversary recently hacked two internal networks used by U.S. Cyber Command. Sources said the attackers may have used a modified AI tool and that China-linked hackers are suspected. The extent of any damage or data access remains unclear. In early 2025, Defense Secretary Pete Hegseth ordered Cyber Command to stand down from offensive cyber and information operations planning against Russia, a move reported by The Record, The Washington Post, and AP News amid efforts to improve relations with Moscow.",
-      "heading": "National Security and Cybersecurity",
+      "text": "On December 10, 2026, Israel’s Knesset voted 58-50 to install former military chief Gadi Eisenkot as prime minister, ousting Benjamin Netanyahu after nearly four years of his latest tenure. Netanyahu, Israel’s longest-serving prime minister and a longtime close ally of Donald Trump, moves to the opposition. President Trump had previously praised Eisenkot and the two spoke after the vote. This marks another Trump-backed foreign leader removed from power.",
+      "heading": "War, National Security, and Foreign Policy",
       "tags": [
-        "Cybersecurity",
-        "National Security",
-        "Hegseth",
-        "Russia",
-        "China"
+        "Israel",
+        "Netanyahu",
+        "Foreign Policy",
+        "Trump Allies"
       ],
       "sources": [
-        "NBC News via Reuters",
-        "The Record",
-        "Washington Post",
-        "AP News"
+        "PBS News",
+        "Al Jazeera",
+        "Axios",
+        "BBC",
+        "The Guardian",
+        "Times of Israel"
       ]
     },
     {
