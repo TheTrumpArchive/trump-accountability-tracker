@@ -96,6 +96,30 @@
   },
   "entries": [
     {
+      "id": "2026-12-10-10",
+      "date": "2026-12-10",
+      "text": "On December 10, the U.S. Air Force restricted access to Platform One, its flagship software delivery platform, after the national-security AI firm American Intelligence discovered Chinese-made code in 22 Iron Bank hardened container images. Those images depended on code published by Alibaba, Tencent, Huawei, and Baidu (firms on the Pentagon’s list of Chinese military companies); at least one also used Russian Yandex code, and others contained actively exploited vulnerabilities. American Intelligence had alerted the military around November, warning that a malicious update from those companies could reach Pentagon systems undetected by standard vulnerability scans. This is the second major Air Force IT lockdown in two months, following a reported breach of the Cloud One cloud platform that hosts Platform One. The same day, Microsoft released an emergency out-of-band patch for a critical flaw in its Internet Information Services (IIS) web-server software (CVE-2026-105519) that was under active attack—the second such IIS flaw disclosed that week—urging immediate installation on internet-facing and business-critical servers. The incidents add to a continuing series of cyber intrusions and supply-chain concerns affecting U.S. military and government systems.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat",
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.airforcetimes.com/news/your-air-force/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+          "outlet": "Air Force Times"
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-02",
       "date": "2026-12-10",
       "text": "On December 10, 2026, Israel’s Knesset voted 58-50 to install former military chief Gadi Eisenkot as prime minister, ousting Benjamin Netanyahu after nearly four years of his latest tenure. Netanyahu, Israel’s longest-serving prime minister and a longtime close ally of Donald Trump, moves to the opposition. President Trump had previously praised Eisenkot and the two spoke after the vote. This marks another Trump-backed foreign leader removed from power.",
