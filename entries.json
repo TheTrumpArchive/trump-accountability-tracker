@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-13",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,25 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-10-01",
+      "date": "2026-12-10",
+      "text": "NBC News reported that a foreign adversary recently hacked two internal networks used by U.S. Cyber Command. Sources said the attackers may have used a modified AI tool and that China-linked hackers are suspected. The extent of any damage or data access remains unclear. In early 2025, Defense Secretary Pete Hegseth ordered Cyber Command to stand down from offensive cyber and information operations planning against Russia, a move reported by The Record, The Washington Post, and AP News amid efforts to improve relations with Moscow.",
+      "heading": "National Security and Cybersecurity",
+      "tags": [
+        "Cybersecurity",
+        "National Security",
+        "Hegseth",
+        "Russia",
+        "China"
+      ],
+      "sources": [
+        "NBC News via Reuters",
+        "The Record",
+        "Washington Post",
+        "AP News"
+      ]
+    },
     {
       "id": "2026-12-11-05",
       "date": "2026-12-11",
