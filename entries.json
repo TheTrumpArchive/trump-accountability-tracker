@@ -96,6 +96,21 @@
   },
   "entries": [
     {
+      "id": "2026-12-11-09",
+      "date": "2026-12-11",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest",
+        "Authoritarian overreach"
+      ],
+      "text": "The Washington Sun and others report that FBI agents arrested Joseph (Joe) Rittenhouse, a Trump political appointee and senior adviser in the State Department\u2019s Bureau of Consular Affairs (whose work included revoking visas), and charged him with theft of government property. Prosecutors allege he stole records and information from the Consular Consolidated Database, which holds visa and passport applicant data, around December 2025. He was released after arrest and is scheduled to appear in federal court in Philadelphia. Sources: The Washington Sun, The Washington Post, New York Post.",
+      "sources": [
+        "https://www.washingtonsun.com/legal/official-revokes-visas-database",
+        "https://ground.news/article/ex-state-dept-official-charged-with-stealing-from-governments-visa-and-passport-database",
+        "https://www.rawstory.com/state-department-2678706860/"
+      ]
+    },
+    {
       "id": "2026-12-12-01",
       "date": "2026-12-12",
       "heading": "Abuse of Power",
