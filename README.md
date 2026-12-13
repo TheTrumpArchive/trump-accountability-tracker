@@ -1,8 +1,8 @@
 # The Trump Accountability Tracker
 
-A project by James Hunt, started January 17, 2025: a dated, searchable archive of the second Trump administration's record.
+A project by a concerned educator, started January 17, 2025: a dated, searchable archive of the second Trump administration's record.
 
-**Live site:** https://jimhunt81.github.io/trump-accountability-tracker/
+**Live site:** https://thetrumparchives.com/
 
 It's a plain static site (HTML, CSS and vanilla JavaScript) with no build step. GitHub Pages serves it straight from the `main` branch.
 
