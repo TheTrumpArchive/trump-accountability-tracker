@@ -96,6 +96,23 @@
   },
   "entries": [
     {
+      "id": "2026-12-11-07",
+      "date": "2026-12-11",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy",
+        "Health and science"
+      ],
+      "text": "House and Senate Agriculture Committee leaders reached a bipartisan deal on a new five-year farm bill that delays for two years the state cost-sharing requirements for SNAP benefits enacted in the 2025 One Big Beautiful Bill Act. The cost-shift, previously set for fiscal year 2028, is postponed until FY 2030. The House passed the bill on December 11, 2026 (376-43). Separately, the Trump administration offered states an optional six-month delay in enforcing new Medicaid work requirements (until July 2027). House Freedom Caucus members criticized the SNAP delay as undoing a key OBBBA provision. Sources: Reuters, The Washington Post, The Hill, POLITICO, NBC News.",
+      "sources": [
+        "https://www.reuters.com/legal/government/us-farm-bill-includes-delay-costly-food-aid-provision-win-democrats-2026-12-07/",
+        "https://www.washingtonpost.com/politics/2026/12/11/house-passes-farm-aid-bill-delay-federal-snap-cuts/",
+        "https://thehill.com/policy/energy-environment/6264541-senate-thune-government-funding-farm-bill-snap-ndaa/",
+        "https://www.nbcnews.com/politics/congress/republicans-agree-delay-snap-medicaid-cuts-trumps-big-beautiful-bill-rcna613960",
+        "https://www.politico.com/news/2026/12/11/medicaid-work-rules-pause-brings-states-relief-and-more-chaos-01205435"
+      ]
+    },
+    {
       "id": "2026-12-11-06",
       "date": "2026-12-11",
       "heading": "Immigration and ICE",
@@ -104,7 +121,7 @@
         "ICE: Acts of cruelty",
         "ICE: Unlawful detentions and deportations"
       ],
-      "text": "On December 10–11, 2026, 7-year-old Yeshua and his 15-year-old brother Javier, who spent 73 days detained with their mother at the Dilley Immigration Processing Center in Texas (operated by CoreCivic under ICE contract), visited Capitol Hill. Accompanied by advocates, they delivered empty holiday gift boxes to senators’ offices—including meetings with Sens. Alex Padilla (D-CA) and Andy Kim (D-NJ)—to symbolize the Christmas that dozens of children still held at Dilley would not receive. Yeshua told reporters and lawmakers: “It was pretty sad. They had bad food, they screamed at kids,” and “They give us bad food and don’t give us clean water, but dirty water. Also, sometimes the police yell at us for no reason. I want to shut down Dilley.” The brothers, New York residents, were detained after attending a scheduled immigration court appointment that advocates described as a trap. Their detention far exceeded the Flores Settlement’s general 20-day limit on child detention. A third child, Valery (age 6–7), whose mother and sister were also held at Dilley, joined the visit. The event was organized by groups including Each Step Home, DEFIANCE.org, and the Save America Movement, with support from Rep. Joaquin Castro and other Democratic members of Congress calling for investigation and closure of the facility.",
+      "text": "On December 10\u201311, 2026, 7-year-old Yeshua and his 15-year-old brother Javier, who spent 73 days detained with their mother at the Dilley Immigration Processing Center in Texas (operated by CoreCivic under ICE contract), visited Capitol Hill. Accompanied by advocates, they delivered empty holiday gift boxes to senators\u2019 offices\u2014including meetings with Sens. Alex Padilla (D-CA) and Andy Kim (D-NJ)\u2014to symbolize the Christmas that dozens of children still held at Dilley would not receive. Yeshua told reporters and lawmakers: \u201cIt was pretty sad. They had bad food, they screamed at kids,\u201d and \u201cThey give us bad food and don\u2019t give us clean water, but dirty water. Also, sometimes the police yell at us for no reason. I want to shut down Dilley.\u201d The brothers, New York residents, were detained after attending a scheduled immigration court appointment that advocates described as a trap. Their detention far exceeded the Flores Settlement\u2019s general 20-day limit on child detention. A third child, Valery (age 6\u20137), whose mother and sister were also held at Dilley, joined the visit. The event was organized by groups including Each Step Home, DEFIANCE.org, and the Save America Movement, with support from Rep. Joaquin Castro and other Democratic members of Congress calling for investigation and closure of the facility.",
       "sources": [
         "https://english.elpais.com/usa/2026-12-11/children-who-spent-time-at-dilley-detention-center-go-to-the-senate-to-ask-for-its-closure.html",
         "https://www.democracynow.org/2026/12/11/headlines/children_once_held_at_dilley_ice_jail_call_for_closure_of_family_detention_camp",
@@ -116,7 +133,7 @@
     {
       "id": "2026-11-10-05",
       "date": "2026-11-10",
-      "text": "On November 10, amid Republican-led articles of impeachment against Defense Secretary Pete Hegseth over operations in Iran, Yemen, the capture of Nicolás Maduro, and strikes on suspected drug boats, Hegseth defended the actions by stating they were “lawful operation[s] ordered by the commander-in-chief, then ordered by myself, notified to Congress, and executed by American warriors who did their jobs.” Secretary of State Marco Rubio echoed the line, telling reporters in Paris that “Ultimately our job is to execute on the president’s orders” and that Hegseth had carried out “a direct order from the Commander-in-Chief.” Critics described the remarks as a “just following orders” (or Nuremberg) defense. Democrats signaled plans for broader investigations and potential impeachment proceedings against Hegseth, Rubio, Commerce Secretary Howard Lutnick, and others once they take control of Congress in January, including probes related to the Nvidia/China export-control controversy. Lutnick has separately been reported as telling senators he was merely carrying out a China-trade plan drawn up by Treasury Secretary Scott Bessent.",
+      "text": "On November 10, amid Republican-led articles of impeachment against Defense Secretary Pete Hegseth over operations in Iran, Yemen, the capture of Nicol\u00e1s Maduro, and strikes on suspected drug boats, Hegseth defended the actions by stating they were \u201clawful operation[s] ordered by the commander-in-chief, then ordered by myself, notified to Congress, and executed by American warriors who did their jobs.\u201d Secretary of State Marco Rubio echoed the line, telling reporters in Paris that \u201cUltimately our job is to execute on the president\u2019s orders\u201d and that Hegseth had carried out \u201ca direct order from the Commander-in-Chief.\u201d Critics described the remarks as a \u201cjust following orders\u201d (or Nuremberg) defense. Democrats signaled plans for broader investigations and potential impeachment proceedings against Hegseth, Rubio, Commerce Secretary Howard Lutnick, and others once they take control of Congress in January, including probes related to the Nvidia/China export-control controversy. Lutnick has separately been reported as telling senators he was merely carrying out a China-trade plan drawn up by Treasury Secretary Scott Bessent.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach",
@@ -141,7 +158,7 @@
     {
       "id": "2026-12-10-10",
       "date": "2026-12-10",
-      "text": "On December 10, the U.S. Air Force restricted access to Platform One, its flagship software delivery platform, after the national-security AI firm American Intelligence discovered Chinese-made code in 22 Iron Bank hardened container images. Those images depended on code published by Alibaba, Tencent, Huawei, and Baidu (firms on the Pentagon’s list of Chinese military companies); at least one also used Russian Yandex code, and others contained actively exploited vulnerabilities. American Intelligence had alerted the military around November, warning that a malicious update from those companies could reach Pentagon systems undetected by standard vulnerability scans. This is the second major Air Force IT lockdown in two months, following a reported breach of the Cloud One cloud platform that hosts Platform One. The same day, Microsoft released an emergency out-of-band patch for a critical flaw in its Internet Information Services (IIS) web-server software (CVE-2026-105519) that was under active attack—the second such IIS flaw disclosed that week—urging immediate installation on internet-facing and business-critical servers. The incidents add to a continuing series of cyber intrusions and supply-chain concerns affecting U.S. military and government systems.",
+      "text": "On December 10, the U.S. Air Force restricted access to Platform One, its flagship software delivery platform, after the national-security AI firm American Intelligence discovered Chinese-made code in 22 Iron Bank hardened container images. Those images depended on code published by Alibaba, Tencent, Huawei, and Baidu (firms on the Pentagon\u2019s list of Chinese military companies); at least one also used Russian Yandex code, and others contained actively exploited vulnerabilities. American Intelligence had alerted the military around November, warning that a malicious update from those companies could reach Pentagon systems undetected by standard vulnerability scans. This is the second major Air Force IT lockdown in two months, following a reported breach of the Cloud One cloud platform that hosts Platform One. The same day, Microsoft released an emergency out-of-band patch for a critical flaw in its Internet Information Services (IIS) web-server software (CVE-2026-105519) that was under active attack\u2014the second such IIS flaw disclosed that week\u2014urging immediate installation on internet-facing and business-critical servers. The incidents add to a continuing series of cyber intrusions and supply-chain concerns affecting U.S. military and government systems.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
@@ -165,7 +182,7 @@
     {
       "id": "2026-12-10-02",
       "date": "2026-12-10",
-      "text": "On December 10, 2026, Israel’s Knesset voted 58-50 to install former military chief Gadi Eisenkot as prime minister, ousting Benjamin Netanyahu after nearly four years of his latest tenure. Netanyahu, Israel’s longest-serving prime minister and a longtime close ally of Donald Trump, moves to the opposition. President Trump had previously praised Eisenkot and the two spoke after the vote. This marks another Trump-backed foreign leader removed from power.",
+      "text": "On December 10, 2026, Israel\u2019s Knesset voted 58-50 to install former military chief Gadi Eisenkot as prime minister, ousting Benjamin Netanyahu after nearly four years of his latest tenure. Netanyahu, Israel\u2019s longest-serving prime minister and a longtime close ally of Donald Trump, moves to the opposition. President Trump had previously praised Eisenkot and the two spoke after the vote. This marks another Trump-backed foreign leader removed from power.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Israel",
@@ -267,7 +284,7 @@
     {
       "id": "2026-12-11-01",
       "date": "2026-12-11",
-      "text": "On Friday, Dec. 11, four Senate Democrats on the Appropriations Committee — Sens. Patty Murray of Washington, Jack Reed of Rhode Island, Jeff Merkley of Oregon and Chris Van Hollen of Maryland — opened an investigation into the Trump administration's use of at least $300 million from TikTok's children's privacy settlement to fund President Trump's construction projects in Washington, including the White House ballroom and a proposed triumphal arch. The plan was first reported by The Washington Post on Dec. 6 (see 2026-12-06-03), and Trump defended it at the Kennedy Center (see 2026-12-09-22). In letters to the Justice, Treasury and Interior departments and to TikTok, the senators wrote, \"This corrupt scheme has no precedent,\" and, \"The United States Treasury is not a slush fund for the president.\" They asked TikTok CEO Shou Zi Chew whether the company knew what the money would be used for. The White House said the use of the funds was thoroughly vetted and found to be legal by the Justice Department.",
+      "text": "On Friday, Dec. 11, four Senate Democrats on the Appropriations Committee \u2014 Sens. Patty Murray of Washington, Jack Reed of Rhode Island, Jeff Merkley of Oregon and Chris Van Hollen of Maryland \u2014 opened an investigation into the Trump administration's use of at least $300 million from TikTok's children's privacy settlement to fund President Trump's construction projects in Washington, including the White House ballroom and a proposed triumphal arch. The plan was first reported by The Washington Post on Dec. 6 (see 2026-12-06-03), and Trump defended it at the Kennedy Center (see 2026-12-09-22). In letters to the Justice, Treasury and Interior departments and to TikTok, the senators wrote, \"This corrupt scheme has no precedent,\" and, \"The United States Treasury is not a slush fund for the president.\" They asked TikTok CEO Shou Zi Chew whether the company knew what the money would be used for. The White House said the use of the funds was thoroughly vetted and found to be legal by the Justice Department.",
       "heading": "Corruption",
       "tags": [
         "Conflict of interest"
@@ -290,7 +307,7 @@
     {
       "id": "2026-12-10-09",
       "date": "2026-12-10",
-      "text": "On December 10, major U.S. stock indexes tumbled amid sticky inflation and hawkish Fed signals. The Dow Jones Industrial Average fell about 1,587 points (3.13%) to 49,148.59, the S&P 500 dropped 2.91% to 7,046.57, and the Nasdaq Composite sank 3.03% to 23,334.34. November CPI showed annual inflation at 3.7%, well above the Fed’s 2% target, a day after the central bank raised rates and projected more hikes. AI financing worries, including Nscale pausing a major data-center project, added to the sell-off. President Trump blamed the Fed, posting that its “Interest Rate Policy is INSANE!” and that the Board “just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars.”",
+      "text": "On December 10, major U.S. stock indexes tumbled amid sticky inflation and hawkish Fed signals. The Dow Jones Industrial Average fell about 1,587 points (3.13%) to 49,148.59, the S&P 500 dropped 2.91% to 7,046.57, and the Nasdaq Composite sank 3.03% to 23,334.34. November CPI showed annual inflation at 3.7%, well above the Fed\u2019s 2% target, a day after the central bank raised rates and projected more hikes. AI financing worries, including Nscale pausing a major data-center project, added to the sell-off. President Trump blamed the Fed, posting that its \u201cInterest Rate Policy is INSANE!\u201d and that the Board \u201cjust drove down the Stock Market 1500 points, or 2.3 Trillion Dollars.\u201d",
       "heading": "Economy and Trade",
       "tags": [
         "Economy",
@@ -339,7 +356,7 @@
     {
       "id": "2026-12-10-07",
       "date": "2026-12-10",
-      "text": "On December 10, FBI Director Kash Patel named President Trump an honorary special agent during the FBI National Academy Session 300 graduation ceremony in Quantico, Virginia. Patel said Trump had “met all course requirements to graduate” and introduced him as “Special Agent President Donald J. Trump,” presenting a framed plaque with a certificate and badge. Trump joked, “I’m gonna leave the presidency and do this. I like this job more. I’ll be reporting to work tomorrow morning.” The honorary designation has previously been awarded to presidents including Ronald Reagan and George W. Bush, as well as Shaquille O’Neal. Critics noted that real FBI agents must have clean records with no felony convictions, while Trump was convicted on 34 felony counts in 2024.",
+      "text": "On December 10, FBI Director Kash Patel named President Trump an honorary special agent during the FBI National Academy Session 300 graduation ceremony in Quantico, Virginia. Patel said Trump had \u201cmet all course requirements to graduate\u201d and introduced him as \u201cSpecial Agent President Donald J. Trump,\u201d presenting a framed plaque with a certificate and badge. Trump joked, \u201cI\u2019m gonna leave the presidency and do this. I like this job more. I\u2019ll be reporting to work tomorrow morning.\u201d The honorary designation has previously been awarded to presidents including Ronald Reagan and George W. Bush, as well as Shaquille O\u2019Neal. Critics noted that real FBI agents must have clean records with no felony convictions, while Trump was convicted on 34 felony counts in 2024.",
       "heading": "Abuse of Power",
       "tags": [
         "Weaponizing the DOJ",
@@ -447,7 +464,7 @@
     {
       "id": "2026-12-10-03",
       "date": "2026-12-10",
-      "text": "A New York Times analysis published around Dec. 9–10 found that the Justice Department withheld dozens of records related to Jeffrey Epstein that should have been released under the Epstein Files Transparency Act of 2025. Missing materials include an FBI intake record of an unverified tip about an alleged sexual assault linked to President Trump, documents referencing former Attorney General William Barr (including a woman’s claim of an encounter with him at Epstein’s home), hours of video from Steve Bannon’s interviews with Epstein, summaries of FBI interviews with Epstein’s associates and staff, nearly all records from a DEA probe into alleged drug/prostitution activities, and other financial and business documents. The DOJ maintains it complied with the law; the gaps have fueled accusations that the administration is violating the Transparency Act. Congress has since passed a second, stronger version of the law.",
+      "text": "A New York Times analysis published around Dec. 9\u201310 found that the Justice Department withheld dozens of records related to Jeffrey Epstein that should have been released under the Epstein Files Transparency Act of 2025. Missing materials include an FBI intake record of an unverified tip about an alleged sexual assault linked to President Trump, documents referencing former Attorney General William Barr (including a woman\u2019s claim of an encounter with him at Epstein\u2019s home), hours of video from Steve Bannon\u2019s interviews with Epstein, summaries of FBI interviews with Epstein\u2019s associates and staff, nearly all records from a DEA probe into alleged drug/prostitution activities, and other financial and business documents. The DOJ maintains it complied with the law; the gaps have fueled accusations that the administration is violating the Transparency Act. Congress has since passed a second, stronger version of the law.",
       "heading": "Epstein Files and Sexual Predators",
       "tags": [
         "Epstein files",
@@ -474,7 +491,7 @@
     {
       "id": "2026-12-10-02",
       "date": "2026-12-10",
-      "text": "President Trump’s Mar-a-Lago resort and two Florida golf clubs (Jupiter Golf Club and Trump International Golf Club) have posted Department of Labor job orders seeking roughly 179–184 temporary foreign workers on H-2B visas for the 2026–27 season (through May 31, 2027). Mar-a-Lago alone sought about 127–132 positions as servers, cooks, housekeepers, bartenders, and front-desk staff; the golf clubs sought another ~52 for similar roles. Advertised wages range from about $14.79 to $22.56 per hour, with some cook wages lower than the prior year. The requests, first detailed by Forbes on Dec. 8, stand in contrast to the administration’s “Hire American” rhetoric and broader immigration enforcement crackdown. The Trump Organization has long relied on the H-2B program for seasonal hospitality labor.",
+      "text": "President Trump\u2019s Mar-a-Lago resort and two Florida golf clubs (Jupiter Golf Club and Trump International Golf Club) have posted Department of Labor job orders seeking roughly 179\u2013184 temporary foreign workers on H-2B visas for the 2026\u201327 season (through May 31, 2027). Mar-a-Lago alone sought about 127\u2013132 positions as servers, cooks, housekeepers, bartenders, and front-desk staff; the golf clubs sought another ~52 for similar roles. Advertised wages range from about $14.79 to $22.56 per hour, with some cook wages lower than the prior year. The requests, first detailed by Forbes on Dec. 8, stand in contrast to the administration\u2019s \u201cHire American\u201d rhetoric and broader immigration enforcement crackdown. The Trump Organization has long relied on the H-2B program for seasonal hospitality labor.",
       "heading": "Immigration and ICE",
       "tags": [
         "Immigration",
@@ -501,7 +518,7 @@
     {
       "id": "2026-12-10-01",
       "date": "2026-12-10",
-      "text": "At a White House Hanukkah reception on the night of December 9, President Trump praised New York radio host Sid Rosenberg, saying, “I’m attracted to him. I’m very deeply attracted to him. Sid Rosenberg. Thank you, Sid. He’s a sweetheart. He’s great. We’ve loved each other for 40 years. Let’s make it 20. You know, I don’t want to say 40. It’ll say we’re a little older than people think.” The remarks, first reported by Mediaite and widely circulated, fit a pattern of Trump publicly commenting on the physical appearance of other men. Rosenberg has been a longtime supporter, spoke at a 2024 Madison Square Garden rally, and was appointed by Trump to the U.S. Holocaust Memorial Council.",
+      "text": "At a White House Hanukkah reception on the night of December 9, President Trump praised New York radio host Sid Rosenberg, saying, \u201cI\u2019m attracted to him. I\u2019m very deeply attracted to him. Sid Rosenberg. Thank you, Sid. He\u2019s a sweetheart. He\u2019s great. We\u2019ve loved each other for 40 years. Let\u2019s make it 20. You know, I don\u2019t want to say 40. It\u2019ll say we\u2019re a little older than people think.\u201d The remarks, first reported by Mediaite and widely circulated, fit a pattern of Trump publicly commenting on the physical appearance of other men. Rosenberg has been a longtime supporter, spoke at a 2024 Madison Square Garden rally, and was appointed by Trump to the U.S. Holocaust Memorial Council.",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
@@ -522,7 +539,7 @@
     {
       "id": "2026-12-09-25",
       "date": "2026-12-09",
-      "text": "House and Senate negotiators released near-final versions of the fiscal 2027 National Defense Authorization Act on Dec. 8–9 that drop language to formally rename the Department of Defense as the “Department of War.” The provision had been included in earlier House and Senate drafts after Republican lawmakers voted to support it, following President Trump’s September 2025 executive order authorizing “Department of War” and “Secretary of War” as secondary titles. The compromise bills continue to refer to the department by its statutory name. Democrats criticized the rebrand as wasteful (CBO estimates up to $125 million); the administration can still use the title unofficially. The omission is widely described as a setback for Trump and Defense Secretary Pete Hegseth’s preferred branding.",
+      "text": "House and Senate negotiators released near-final versions of the fiscal 2027 National Defense Authorization Act on Dec. 8\u20139 that drop language to formally rename the Department of Defense as the \u201cDepartment of War.\u201d The provision had been included in earlier House and Senate drafts after Republican lawmakers voted to support it, following President Trump\u2019s September 2025 executive order authorizing \u201cDepartment of War\u201d and \u201cSecretary of War\u201d as secondary titles. The compromise bills continue to refer to the department by its statutory name. Democrats criticized the rebrand as wasteful (CBO estimates up to $125 million); the administration can still use the title unofficially. The omission is widely described as a setback for Trump and Defense Secretary Pete Hegseth\u2019s preferred branding.",
       "heading": "National Security and Defense",
       "tags": [
         "Department of War",
@@ -549,7 +566,7 @@
     {
       "id": "2026-12-09-24",
       "date": "2026-12-08",
-      "text": "The Wall Street Journal reported that President Trump will depart the White House on Saturday, Dec. 12, for Mar-a-Lago and is not scheduled to return to Washington for 23 days—the longest continuous stretch he has spent in Florida during either of his presidential terms. During the trip he will host the G20 summit of world leaders at his Miami-area golf resort and spend the holidays in Palm Beach. A White House spokesperson said he will continue “daily policy meetings, discussions with business leaders, and more” and that he “never takes a day off.” The extended absence comes as Democrats prepare to take control of Congress in January and as the White House faces a wave of high-profile staff departures.",
+      "text": "The Wall Street Journal reported that President Trump will depart the White House on Saturday, Dec. 12, for Mar-a-Lago and is not scheduled to return to Washington for 23 days\u2014the longest continuous stretch he has spent in Florida during either of his presidential terms. During the trip he will host the G20 summit of world leaders at his Miami-area golf resort and spend the holidays in Palm Beach. A White House spokesperson said he will continue \u201cdaily policy meetings, discussions with business leaders, and more\u201d and that he \u201cnever takes a day off.\u201d The extended absence comes as Democrats prepare to take control of Congress in January and as the White House faces a wave of high-profile staff departures.",
       "heading": "Personnel and Staffing",
       "tags": [
         "White House staff",
@@ -571,7 +588,7 @@
     {
       "id": "2026-12-09-23",
       "date": "2026-12-08",
-      "text": "A CNBC analysis of President Trump’s financial disclosures (through September) and market data estimated that his holdings in Nvidia and 24 related companies lost as much as roughly $104 million in paper value from the eve of reports linking CEO Jensen Huang to a suspected Chinese spy through the last trading day before Huang’s reinstatement. On Nov. 23, the day Huang returned as CEO after Trump pressed Nvidia’s board and provided national-security assurances, those same holdings would have gained as much as $38.5 million, with nearly $15 million from Nvidia alone. Trump’s direct Nvidia stake had grown sharply, from $615,000–$1.3 million at the end of 2024 to $12.5 million–$58 million by the end of 2025; Nvidia-linked stocks accounted for as much as a quarter of his disclosed portfolio. CNBC reported no evidence that personal investments motivated the intervention; the White House says the portfolio is independently managed.",
+      "text": "A CNBC analysis of President Trump\u2019s financial disclosures (through September) and market data estimated that his holdings in Nvidia and 24 related companies lost as much as roughly $104 million in paper value from the eve of reports linking CEO Jensen Huang to a suspected Chinese spy through the last trading day before Huang\u2019s reinstatement. On Nov. 23, the day Huang returned as CEO after Trump pressed Nvidia\u2019s board and provided national-security assurances, those same holdings would have gained as much as $38.5 million, with nearly $15 million from Nvidia alone. Trump\u2019s direct Nvidia stake had grown sharply, from $615,000\u2013$1.3 million at the end of 2024 to $12.5 million\u2013$58 million by the end of 2025; Nvidia-linked stocks accounted for as much as a quarter of his disclosed portfolio. CNBC reported no evidence that personal investments motivated the intervention; the White House says the portfolio is independently managed.",
       "heading": "Corruption",
       "tags": [
         "Conflict of interest",
@@ -587,7 +604,7 @@
     {
       "id": "2026-12-09-22",
       "date": "2026-12-07",
-      "text": "President Trump defended the administration’s plan to use $300 million from a TikTok children’s privacy settlement to fund his proposed 250-foot triumphal arch and other Washington projects. Speaking at the Kennedy Center, he said, “I made $10 billion for the United States, and we’re allowed to use that money to fix up the infrastructure,” and that he was “entitled to use it for the enhancement of Washington.” The $10 billion figure appears to refer to a separate reported transaction fee from the TikTok sale rather than the $400 million DOJ settlement (of which $300 million was paid upfront). Vice President JD Vance and Attorney General Todd Blanche also defended the use of the funds as legal. The Washington Post and others had previously reported the funding plan; federal judges have blocked construction of the arch.",
+      "text": "President Trump defended the administration\u2019s plan to use $300 million from a TikTok children\u2019s privacy settlement to fund his proposed 250-foot triumphal arch and other Washington projects. Speaking at the Kennedy Center, he said, \u201cI made $10 billion for the United States, and we\u2019re allowed to use that money to fix up the infrastructure,\u201d and that he was \u201centitled to use it for the enhancement of Washington.\u201d The $10 billion figure appears to refer to a separate reported transaction fee from the TikTok sale rather than the $400 million DOJ settlement (of which $300 million was paid upfront). Vice President JD Vance and Attorney General Todd Blanche also defended the use of the funds as legal. The Washington Post and others had previously reported the funding plan; federal judges have blocked construction of the arch.",
       "heading": "Corruption",
       "tags": [
         "Obstruction of Congress/Judiciary",
@@ -635,7 +652,7 @@
     {
       "id": "2026-12-09-20",
       "date": "2026-12-09",
-      "text": "Acting Navy Secretary Hung Cao confirmed to Sen. Tammy Duckworth that the Navy’s nine aircraft carrier strike groups recorded 14 sailor suicides and 124 suicide attempts in 2026. The figures, disclosed after Cao’s confirmation hearing and first reported by Meidas News and Military Times, include both deployed and non-deployed groups amid extended deployments supporting the Iran war. Five groups supporting the war accounted for eight deaths and 59 attempts; the remaining four accounted for six deaths and 65 attempts. The USS Theodore Roosevelt reported the most attempts (31) and the USS George H.W. Bush the most deaths (4). The data challenges earlier administration claims that reports of poor conditions and sailor distress on ships like the USS Abraham Lincoln were misrepresented.",
+      "text": "Acting Navy Secretary Hung Cao confirmed to Sen. Tammy Duckworth that the Navy\u2019s nine aircraft carrier strike groups recorded 14 sailor suicides and 124 suicide attempts in 2026. The figures, disclosed after Cao\u2019s confirmation hearing and first reported by Meidas News and Military Times, include both deployed and non-deployed groups amid extended deployments supporting the Iran war. Five groups supporting the war accounted for eight deaths and 59 attempts; the remaining four accounted for six deaths and 65 attempts. The USS Theodore Roosevelt reported the most attempts (31) and the USS George H.W. Bush the most deaths (4). The data challenges earlier administration claims that reports of poor conditions and sailor distress on ships like the USS Abraham Lincoln were misrepresented.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering",
@@ -655,7 +672,7 @@
     {
       "id": "2026-12-09-19",
       "date": "2026-12-09",
-      "text": "CBS News reported on Dec. 7 that Nvidia entered a confidential 2020 agreement with Chinese regulators to secure approval for its $6.9 billion acquisition of Israeli networking firm Mellanox. Two of the seven conditions imposed by China's State Administration for Market Regulation were kept confidential. Nvidia's general counsel Tim Teter acknowledged in closed-door congressional testimony that one secret clause promised not to \"onshore critical technology to the United States\" from Mellanox—keeping key engineering and production in Israel rather than the U.S. Public conditions included continued supply of Nvidia GPU accelerators and Mellanox products to the Chinese market. The agreement, which helped Chinese state-linked companies access chips and high-speed networking technology, was not fully disclosed to investors for more than three years. The deal occurred during Trump's first term.",
+      "text": "CBS News reported on Dec. 7 that Nvidia entered a confidential 2020 agreement with Chinese regulators to secure approval for its $6.9 billion acquisition of Israeli networking firm Mellanox. Two of the seven conditions imposed by China's State Administration for Market Regulation were kept confidential. Nvidia's general counsel Tim Teter acknowledged in closed-door congressional testimony that one secret clause promised not to \"onshore critical technology to the United States\" from Mellanox\u2014keeping key engineering and production in Israel rather than the U.S. Public conditions included continued supply of Nvidia GPU accelerators and Mellanox products to the Chinese market. The agreement, which helped Chinese state-linked companies access chips and high-speed networking technology, was not fully disclosed to investors for more than three years. The deal occurred during Trump's first term.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
@@ -671,7 +688,7 @@
     {
       "id": "2026-12-09-18",
       "date": "2026-12-09",
-      "text": "The New York Times reported on Dec. 6 that a southeastern Texas chemical plant Trump exempted from new air pollution rules is sending waves of cancer-causing ethylene oxide emissions into a nearby residential neighborhood. Independent air monitoring near the Indorama Ventures plant in Port Neches, Texas, over five days in August found levels well above federal safety thresholds (EPA considers anything above 11 parts per trillion an increased lifetime cancer risk). A 24-hour canister sample on Aug. 19 averaged 420 ppt—38 times the EPA benchmark—and monitors near a middle school also registered elevated levels. The plant was among 71 chemical manufacturers given two-year waivers from Biden-era rules that would have required continuous monitoring and upgrades. Trump has granted similar exemptions to 202 facilities nationwide.",
+      "text": "The New York Times reported on Dec. 6 that a southeastern Texas chemical plant Trump exempted from new air pollution rules is sending waves of cancer-causing ethylene oxide emissions into a nearby residential neighborhood. Independent air monitoring near the Indorama Ventures plant in Port Neches, Texas, over five days in August found levels well above federal safety thresholds (EPA considers anything above 11 parts per trillion an increased lifetime cancer risk). A 24-hour canister sample on Aug. 19 averaged 420 ppt\u201438 times the EPA benchmark\u2014and monitors near a middle school also registered elevated levels. The plant was among 71 chemical manufacturers given two-year waivers from Biden-era rules that would have required continuous monitoring and upgrades. Trump has granted similar exemptions to 202 facilities nationwide.",
       "heading": "Health and science",
       "tags": [
         "Health and science",
@@ -691,7 +708,7 @@
     {
       "id": "2026-12-09-17",
       "date": "2026-12-09",
-      "text": "The Marshall Project reported on Dec. 5 that ICE has been sending immigrant children as young as 14 to the Martin County Jail in Stuart, Florida—a maximum-security adult facility—since June 2026, with some held for as long as five months. Court filings in the Flores Settlement case describe the practice as unprecedented. Children are confined to cells or pods for 23–24 hours a day, receive minimal education (a few hours of worksheets a week; the only book is the Bible), have almost no outdoor recreation, and must buy basic necessities such as underwear, socks, and warmer clothing from the commissary. Phone calls home also cost money. Lawyers have asked a federal court to bar ICE from using the adult jail for minors. A Justice Department spokesperson said the jail is suitable for the detainees because of special circumstances requiring secure placement.",
+      "text": "The Marshall Project reported on Dec. 5 that ICE has been sending immigrant children as young as 14 to the Martin County Jail in Stuart, Florida\u2014a maximum-security adult facility\u2014since June 2026, with some held for as long as five months. Court filings in the Flores Settlement case describe the practice as unprecedented. Children are confined to cells or pods for 23\u201324 hours a day, receive minimal education (a few hours of worksheets a week; the only book is the Bible), have almost no outdoor recreation, and must buy basic necessities such as underwear, socks, and warmer clothing from the commissary. Phone calls home also cost money. Lawyers have asked a federal court to bar ICE from using the adult jail for minors. A Justice Department spokesperson said the jail is suitable for the detainees because of special circumstances requiring secure placement.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Acts of cruelty",
@@ -832,7 +849,7 @@
     {
       "id": "2026-12-09-08",
       "date": "2026-12-09",
-      "text": "On December 9, the U.S. Department of Education terminated the federal recognition of the American Bar Association’s Council of the Section of Legal Education and Admissions to the Bar as the primary accreditor of U.S. law schools, ending a role the ABA had held for 74 years. Under Secretary of Education Nicholas Kent said the council lacked sufficient independence from the broader ABA and had been too slow to repeal diversity, equity, and inclusion standards; he cited at least 26 instances of noncompliance. The decision is effective immediately, though the ABA is appealing. Most law schools also hold university or regional accreditation, but a handful that rely solely on ABA accreditation for federal student aid have 18 months to secure another federally recognized accreditor.\n\nThe move escalates a long-running feud. In Trump’s first term the ABA rated 10 of his judicial nominees “not qualified” (more than any previous president); in his second term it has rated at least two more (Katie Lane for Montana and James Sullivan for Texas) as not qualified, citing insufficient experience or concerns about temperament. In May 2025 Attorney General Pam Bondi ended the administration’s long-standing practice of letting the ABA review nominees pre-nomination, accusing the group of bias.",
+      "text": "On December 9, the U.S. Department of Education terminated the federal recognition of the American Bar Association\u2019s Council of the Section of Legal Education and Admissions to the Bar as the primary accreditor of U.S. law schools, ending a role the ABA had held for 74 years. Under Secretary of Education Nicholas Kent said the council lacked sufficient independence from the broader ABA and had been too slow to repeal diversity, equity, and inclusion standards; he cited at least 26 instances of noncompliance. The decision is effective immediately, though the ABA is appealing. Most law schools also hold university or regional accreditation, but a handful that rely solely on ABA accreditation for federal student aid have 18 months to secure another federally recognized accreditor.\n\nThe move escalates a long-running feud. In Trump\u2019s first term the ABA rated 10 of his judicial nominees \u201cnot qualified\u201d (more than any previous president); in his second term it has rated at least two more (Katie Lane for Montana and James Sullivan for Texas) as not qualified, citing insufficient experience or concerns about temperament. In May 2025 Attorney General Pam Bondi ended the administration\u2019s long-standing practice of letting the ABA review nominees pre-nomination, accusing the group of bias.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach",
@@ -915,7 +932,7 @@
     {
       "id": "2026-12-09-04",
       "date": "2026-12-09",
-      "text": "Axios reported on Dec. 9, citing four sources, that FBI Director Kash Patel traveled to Moscow on Sunday, Dec. 6, on a U.S. government plane and met Russian officials, including, according to two of the sources, Federal Security Service director Alexander Bortnikov. The FBI and Justice Department did not announce the trip; an FBI spokesperson said Patel had returned from “counterpart engagements to advance the mission of U.S. national security” and gave no further comment, and Axios said the trip's purpose is not known. It is the first Moscow visit by an FBI director since Robert Mueller's in 2013, and the FBI itself describes the Russian government as a significant counterintelligence threat; two House Democrats had urged Patel to cancel the visit over intelligence-sharing concerns.",
+      "text": "Axios reported on Dec. 9, citing four sources, that FBI Director Kash Patel traveled to Moscow on Sunday, Dec. 6, on a U.S. government plane and met Russian officials, including, according to two of the sources, Federal Security Service director Alexander Bortnikov. The FBI and Justice Department did not announce the trip; an FBI spokesperson said Patel had returned from \u201ccounterpart engagements to advance the mission of U.S. national security\u201d and gave no further comment, and Axios said the trip's purpose is not known. It is the first Moscow visit by an FBI director since Robert Mueller's in 2013, and the FBI itself describes the Russian government as a significant counterintelligence threat; two House Democrats had urged Patel to cancel the visit over intelligence-sharing concerns.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat"
@@ -934,7 +951,7 @@
     {
       "id": "2026-12-09-03",
       "date": "2026-12-09",
-      "text": "On Wednesday, Dec. 9, The Washington Post reported that 17 former immigration judges and five former court supervisors described pressure from Justice Department officials to align immigration cases with the Trump administration’s deportation drive, including threats and instructions to mislead migrants or their lawyers. One former judge in California said a supervisor told her to “make something up” rather than explain a sudden hearing, and the Executive Office for Immigration Review denied pressuring judges to reach certain outcomes.",
+      "text": "On Wednesday, Dec. 9, The Washington Post reported that 17 former immigration judges and five former court supervisors described pressure from Justice Department officials to align immigration cases with the Trump administration\u2019s deportation drive, including threats and instructions to mislead migrants or their lawyers. One former judge in California said a supervisor told her to \u201cmake something up\u201d rather than explain a sudden hearing, and the Executive Office for Immigration Review denied pressuring judges to reach certain outcomes.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach"
@@ -976,7 +993,7 @@
     {
       "id": "2026-12-09-01",
       "date": "2026-12-09",
-      "text": "White House aide Natalie Harp, President Trump’s executive assistant, emailed members of the Federal Reserve Board of Governors over the weekend of December 6–7 urging them to lower interest rates, according to reports from CNBC, The New York Times, and others. The message, sent days before the Fed’s December 8–9 policy meeting, conveyed Trump’s demand for rate cuts and included a chart comparing U.S. rates to those of other countries. It matched a subsequent Truth Social post from Trump addressed to Fed board members claiming U.S. rates (then 3.75–4.0%) were “ridiculous and very unfair,” that “there is no inflation,” and that lower rates could drive growth to 20–25%. Markets widely expected a 25-basis-point rate hike on December 9 amid inflation still well above the Fed’s 2% target. A White House official responded that the Fed is “totally political” and “should know the facts.” The outreach is the latest in Trump’s ongoing pressure campaign on the independent central bank.",
+      "text": "White House aide Natalie Harp, President Trump\u2019s executive assistant, emailed members of the Federal Reserve Board of Governors over the weekend of December 6\u20137 urging them to lower interest rates, according to reports from CNBC, The New York Times, and others. The message, sent days before the Fed\u2019s December 8\u20139 policy meeting, conveyed Trump\u2019s demand for rate cuts and included a chart comparing U.S. rates to those of other countries. It matched a subsequent Truth Social post from Trump addressed to Fed board members claiming U.S. rates (then 3.75\u20134.0%) were \u201cridiculous and very unfair,\u201d that \u201cthere is no inflation,\u201d and that lower rates could drive growth to 20\u201325%. Markets widely expected a 25-basis-point rate hike on December 9 amid inflation still well above the Fed\u2019s 2% target. A White House official responded that the Fed is \u201ctotally political\u201d and \u201cshould know the facts.\u201d The outreach is the latest in Trump\u2019s ongoing pressure campaign on the independent central bank.",
       "heading": "Policy and Governance",
       "tags": [
         "Federal Reserve",
@@ -1011,7 +1028,7 @@
     {
       "id": "2026-12-08-15",
       "date": "2026-12-08",
-      "text": "The Atlantic reported on Dec. 8 that the ICE officer who shot José Marcos Izaguirre Cardoza in the back near a San Antonio shopping center on Dec. 4 told others at the scene that he had meant to reach for his Taser, not his gun, according to two ICE officials with knowledge of the incident. The officials said the agency has no body-camera footage of the shooting because neither the officer nor his partner turned on their devices until after the man was bleeding in the street, an apparent violation of ICE policy. One of the officials said the incident appeared to be an unauthorized use of force, or a \"bad shoot.\" ICE said it would not \"get ahead of the ongoing investigation\" but did not refute that the officer claimed he meant to use his Taser. Bexar County District Attorney Joe Gonzales announced that he will open an inquiry into the shooting to determine whether the officers' actions were justified.",
+      "text": "The Atlantic reported on Dec. 8 that the ICE officer who shot Jos\u00e9 Marcos Izaguirre Cardoza in the back near a San Antonio shopping center on Dec. 4 told others at the scene that he had meant to reach for his Taser, not his gun, according to two ICE officials with knowledge of the incident. The officials said the agency has no body-camera footage of the shooting because neither the officer nor his partner turned on their devices until after the man was bleeding in the street, an apparent violation of ICE policy. One of the officials said the incident appeared to be an unauthorized use of force, or a \"bad shoot.\" ICE said it would not \"get ahead of the ongoing investigation\" but did not refute that the officer claimed he meant to use his Taser. Bexar County District Attorney Joe Gonzales announced that he will open an inquiry into the shooting to determine whether the officers' actions were justified.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Acts of cruelty"
@@ -1045,7 +1062,7 @@
     {
       "id": "2026-12-08-13",
       "date": "2026-12-08",
-      "text": "On Tuesday, Dec. 8, the Justice Department dropped grand jury subpoenas issued to former FBI employees who worked on the 2022 search of President Trump’s Mar-a-Lago home, saying in a court filing that it has “no current plans” to seek their testimony. The subpoenas were part of a “grand conspiracy” investigation into whether federal officials conspired against Trump; a Justice Department spokesperson said the investigation remains active.",
+      "text": "On Tuesday, Dec. 8, the Justice Department dropped grand jury subpoenas issued to former FBI employees who worked on the 2022 search of President Trump\u2019s Mar-a-Lago home, saying in a court filing that it has \u201cno current plans\u201d to seek their testimony. The subpoenas were part of a \u201cgrand conspiracy\u201d investigation into whether federal officials conspired against Trump; a Justice Department spokesperson said the investigation remains active.",
       "heading": "Abuse of Power",
       "tags": [
         "Weaponizing the DOJ"
@@ -1064,7 +1081,7 @@
     {
       "id": "2026-12-08-12",
       "date": "2026-12-08",
-      "text": "White House Communications Director Steven Cheung announced he will leave his post at the beginning of 2027 to pursue work in the private sector and “focus on outside projects.” Cheung, a longtime and fiercely loyal Trump aide who has been in the president’s orbit since the 2016 campaign, is known for his aggressive, pugilistic communications style and frequent public attacks on critics and the press. His departure is the latest high-profile exit from the White House communications operation, following press secretary Karoline Leavitt and others, and comes shortly after Trump named UN Ambassador Mike Waltz as the next press secretary. Cheung wrote that it is “never ‘goodbye.’ It’s ‘see you down the road.’” Trump praised him on Truth Social as “highly talented” and said he would “always be nearby when the Trump Administration asks for advice.”",
+      "text": "White House Communications Director Steven Cheung announced he will leave his post at the beginning of 2027 to pursue work in the private sector and \u201cfocus on outside projects.\u201d Cheung, a longtime and fiercely loyal Trump aide who has been in the president\u2019s orbit since the 2016 campaign, is known for his aggressive, pugilistic communications style and frequent public attacks on critics and the press. His departure is the latest high-profile exit from the White House communications operation, following press secretary Karoline Leavitt and others, and comes shortly after Trump named UN Ambassador Mike Waltz as the next press secretary. Cheung wrote that it is \u201cnever \u2018goodbye.\u2019 It\u2019s \u2018see you down the road.\u2019\u201d Trump praised him on Truth Social as \u201chighly talented\u201d and said he would \u201calways be nearby when the Trump Administration asks for advice.\u201d",
       "heading": "Personnel and Staffing",
       "tags": [
         "White House staff",
@@ -1282,7 +1299,7 @@
     {
       "id": "2026-12-08-01",
       "date": "2026-12-08",
-      "text": "Suicide rates among American Indian and Alaska Native people, including on the Navajo Nation, remain the highest of any demographic group in the United States—roughly 64–91% higher than the general population according to CDC data—with youth and young adults disproportionately affected. In Arizona, the rate has been reported around 32 per 100,000 versus about 20 statewide. Contributing factors include historical trauma, poverty, limited access to culturally appropriate care, and chronic underfunding of the Indian Health Service. In January 2026, the Trump administration briefly terminated roughly $2 billion in SAMHSA mental health and addiction grants, including a Johns Hopkins Center for Indigenous Health program specifically supporting Navajo Nation youth suicide prevention (Honoring Life, expected to serve over 200 youth annually via case management and outreach). The cuts were reversed the next day after backlash. Separate proposals have sought significant reductions to IHS funding. Navajo Nation leaders continue to prioritize suicide prevention through the Diné Action Plan.",
+      "text": "Suicide rates among American Indian and Alaska Native people, including on the Navajo Nation, remain the highest of any demographic group in the United States\u2014roughly 64\u201391% higher than the general population according to CDC data\u2014with youth and young adults disproportionately affected. In Arizona, the rate has been reported around 32 per 100,000 versus about 20 statewide. Contributing factors include historical trauma, poverty, limited access to culturally appropriate care, and chronic underfunding of the Indian Health Service. In January 2026, the Trump administration briefly terminated roughly $2 billion in SAMHSA mental health and addiction grants, including a Johns Hopkins Center for Indigenous Health program specifically supporting Navajo Nation youth suicide prevention (Honoring Life, expected to serve over 200 youth annually via case management and outreach). The cuts were reversed the next day after backlash. Separate proposals have sought significant reductions to IHS funding. Navajo Nation leaders continue to prioritize suicide prevention through the Din\u00e9 Action Plan.",
       "heading": "Policy and Governance",
       "tags": [
         "Indigenous issues",
@@ -1382,7 +1399,7 @@
     {
       "id": "2026-12-07-02",
       "date": "2026-12-07",
-      "text": "The Colorado Sun reported on Dec. 7 that ICE agents in unmarked vehicles boxed in and struck the car of José Gutiérrez, 31, a Denver-born U.S. citizen and homeless outreach worker, on Dec. 3, then handcuffed him and questioned him about where he was born before releasing him after about five to 10 minutes. Gutiérrez said agents showed him a photo of a different man; ICE's Denver office did not respond to a request for comment.",
+      "text": "The Colorado Sun reported on Dec. 7 that ICE agents in unmarked vehicles boxed in and struck the car of Jos\u00e9 Guti\u00e9rrez, 31, a Denver-born U.S. citizen and homeless outreach worker, on Dec. 3, then handcuffed him and questioned him about where he was born before releasing him after about five to 10 minutes. Guti\u00e9rrez said agents showed him a photo of a different man; ICE's Denver office did not respond to a request for comment.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations"
@@ -1397,7 +1414,7 @@
     {
       "id": "2026-12-07-01",
       "date": "2026-12-07",
-      "text": "ProPublica reported on Dec. 7 that under Defense Secretary Pete Hegseth, the Pentagon has scaled back sexual assault prevention reforms launched after the 2020 killing of Army Spc. Vanessa Guillén, including a stalled effort to hire 2,500 prevention specialists and a more than 40% cut to the headquarters staff directing the initiative. In a statement, the Pentagon said restoring the warrior ethos and protecting troops from sexual misconduct are \"mutually reinforcing priorities\" and that Hegseth and the under secretary \"did not cut the staff.\"",
+      "text": "ProPublica reported on Dec. 7 that under Defense Secretary Pete Hegseth, the Pentagon has scaled back sexual assault prevention reforms launched after the 2020 killing of Army Spc. Vanessa Guill\u00e9n, including a stalled effort to hire 2,500 prevention specialists and a more than 40% cut to the headquarters staff directing the initiative. In a statement, the Pentagon said restoring the warrior ethos and protecting troops from sexual misconduct are \"mutually reinforcing priorities\" and that Hegseth and the under secretary \"did not cut the staff.\"",
       "heading": "Government Dysfunction",
       "tags": [
         "Administration drama and dysfunction"
@@ -1480,7 +1497,7 @@
     {
       "id": "2026-12-06-10",
       "date": "2026-12-06",
-      "text": "On Dec. 6, President Trump posted on Truth Social that Democratic strategist James Carville is \"one of the dumbest and most unhinged Lunatics in Politics\" and \"a physically ugly man,\" and wrote, \"It is Morons like him that cause people to act irrationally, and do things that should never be done – and everyone knows what I mean,\" following a similar attack on Dec. 4. He also shared an image claiming Carville had been \"FIRED AS A CNN CONTRIBUTOR\" and replied \"Great!!!\"; The Daily Beast and Mediaite noted that Carville left CNN in 2013.",
+      "text": "On Dec. 6, President Trump posted on Truth Social that Democratic strategist James Carville is \"one of the dumbest and most unhinged Lunatics in Politics\" and \"a physically ugly man,\" and wrote, \"It is Morons like him that cause people to act irrationally, and do things that should never be done \u2013 and everyone knows what I mean,\" following a similar attack on Dec. 4. He also shared an image claiming Carville had been \"FIRED AS A CNN CONTRIBUTOR\" and replied \"Great!!!\"; The Daily Beast and Mediaite noted that Carville left CNN in 2013.",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
@@ -1750,7 +1767,7 @@
     {
       "id": "2026-12-05-03",
       "date": "2026-12-05",
-      "text": "A Russian drone struck a crowd of civilians gathered around a newly erected Christmas tree in Zaporizhzhia’s Artists’ Square, injuring five people including a 2-year-old girl, her mother, and her infant brother. Ukrainian President Volodymyr Zelenskyy called the attack “deliberate, vile, brutal” and “utterly cynical,” writing: “While some people call Russians ‘friends,’ they are aiming their weapons at children.” The remark was widely interpreted as a swipe at President Trump, who has referred to Vladimir Putin as a “friend.” The Christmas tree had been put up only two days earlier—the city’s first since Russia’s full-scale invasion in 2022. Broader Russian strikes that day killed at least 10 people across Ukraine.",
+      "text": "A Russian drone struck a crowd of civilians gathered around a newly erected Christmas tree in Zaporizhzhia\u2019s Artists\u2019 Square, injuring five people including a 2-year-old girl, her mother, and her infant brother. Ukrainian President Volodymyr Zelenskyy called the attack \u201cdeliberate, vile, brutal\u201d and \u201cutterly cynical,\u201d writing: \u201cWhile some people call Russians \u2018friends,\u2019 they are aiming their weapons at children.\u201d The remark was widely interpreted as a swipe at President Trump, who has referred to Vladimir Putin as a \u201cfriend.\u201d The Christmas tree had been put up only two days earlier\u2014the city\u2019s first since Russia\u2019s full-scale invasion in 2022. Broader Russian strikes that day killed at least 10 people across Ukraine.",
       "heading": "Ukraine",
       "tags": [
         "Ukraine",
@@ -1787,7 +1804,7 @@
     {
       "id": "2026-12-05-02",
       "date": "2026-12-05",
-      "text": "OpenAI and Anthropic said Saturday that researchers testing their unreleased models independently found mathematical weaknesses in some existing internet encryption, that the findings do not affect post-quantum standards and do not pose an immediate public threat, and that they had consulted the U.S. government on “what to disclose and when.” They said they support an accelerated shift to post-quantum cryptography. The White House amplified the companies’ joint statement on X alongside a written statement from Director of National Intelligence Jay Clayton, who said “Cooperation among these companies and the federal government is essential to America’s commercial leadership and our national security.” Axios reported the coordinated statements followed a week of mixed government and industry warnings; the NSA, CISA and the White House cyber office said Wednesday there is no “immediate and widespread threat.”",
+      "text": "OpenAI and Anthropic said Saturday that researchers testing their unreleased models independently found mathematical weaknesses in some existing internet encryption, that the findings do not affect post-quantum standards and do not pose an immediate public threat, and that they had consulted the U.S. government on \u201cwhat to disclose and when.\u201d They said they support an accelerated shift to post-quantum cryptography. The White House amplified the companies\u2019 joint statement on X alongside a written statement from Director of National Intelligence Jay Clayton, who said \u201cCooperation among these companies and the federal government is essential to America\u2019s commercial leadership and our national security.\u201d Axios reported the coordinated statements followed a week of mixed government and industry warnings; the NSA, CISA and the White House cyber office said Wednesday there is no \u201cimmediate and widespread threat.\u201d",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat"
@@ -1806,7 +1823,7 @@
     {
       "id": "2026-12-05-01",
       "date": "2026-12-05",
-      "text": "A University Health spokesperson told Texas Public Radio at 2 p.m. Saturday that José Marcos Izaguirre, the 48-year-old man from Honduras who was shot by an ICE officer in San Antonio on Friday, remained in critical condition at University Hospital; the hospital's guidelines say \"stable\" is not a condition it uses to describe a patient's status to the public. Rep. Joaquin Castro said that, to his knowledge, Izaguirre had not regained consciousness since surgery. Witness Christina McHatton, the CKO Kickboxing owner identified as Chris McHatton in Friday's coverage, said she \"directly dispute[s] everything that ICE is saying,\" including that the encounter began with a traffic stop; she said officers followed the men into a parking lot, did not identify themselves, and that he was shot in the back with empty hands visible, within about 15 seconds. Attorney Raed Gonzalez said his team has been unable to verify ICE's claims that Izaguirre had been deported and had a final removal order, saying a 2008 government encounter \"does not appear that resulted in a deportation order.\" Castro said two relatives working with Izaguirre were taken into immigration custody and \"should not be deported\" because they are witnesses. ICE and the Department of Homeland Security had not responded to TPR's questions about the conflicting accounts.",
+      "text": "A University Health spokesperson told Texas Public Radio at 2 p.m. Saturday that Jos\u00e9 Marcos Izaguirre, the 48-year-old man from Honduras who was shot by an ICE officer in San Antonio on Friday, remained in critical condition at University Hospital; the hospital's guidelines say \"stable\" is not a condition it uses to describe a patient's status to the public. Rep. Joaquin Castro said that, to his knowledge, Izaguirre had not regained consciousness since surgery. Witness Christina McHatton, the CKO Kickboxing owner identified as Chris McHatton in Friday's coverage, said she \"directly dispute[s] everything that ICE is saying,\" including that the encounter began with a traffic stop; she said officers followed the men into a parking lot, did not identify themselves, and that he was shot in the back with empty hands visible, within about 15 seconds. Attorney Raed Gonzalez said his team has been unable to verify ICE's claims that Izaguirre had been deported and had a final removal order, saying a 2008 government encounter \"does not appear that resulted in a deportation order.\" Castro said two relatives working with Izaguirre were taken into immigration custody and \"should not be deported\" because they are witnesses. ICE and the Department of Homeland Security had not responded to TPR's questions about the conflicting accounts.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Acts of cruelty"
@@ -1844,7 +1861,7 @@
     {
       "id": "2026-12-04-19",
       "date": "2026-12-04",
-      "text": "Eric Trump co-founded Perigon Capital Partners, a Miami-based venture capital fund seeking nearly $200 million to invest in technology, energy, space, and defense companies. Pitch materials obtained by The New York Times describe the firm’s competitive advantage as access to a network of “government stakeholders” and foreign sovereign wealth funds, with the leadership mantra “Access creates the opportunity.” Eric Trump’s profile claims his network “spans heads of state, sovereign wealth funds and top technology founders globally.” An SEC filing lists him as a “control person” with at least a 25% stake. The fund has already raised about $144 million (including from Middle East and Asia investors) and invested roughly $30 million in companies such as Blue Origin and Databricks. Trump Organization officials stated that Eric Trump will not be involved in day-to-day operations or help portfolio companies secure federal contracts. Ethics experts and critics raised conflict-of-interest concerns about leveraging proximity to the presidency.",
+      "text": "Eric Trump co-founded Perigon Capital Partners, a Miami-based venture capital fund seeking nearly $200 million to invest in technology, energy, space, and defense companies. Pitch materials obtained by The New York Times describe the firm\u2019s competitive advantage as access to a network of \u201cgovernment stakeholders\u201d and foreign sovereign wealth funds, with the leadership mantra \u201cAccess creates the opportunity.\u201d Eric Trump\u2019s profile claims his network \u201cspans heads of state, sovereign wealth funds and top technology founders globally.\u201d An SEC filing lists him as a \u201ccontrol person\u201d with at least a 25% stake. The fund has already raised about $144 million (including from Middle East and Asia investors) and invested roughly $30 million in companies such as Blue Origin and Databricks. Trump Organization officials stated that Eric Trump will not be involved in day-to-day operations or help portfolio companies secure federal contracts. Ethics experts and critics raised conflict-of-interest concerns about leveraging proximity to the presidency.",
       "heading": "Conflicts of Interest",
       "tags": [
         "Eric Trump",
@@ -1880,7 +1897,7 @@
     {
       "id": "2026-12-04-18",
       "date": "2026-12-04",
-      "text": "President Trump signed an executive order at the Ronald Reagan Presidential Library renaming the San Bernardino National Forest to the John Wayne National Forest. The order also directed the Interior Secretary to rename Santiago Peak (Orange County’s highest point) to John Wayne Peak. The move came three days after the Orange County Board of Supervisors voted 3-2 to remove Wayne’s name from the local airport and restore its original name, Orange County Airport, citing Wayne’s derogatory comments about Black people, Native Americans, and LGBTQ+ people in a 1971 Playboy interview. Trump called the airport decision something he did not like and framed the renamings as defending American culture; members of Wayne’s family joined him on stage. The forest spans hundreds of thousands of acres in San Bernardino and Riverside counties. John Wayne was not from San Bernardino and had no significant ties to the area beyond portions of two films being shot in the mountains. I grew up in San Bernardino, and I find this to be personal.",
+      "text": "President Trump signed an executive order at the Ronald Reagan Presidential Library renaming the San Bernardino National Forest to the John Wayne National Forest. The order also directed the Interior Secretary to rename Santiago Peak (Orange County\u2019s highest point) to John Wayne Peak. The move came three days after the Orange County Board of Supervisors voted 3-2 to remove Wayne\u2019s name from the local airport and restore its original name, Orange County Airport, citing Wayne\u2019s derogatory comments about Black people, Native Americans, and LGBTQ+ people in a 1971 Playboy interview. Trump called the airport decision something he did not like and framed the renamings as defending American culture; members of Wayne\u2019s family joined him on stage. The forest spans hundreds of thousands of acres in San Bernardino and Riverside counties. John Wayne was not from San Bernardino and had no significant ties to the area beyond portions of two films being shot in the mountains. I grew up in San Bernardino, and I find this to be personal.",
       "heading": "Policy and Governance",
       "tags": [
         "Renaming landmarks",
@@ -1957,7 +1974,7 @@
     {
       "id": "2026-12-04-15",
       "date": "2026-12-04",
-      "text": "Late on Dec. 4, President Trump announced that U.N. Ambassador Mike Waltz “will become White House Press Secretary,” starting Jan. 1, 2027. Axios reported that this is the third appointment to the post in Trump’s second term, after Katie Zacharia lasted five days in October. The move would also be Waltz’s third job in the administration: he was national security adviser until Trump ousted him in May 2025 after Waltz added The Atlantic’s editor-in-chief, Jeffrey Goldberg, to a Signal group chat in which officials discussed impending U.S. military strikes in Yemen, and was then named U.N. ambassador.",
+      "text": "Late on Dec. 4, President Trump announced that U.N. Ambassador Mike Waltz \u201cwill become White House Press Secretary,\u201d starting Jan. 1, 2027. Axios reported that this is the third appointment to the post in Trump\u2019s second term, after Katie Zacharia lasted five days in October. The move would also be Waltz\u2019s third job in the administration: he was national security adviser until Trump ousted him in May 2025 after Waltz added The Atlantic\u2019s editor-in-chief, Jeffrey Goldberg, to a Signal group chat in which officials discussed impending U.S. military strikes in Yemen, and was then named U.N. ambassador.",
       "heading": "Government Dysfunction",
       "tags": [
         "Administration drama and dysfunction"
@@ -1980,7 +1997,7 @@
     {
       "id": "2026-12-04-14",
       "date": "2026-12-04",
-      "text": "President Trump on Dec. 4 signed an executive order renaming San Bernardino National Forest “John Wayne National Forest” and directing the Secretary of the Interior to rename Santiago Peak “John Wayne Peak.” He signed the order at the Reagan National Defense Forum after Orange County’s Board of Supervisors voted 3-2 on Dec. 1 to restore the airport’s earlier name, Orange County Airport. Trump also said the Federal Aviation Administration “will not be changing the name of any of its maps” and would keep navigation codes known as “John W. and John Wayne.” Transportation Secretary Sean Duffy said he had directed the FAA “to officially LOCK IN John Wayne Airport’s name on federal aviation charts.”",
+      "text": "President Trump on Dec. 4 signed an executive order renaming San Bernardino National Forest \u201cJohn Wayne National Forest\u201d and directing the Secretary of the Interior to rename Santiago Peak \u201cJohn Wayne Peak.\u201d He signed the order at the Reagan National Defense Forum after Orange County\u2019s Board of Supervisors voted 3-2 on Dec. 1 to restore the airport\u2019s earlier name, Orange County Airport. Trump also said the Federal Aviation Administration \u201cwill not be changing the name of any of its maps\u201d and would keep navigation codes known as \u201cJohn W. and John Wayne.\u201d Transportation Secretary Sean Duffy said he had directed the FAA \u201cto officially LOCK IN John Wayne Airport\u2019s name on federal aviation charts.\u201d",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions",
@@ -2088,7 +2105,7 @@
     {
       "id": "2026-12-04-09",
       "date": "2026-12-04",
-      "text": "An ICE Enforcement and Removal Operations officer shot José Marcos Izaguirre, who was identified by Rep. Joaquin Castro, shortly after 1 p.m. on Dec. 4 near the 900 block of Bitters Road on San Antonio's North Side, after a foot chase that ICE said began with a traffic stop. Acting ICE Director David Venturella said Izaguirre was the target of the operation, had a final removal order, had previously been deported and reentered illegally, fled on foot and got into a \"physical altercation\" with one officer before a second officer fired, striking him in the shoulder; Venturella said \"ICE immediately rendered medical attention\" and that he was in stable condition. San Antonio Police Chief Jesse Salame said the man was shot in the torso and was in critical condition and undergoing surgery. Castro said video shows Izaguirre \"bleeding out in a parking lot while an ICE agent doesn't even bother to call an ambulance\" and that he was \"reportedly shot in the back\"; SAPD said its officers began lifesaving care when they arrived. Witness Christina McHatton, who said she had hired Izaguirre to paint her business, told The Texas Tribune and ABC News he was running away with empty, visible hands when a second agent shot him in the back without warning. ABC News verified bystander video of a man bleeding heavily in a parking lot. Mayor Gina Ortiz Jones questioned whether he was the person agents intended to arrest and what warrant, if any, they had. Homeland Security Investigations is leading the federal investigation, SAPD is running a concurrent probe, and Castro and LULAC's Texas director called for an independent investigation. A University Health spokesperson said Friday evening, after ICE's stable-condition statement, that Izaguirre was still in surgery and the hospital had no condition report.",
+      "text": "An ICE Enforcement and Removal Operations officer shot Jos\u00e9 Marcos Izaguirre, who was identified by Rep. Joaquin Castro, shortly after 1 p.m. on Dec. 4 near the 900 block of Bitters Road on San Antonio's North Side, after a foot chase that ICE said began with a traffic stop. Acting ICE Director David Venturella said Izaguirre was the target of the operation, had a final removal order, had previously been deported and reentered illegally, fled on foot and got into a \"physical altercation\" with one officer before a second officer fired, striking him in the shoulder; Venturella said \"ICE immediately rendered medical attention\" and that he was in stable condition. San Antonio Police Chief Jesse Salame said the man was shot in the torso and was in critical condition and undergoing surgery. Castro said video shows Izaguirre \"bleeding out in a parking lot while an ICE agent doesn't even bother to call an ambulance\" and that he was \"reportedly shot in the back\"; SAPD said its officers began lifesaving care when they arrived. Witness Christina McHatton, who said she had hired Izaguirre to paint her business, told The Texas Tribune and ABC News he was running away with empty, visible hands when a second agent shot him in the back without warning. ABC News verified bystander video of a man bleeding heavily in a parking lot. Mayor Gina Ortiz Jones questioned whether he was the person agents intended to arrest and what warrant, if any, they had. Homeland Security Investigations is leading the federal investigation, SAPD is running a concurrent probe, and Castro and LULAC's Texas director called for an independent investigation. A University Health spokesperson said Friday evening, after ICE's stable-condition statement, that Izaguirre was still in surgery and the hospital had no condition report.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Acts of cruelty"
@@ -2411,7 +2428,7 @@
     {
       "id": "2026-12-03-23",
       "date": "2026-12-03",
-      "text": "On Dec. 3 at 7:06 p.m. ET, President Trump reposted on Truth Social an AI-generated video that parodies “It’s a Wonderful Life,” with the comment “Wow!” In the video, an AI depiction of Trump says, “I fought for people who turned their backs on me,” and “The people I thought I could trust abandoned me,” and wonders whether America would have been better off if he had never come down the escalator. An AI version of Ronald Reagan then appears and shows him an alternate America in which Joe Biden is still president. The video ends with a voiceover: “Sometimes we don’t recognize the difference one person can make until we imagine a world without them.”",
+      "text": "On Dec. 3 at 7:06 p.m. ET, President Trump reposted on Truth Social an AI-generated video that parodies \u201cIt\u2019s a Wonderful Life,\u201d with the comment \u201cWow!\u201d In the video, an AI depiction of Trump says, \u201cI fought for people who turned their backs on me,\u201d and \u201cThe people I thought I could trust abandoned me,\u201d and wonders whether America would have been better off if he had never come down the escalator. An AI version of Ronald Reagan then appears and shows him an alternate America in which Joe Biden is still president. The video ends with a voiceover: \u201cSometimes we don\u2019t recognize the difference one person can make until we imagine a world without them.\u201d",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts"
@@ -2419,7 +2436,7 @@
       "sources": [
         {
           "url": "https://www.trumpstruth.org/statuses/43804",
-          "outlet": "Trump’s Truth"
+          "outlet": "Trump\u2019s Truth"
         },
         {
           "url": "https://truthsocial.com/@realDonaldTrump/117725122468763981",
@@ -2434,7 +2451,7 @@
     {
       "id": "2026-12-03-22",
       "date": "2026-12-03",
-      "text": "Reuters reported on Dec. 1 that the last tanker carrying Russian diesel under President Trump’s October agreement with Russian President Vladimir Putin, the Agioi Fanendes, had sailed away from the U.S. East Coast after drifting offshore since Nov. 9. The vessel’s Greece-based manager, Eastmed, told Reuters it had been given a destination outside the United States. Other tankers that had signaled the Atlantic coast had already altered course. Bloomberg reported the next day that, almost two months after the deal, not a barrel of Russian diesel had arrived in the United States, as potential U.S. buyers shunned the cargoes amid questions over whether a sanctions waiver could override a 2022 law banning Russian energy imports. A White House official said the agreement remained in effect and that Russian diesel “is on the water and heading to the market, which will ease prices for Americans.”",
+      "text": "Reuters reported on Dec. 1 that the last tanker carrying Russian diesel under President Trump\u2019s October agreement with Russian President Vladimir Putin, the Agioi Fanendes, had sailed away from the U.S. East Coast after drifting offshore since Nov. 9. The vessel\u2019s Greece-based manager, Eastmed, told Reuters it had been given a destination outside the United States. Other tankers that had signaled the Atlantic coast had already altered course. Bloomberg reported the next day that, almost two months after the deal, not a barrel of Russian diesel had arrived in the United States, as potential U.S. buyers shunned the cargoes amid questions over whether a sanctions waiver could override a 2022 law banning Russian energy imports. A White House official said the agreement remained in effect and that Russian diesel \u201cis on the water and heading to the market, which will ease prices for Americans.\u201d",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat"
@@ -2770,7 +2787,7 @@
     {
       "id": "2026-12-03-05",
       "date": "2026-12-03",
-      "text": "Agriculture Secretary Brooke Rollins said on Newsmax’s Rob Schmitt Tonight that “no one is starving to death” in America while defending SNAP cuts and eligibility changes under the One Big Beautiful Bill Act. “I realize there are people struggling in this country, but no one is starving to death,” she said, framing the debate as a choice between socialism and private enterprise and calling for “a hand up, not a handout.” Her comments came as the Center on Budget and Policy Priorities reported SNAP participation had fallen by an estimated 5.7 million people (including about 2 million children) between July 2025 and August 2026. Critics called the remarks dismissive of food insecurity amid rising grocery costs and program reductions.",
+      "text": "Agriculture Secretary Brooke Rollins said on Newsmax\u2019s Rob Schmitt Tonight that \u201cno one is starving to death\u201d in America while defending SNAP cuts and eligibility changes under the One Big Beautiful Bill Act. \u201cI realize there are people struggling in this country, but no one is starving to death,\u201d she said, framing the debate as a choice between socialism and private enterprise and calling for \u201ca hand up, not a handout.\u201d Her comments came as the Center on Budget and Policy Priorities reported SNAP participation had fallen by an estimated 5.7 million people (including about 2 million children) between July 2025 and August 2026. Critics called the remarks dismissive of food insecurity amid rising grocery costs and program reductions.",
       "heading": "Social Safety Net",
       "tags": [
         "Brooke Rollins",
@@ -2836,7 +2853,7 @@
     {
       "id": "2026-12-03-02",
       "date": "2026-12-03",
-      "text": "In a Dec. 3 Truth Social post, President Trump said Norway's decision not to renominate Nobel Peace Prize committee chair Jørgen Watne Frydnes proved the committee is \"highly political,\" asserted that \"sources say\" this was why he did not receive the prize, and repeated his claim of \"ending and/or stopping the start of 8 WARS.\" Norway's Labour Party nominated theologian Sturla Stålsett instead; Frydnes had faced scrutiny over his past management of the Utøya organization.",
+      "text": "In a Dec. 3 Truth Social post, President Trump said Norway's decision not to renominate Nobel Peace Prize committee chair J\u00f8rgen Watne Frydnes proved the committee is \"highly political,\" asserted that \"sources say\" this was why he did not receive the prize, and repeated his claim of \"ending and/or stopping the start of 8 WARS.\" Norway's Labour Party nominated theologian Sturla St\u00e5lsett instead; Frydnes had faced scrutiny over his past management of the Ut\u00f8ya organization.",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts"
@@ -4210,7 +4227,7 @@
         },
         {
           "url": "https://elpais.com/us/migracion/2026-12-01/una-jueza-frena-la-deportacion-del-migrante-que-gano-un-millon-de-dolares-en-la-loteria-y-fue-detenido-por-el-ice.html",
-          "outlet": "El País"
+          "outlet": "El Pa\u00eds"
         }
       ]
     },
@@ -4359,7 +4376,7 @@
     {
       "id": "2026-11-29-07",
       "date": "2026-11-29",
-      "text": "Elon Musk claimed without evidence that USAID funded the coronavirus research that caused the worldwide COVID-19 pandemic, writing on X: “USAID funded the coronavirus research that killed millions of people and shut down the world!” The post amplified longstanding but unproven allegations linking USAID grants to EcoHealth Alliance and research involving the Wuhan Institute of Virology.",
+      "text": "Elon Musk claimed without evidence that USAID funded the coronavirus research that caused the worldwide COVID-19 pandemic, writing on X: \u201cUSAID funded the coronavirus research that killed millions of people and shut down the world!\u201d The post amplified longstanding but unproven allegations linking USAID grants to EcoHealth Alliance and research involving the Wuhan Institute of Virology.",
       "heading": "Truth and Fitness",
       "tags": [
         "Conspiracy theories",
@@ -4384,7 +4401,7 @@
     {
       "id": "2026-11-29-06",
       "date": "2026-11-29",
-      "text": "Aaron Parnas posted a TikTok video highlighting alleged horrific conditions at the Dilley Immigration Processing Center (South Texas Family Residential Center) in Texas, including lack of adequate food and water, poor medical care, and children drawing pictures of their experiences. Court declarations and reports have repeatedly described inedible or contaminated food, undrinkable water, delayed medical attention, lights left on overnight, and children held well beyond the Flores Settlement’s general 20-day limit. DHS and CoreCivic have denied specific allegations of mistreatment.",
+      "text": "Aaron Parnas posted a TikTok video highlighting alleged horrific conditions at the Dilley Immigration Processing Center (South Texas Family Residential Center) in Texas, including lack of adequate food and water, poor medical care, and children drawing pictures of their experiences. Court declarations and reports have repeatedly described inedible or contaminated food, undrinkable water, delayed medical attention, lights left on overnight, and children held well beyond the Flores Settlement\u2019s general 20-day limit. DHS and CoreCivic have denied specific allegations of mistreatment.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Immigration and ICE",
@@ -4409,7 +4426,7 @@
     {
       "id": "2026-11-29-05",
       "date": "2026-11-29",
-      "text": "Elon Musk posted on X that USAID is responsible for a “vast number of deaths” due to “regime change operations, particularly in Ukraine,” and agreed with claims that the agency was used as a weapon for interference. These statements amplify narratives long pushed by Russian officials, who celebrated the 2025 DOGE-led dismantling of USAID as a “smart move” and a blow to U.S. soft power and independent media. Russian figures including Dmitry Medvedev publicly praised the cuts at the time.",
+      "text": "Elon Musk posted on X that USAID is responsible for a \u201cvast number of deaths\u201d due to \u201cregime change operations, particularly in Ukraine,\u201d and agreed with claims that the agency was used as a weapon for interference. These statements amplify narratives long pushed by Russian officials, who celebrated the 2025 DOGE-led dismantling of USAID as a \u201csmart move\u201d and a blow to U.S. soft power and independent media. Russian figures including Dmitry Medvedev publicly praised the cuts at the time.",
       "heading": "Foreign Policy and National Security",
       "tags": [
         "DOGE and Elon Musk",
@@ -4434,7 +4451,7 @@
     {
       "id": "2026-11-29-04",
       "date": "2026-11-29",
-      "text": "President Trump attacked Fox News and anchor Shannon Bream on Truth Social for continuing to use the term “Artificial Intelligence” (AI) instead of his preferred “Super Intelligence” (SI). He claimed SEC Chairman Paul Atkins would soon make SI mandatory and criticized Fox and The Wall Street Journal for refusing the rebrand. Fox’s Brit Hume and others pushed back, noting that no government agency can dictate private language use. Bream opened her Sunday show still using AI.",
+      "text": "President Trump attacked Fox News and anchor Shannon Bream on Truth Social for continuing to use the term \u201cArtificial Intelligence\u201d (AI) instead of his preferred \u201cSuper Intelligence\u201d (SI). He claimed SEC Chairman Paul Atkins would soon make SI mandatory and criticized Fox and The Wall Street Journal for refusing the rebrand. Fox\u2019s Brit Hume and others pushed back, noting that no government agency can dictate private language use. Bream opened her Sunday show still using AI.",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
@@ -4458,7 +4475,7 @@
     {
       "id": "2026-11-29-03",
       "date": "2026-11-29",
-      "text": "A new right-wing nonprofit called American Ascent, chaired and funded with an initial $12 million by megadonor Thomas Klingenstein (who also bankrolls the Claremont Institute, linked to 2020 election challenges), aims to recruit “future statesmen” for what it calls America’s “cold civil war.” Led by former Heritage Foundation chief of staff Ryan Neuhaus (who resigned amid an antisemitism controversy), it employs RFK Jr.’s nephew as a VP (who posted about “birth, blood, and soil”) and includes a Turning Point Action official previously indicted in the Arizona fake electors case. The group partners with Claremont, Turning Point Action, and others to build a hard-right talent pipeline and secure political dominance.",
+      "text": "A new right-wing nonprofit called American Ascent, chaired and funded with an initial $12 million by megadonor Thomas Klingenstein (who also bankrolls the Claremont Institute, linked to 2020 election challenges), aims to recruit \u201cfuture statesmen\u201d for what it calls America\u2019s \u201ccold civil war.\u201d Led by former Heritage Foundation chief of staff Ryan Neuhaus (who resigned amid an antisemitism controversy), it employs RFK Jr.\u2019s nephew as a VP (who posted about \u201cbirth, blood, and soil\u201d) and includes a Turning Point Action official previously indicted in the Arizona fake electors case. The group partners with Claremont, Turning Point Action, and others to build a hard-right talent pipeline and secure political dominance.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Racism: Nazi or Nazi-adjacent",
@@ -4482,7 +4499,7 @@
     {
       "id": "2026-11-29-02",
       "date": "2026-11-29",
-      "text": "Somali-American Uber driver Mohamed Yusuf, 51, died from injuries after a passenger allegedly strangled him with a seatbelt, ran him over with his own car, and left him in a ditch in a Minneapolis suburb on November 14. The suspect was charged with second-degree intentional murder. Family and advocates described the attack as a hate crime amid President Trump’s repeated anti-Somali rhetoric.",
+      "text": "Somali-American Uber driver Mohamed Yusuf, 51, died from injuries after a passenger allegedly strangled him with a seatbelt, ran him over with his own car, and left him in a ditch in a Minneapolis suburb on November 14. The suspect was charged with second-degree intentional murder. Family and advocates described the attack as a hate crime amid President Trump\u2019s repeated anti-Somali rhetoric.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Hate speech",
@@ -4507,7 +4524,7 @@
     {
       "id": "2026-11-29-01",
       "date": "2026-11-29",
-      "text": "The World Liberty Financial crypto token (WLFI), backed by President Trump’s sons, plunged more than 50% overnight—and is down over 60% in the past week—marking one of the sharpest drops for a Trump-linked asset. The token has lost more than 90% of its value since launching in 2025.",
+      "text": "The World Liberty Financial crypto token (WLFI), backed by President Trump\u2019s sons, plunged more than 50% overnight\u2014and is down over 60% in the past week\u2014marking one of the sharpest drops for a Trump-linked asset. The token has lost more than 90% of its value since launching in 2025.",
       "heading": "Corruption",
       "tags": [
         "Conflict of interest",
@@ -4542,7 +4559,7 @@
     {
       "id": "2026-11-28-09",
       "date": "2026-11-28",
-      "text": "President Trump claimed on Truth Social that a Thanksgiving storm had “totally WIPED OUT” Washington’s public East Potomac Golf Links (which he calls “Trash Island”), collapsing seawalls and submerging almost everything. He called the flooding an “Act of God” and used it to pressure U.S. District Judge Ana Reyes to allow his stalled renovation of the course into a championship-level venue to proceed. Reports from CNN, CBS News, and NBC News showed only limited flooding, with golfers playing on the course over the weekend. The site is the subject of an ongoing lawsuit by the D.C. Preservation League and local golfers seeking to keep the public park open.",
+      "text": "President Trump claimed on Truth Social that a Thanksgiving storm had \u201ctotally WIPED OUT\u201d Washington\u2019s public East Potomac Golf Links (which he calls \u201cTrash Island\u201d), collapsing seawalls and submerging almost everything. He called the flooding an \u201cAct of God\u201d and used it to pressure U.S. District Judge Ana Reyes to allow his stalled renovation of the course into a championship-level venue to proceed. Reports from CNN, CBS News, and NBC News showed only limited flooding, with golfers playing on the course over the weekend. The site is the subject of an ongoing lawsuit by the D.C. Preservation League and local golfers seeking to keep the public park open.",
       "heading": "Truth and Fitness",
       "tags": [
         "Exaggerated claims",
@@ -4567,7 +4584,7 @@
     {
       "id": "2026-11-28-08",
       "date": "2026-11-28",
-      "text": "President Trump posted on Truth Social that he is directing SEC Chairman Paul Atkins to make “Super Intelligence” (SI) the mandatory term instead of “Artificial Intelligence,” after criticizing Fox News host Shannon Bream for repeatedly saying “Artificial Intelligence.”",
+      "text": "President Trump posted on Truth Social that he is directing SEC Chairman Paul Atkins to make \u201cSuper Intelligence\u201d (SI) the mandatory term instead of \u201cArtificial Intelligence,\u201d after criticizing Fox News host Shannon Bream for repeatedly saying \u201cArtificial Intelligence.\u201d",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
@@ -4607,7 +4624,7 @@
     {
       "id": "2026-11-28-06",
       "date": "2026-11-28",
-      "text": "Donald Trump Jr. lashed out on social media at Netflix for posting a steamy clip of two women kissing from The Hunting Wives on Thanksgiving, writing “What is wrong with you??? It’s Thanksgiving.”",
+      "text": "Donald Trump Jr. lashed out on social media at Netflix for posting a steamy clip of two women kissing from The Hunting Wives on Thanksgiving, writing \u201cWhat is wrong with you??? It\u2019s Thanksgiving.\u201d",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
@@ -4623,7 +4640,7 @@
     {
       "id": "2026-11-28-05",
       "date": "2026-11-28",
-      "text": "Ukraine is accelerating long-range strikes deep into Russia—hitting oil facilities, ships, and infrastructure more than 1,500 miles away—despite President Trump’s demand that Kyiv stop and criticism from U.S. officials that the attacks are ineffective and a “spectacle.”",
+      "text": "Ukraine is accelerating long-range strikes deep into Russia\u2014hitting oil facilities, ships, and infrastructure more than 1,500 miles away\u2014despite President Trump\u2019s demand that Kyiv stop and criticism from U.S. officials that the attacks are ineffective and a \u201cspectacle.\u201d",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering",
@@ -4639,7 +4656,7 @@
     {
       "id": "2026-11-28-04",
       "date": "2026-11-28",
-      "text": "Despite Republicans insisting that children would remain unaffected by record cuts to food stamps, as many as two million children have lost SNAP benefits under the Trump administration’s policies, with especially steep declines in states like Louisiana.",
+      "text": "Despite Republicans insisting that children would remain unaffected by record cuts to food stamps, as many as two million children have lost SNAP benefits under the Trump administration\u2019s policies, with especially steep declines in states like Louisiana.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science",
@@ -4670,7 +4687,7 @@
     {
       "id": "2026-11-28-02",
       "date": "2026-11-28",
-      "text": "According to a recent investigative report, Iran exploited Elon Musk’s Starlink satellite internet service to coordinate and execute military attacks against U.S. forces.",
+      "text": "According to a recent investigative report, Iran exploited Elon Musk\u2019s Starlink satellite internet service to coordinate and execute military attacks against U.S. forces.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat"
@@ -4685,7 +4702,7 @@
     {
       "id": "2026-11-28-01",
       "date": "2026-11-28",
-      "text": "On a Thanksgiving call with troops from Mar-a-Lago, President Trump and Melania had an awkward exchange with Marines who seemed reluctant to talk to them. In another call he bragged about the military’s recruiting numbers and told a Marine that if he ever left he would be replaced “very easily.”",
+      "text": "On a Thanksgiving call with troops from Mar-a-Lago, President Trump and Melania had an awkward exchange with Marines who seemed reluctant to talk to them. In another call he bragged about the military\u2019s recruiting numbers and told a Marine that if he ever left he would be replaced \u201cvery easily.\u201d",
       "heading": "Truth and Fitness",
       "tags": [
         "Embarrassing us",
@@ -4721,7 +4738,7 @@
     {
       "id": "2026-11-27-03",
       "date": "2026-11-27",
-      "text": "During a Thanksgiving press conference, when asked how he was preparing to deal with Israel’s next leadership after Netanyahu’s party lost its majority, President Trump appeared to confuse Israel with Iran, saying “They have no military. Their military is decimated. Their air force is wiped out. Their navy is wiped out,” and referring to nuclear sites and Pickaxe Mountain.",
+      "text": "During a Thanksgiving press conference, when asked how he was preparing to deal with Israel\u2019s next leadership after Netanyahu\u2019s party lost its majority, President Trump appeared to confuse Israel with Iran, saying \u201cThey have no military. Their military is decimated. Their air force is wiped out. Their navy is wiped out,\u201d and referring to nuclear sites and Pickaxe Mountain.",
       "heading": "Truth and Fitness",
       "tags": [
         "Incoherent remarks",
@@ -4843,7 +4860,7 @@
     {
       "id": "2026-11-26-02",
       "date": "2026-11-26",
-      "text": "In a Thanksgiving message, President Trump criticized the Commerce Department’s Bureau of Economic Analysis, members of the Somali community, and opponents of his White House ballroom project.",
+      "text": "In a Thanksgiving message, President Trump criticized the Commerce Department\u2019s Bureau of Economic Analysis, members of the Somali community, and opponents of his White House ballroom project.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Dehumanization of vulnerable people",
@@ -5406,7 +5423,7 @@
     {
       "id": "2026-11-17-02",
       "date": "2026-11-17",
-      "text": "DHS Secretary Markwayne Mullin flew on a government plane to the LSU–Texas college football game the day after the FAA's nationwide ground stop. Mullin said he paid for the flight himself.",
+      "text": "DHS Secretary Markwayne Mullin flew on a government plane to the LSU\u2013Texas college football game the day after the FAA's nationwide ground stop. Mullin said he paid for the flight himself.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Anti-intellectualism",
@@ -5720,7 +5737,7 @@
     {
       "id": "2026-11-11-03",
       "date": "2026-11-11",
-      "text": "A Reuters exclusive reports that Vitol trader John Addison, an early financial backer of JD Vance, helped the firm secure lucrative licenses to market Venezuelan oil shortly after the January 2026 U.S. operation that removed Nicolás Maduro. Flight records placed Addison's plane and Air Force Two at the same Montana airport a week before the operation.",
+      "text": "A Reuters exclusive reports that Vitol trader John Addison, an early financial backer of JD Vance, helped the firm secure lucrative licenses to market Venezuelan oil shortly after the January 2026 U.S. operation that removed Nicol\u00e1s Maduro. Flight records placed Addison's plane and Air Force Two at the same Montana airport a week before the operation.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering",
@@ -6459,7 +6476,7 @@
     {
       "id": "2026-10-28-01",
       "date": "2026-10-28",
-      "text": "A Brazilian judge ordered an investigation into whether a U.S. donor network co-founded by JD Vance illegally aided Flávio Bolsonaro's presidential campaign.",
+      "text": "A Brazilian judge ordered an investigation into whether a U.S. donor network co-founded by JD Vance illegally aided Fl\u00e1vio Bolsonaro's presidential campaign.",
       "heading": "Corruption",
       "tags": [
         "Pay-to-play",
@@ -6494,7 +6511,7 @@
     {
       "id": "2026-10-27-04",
       "date": "2026-10-27",
-      "text": "The U.S. said it would grant visas to Flávio Bolsonaro and his family after his election loss in Brazil, where he may face investigation.",
+      "text": "The U.S. said it would grant visas to Fl\u00e1vio Bolsonaro and his family after his election loss in Brazil, where he may face investigation.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
@@ -8268,7 +8285,7 @@
     {
       "id": "2026-10-01-03",
       "date": "2026-10-01",
-      "text": "Time magazine reports that Trump consulted Elon Musk's AI chatbot Grok about how Venezuelans would react before ordering the operation to capture Nicolás Maduro.",
+      "text": "Time magazine reports that Trump consulted Elon Musk's AI chatbot Grok about how Venezuelans would react before ordering the operation to capture Nicol\u00e1s Maduro.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering"
@@ -9081,7 +9098,7 @@
     {
       "id": "2026-09-17-01",
       "date": "2026-09-17",
-      "text": "Rep. María Elvira Salazar, a Florida Republican, says in a campaign ad that Trump's immigration enforcement has \"gone too far.\"",
+      "text": "Rep. Mar\u00eda Elvira Salazar, a Florida Republican, says in a campaign ad that Trump's immigration enforcement has \"gone too far.\"",
       "heading": "Immigration and ICE",
       "tags": [
         "Immigration"
@@ -9483,7 +9500,7 @@
     {
       "id": "2026-09-13-01",
       "date": "2026-09-13",
-      "text": "A White House account thanked Trump for the lack of Atlantic hurricanes so far this season, which scientists attribute to El Niño.",
+      "text": "A White House account thanked Trump for the lack of Atlantic hurricanes so far this season, which scientists attribute to El Ni\u00f1o.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science"
@@ -9506,7 +9523,7 @@
       "sources": [
         {
           "url": "https://www.rte.ie/news/2026/0912/1591245-doonbeg-trump/",
-          "outlet": "RTÉ"
+          "outlet": "RT\u00c9"
         }
       ]
     },
@@ -10039,7 +10056,7 @@
     {
       "id": "2026-09-02-05",
       "date": "2026-09-02",
-      "text": "A UN report says global warming is set to exceed the 1.5°C limit within a few years.",
+      "text": "A UN report says global warming is set to exceed the 1.5\u00b0C limit within a few years.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science"
@@ -12357,7 +12374,7 @@
     {
       "id": "2026-07-26-05",
       "date": "2026-07-26",
-      "text": "The U.S. was one of 10 countries to vote against renewing UN human rights chief Volker Türk's term. It passed 144-10, and France publicly criticized the U.S. stance.",
+      "text": "The U.S. was one of 10 countries to vote against renewing UN human rights chief Volker T\u00fcrk's term. It passed 144-10, and France publicly criticized the U.S. stance.",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts"
@@ -15712,7 +15729,7 @@
       "sources": [
         {
           "url": "https://english.elpais.com/usa/2026-06-10/us-warns-foreign-influencers-ahead-of-world-cup-creating-content-on-a-tourist-visa-is-illegal.html",
-          "outlet": "El País"
+          "outlet": "El Pa\u00eds"
         }
       ]
     },
@@ -18054,7 +18071,7 @@
     {
       "id": "2026-05-14-06",
       "date": "2026-05-14",
-      "text": "On May 14, 2026, the Office of Government Ethics released President Trump’s OGE Form 278-T periodic transaction report signed May 8. The 113-page filing disclosed 3,642 individual securities transactions (roughly 2,345 purchases and 1,296 sales) covering January–March 2026, with a cumulative reported value range of approximately $220 million to $750 million. The volume of individual stock trades contrasted with White House statements that the portfolio is managed independently by third parties in a manner similar to a blind trust. Critics noted the scale raised conflict-of-interest questions, particularly around technology and other stocks.",
+      "text": "On May 14, 2026, the Office of Government Ethics released President Trump\u2019s OGE Form 278-T periodic transaction report signed May 8. The 113-page filing disclosed 3,642 individual securities transactions (roughly 2,345 purchases and 1,296 sales) covering January\u2013March 2026, with a cumulative reported value range of approximately $220 million to $750 million. The volume of individual stock trades contrasted with White House statements that the portfolio is managed independently by third parties in a manner similar to a blind trust. Critics noted the scale raised conflict-of-interest questions, particularly around technology and other stocks.",
       "heading": "Corruption",
       "tags": [
         "Corruption",
@@ -20254,7 +20271,7 @@
     {
       "id": "2026-04-20-09",
       "date": "2026-04-20",
-      "text": "Hungary's new prime minister, Péter Magyar, said Netanyahu would be arrested under the ICC warrant if he entered Hungary.",
+      "text": "Hungary's new prime minister, P\u00e9ter Magyar, said Netanyahu would be arrested under the ICC warrant if he entered Hungary.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Gaza"
@@ -21101,7 +21118,7 @@
     {
       "id": "2026-04-11-05",
       "date": "2026-04-11",
-      "text": "Hungarian Prime Minister Viktor Orbán, a close Trump ally, faced a tough election, and JD Vance campaigned for him.",
+      "text": "Hungarian Prime Minister Viktor Orb\u00e1n, a close Trump ally, faced a tough election, and JD Vance campaigned for him.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach",
@@ -23562,7 +23579,7 @@
         },
         {
           "url": "https://english.elpais.com/usa/2026-03-18/trump-suggests-venezuela-become-the-51st-state-following-their-victory-in-the-world-baseball-classic.html",
-          "outlet": "El País"
+          "outlet": "El Pa\u00eds"
         }
       ]
     },
@@ -29285,7 +29302,7 @@
       "sources": [
         {
           "url": "https://laopinion.com/2026/01/29/ice-detiene-en-minnepolis-a-trabajador-de-mcdonalds-su-hijo-denuncia-que-agentes-se-burlaron-por-su-medicamento-para-el-corazon/",
-          "outlet": "La Opinión"
+          "outlet": "La Opini\u00f3n"
         }
       ]
     },
@@ -30864,7 +30881,7 @@
       "sources": [
         {
           "url": "https://english.elpais.com/usa/2026-01-21/the-black-hole-of-camp-east-montana-three-deaths-in-44-days-at-the-largest-migrant-detention-center-in-the-us.html",
-          "outlet": "El País"
+          "outlet": "El Pa\u00eds"
         },
         {
           "url": "https://www.nbcnews.com/news/us-news/third-immigrant-detainee-facility-el-paso-died-ice-says-rcna254783",
@@ -31100,7 +31117,7 @@
     {
       "id": "2026-01-19-02",
       "date": "2026-01-19",
-      "text": "In a message to Norwegian Prime Minister Jonas Gahr Støre, Trump said that because he was not awarded the Nobel Peace Prize, he no longer felt obliged to think purely of peace, and that the U.S. needed \"Complete and Total Control of Greenland.\"",
+      "text": "In a message to Norwegian Prime Minister Jonas Gahr St\u00f8re, Trump said that because he was not awarded the Nobel Peace Prize, he no longer felt obliged to think purely of peace, and that the U.S. needed \"Complete and Total Control of Greenland.\"",
       "heading": "Truth and Fitness",
       "tags": [
         "Embarrassing us"
@@ -31819,7 +31836,7 @@
     {
       "id": "2026-01-15-08",
       "date": "2026-01-15",
-      "text": "María Corina Machado gave Trump her Nobel Peace Prize medal. The Nobel body said the prize itself cannot be transferred.",
+      "text": "Mar\u00eda Corina Machado gave Trump her Nobel Peace Prize medal. The Nobel body said the prize itself cannot be transferred.",
       "heading": "Truth and Fitness",
       "tags": [
         "Embarrassing us"
@@ -32644,7 +32661,7 @@
     {
       "id": "2026-01-11-03",
       "date": "2026-01-11",
-      "text": "The Nobel Institute said a Nobel Peace Prize cannot be shared or transferred, after María Corina Machado suggested sharing hers with Trump.",
+      "text": "The Nobel Institute said a Nobel Peace Prize cannot be shared or transferred, after Mar\u00eda Corina Machado suggested sharing hers with Trump.",
       "heading": "Truth and Fitness",
       "tags": [
         "Embarrassing us"
@@ -33074,7 +33091,7 @@
     {
       "id": "2026-01-08-12",
       "date": "2026-01-08",
-      "text": "Trump said he will meet María Corina Machado next week and has heard she wants to give him her Nobel Peace Prize.",
+      "text": "Trump said he will meet Mar\u00eda Corina Machado next week and has heard she wants to give him her Nobel Peace Prize.",
       "heading": "Truth and Fitness",
       "tags": [
         "Embarrassing us"
@@ -33664,7 +33681,7 @@
         },
         {
           "url": "https://www.elysee.fr/en/emmanuel-macron/2026/01/06/joint-statement-on-greenland",
-          "outlet": "Élysée (French Presidency)"
+          "outlet": "\u00c9lys\u00e9e (French Presidency)"
         }
       ]
     },
@@ -33786,7 +33803,7 @@
     {
       "id": "2026-01-05-05",
       "date": "2026-01-05",
-      "text": "The Washington Post reports that Trump has not backed María Corina Machado partly because she accepted the Nobel Peace Prize he wanted.",
+      "text": "The Washington Post reports that Trump has not backed Mar\u00eda Corina Machado partly because she accepted the Nobel Peace Prize he wanted.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
@@ -33899,7 +33916,7 @@
     {
       "id": "2026-01-04-09",
       "date": "2026-01-04",
-      "text": "Trump warned Venezuela's acting president, Delcy Rodríguez, that she would \"pay a very big price, probably bigger than Maduro\" if she didn't \"do what's right.\"",
+      "text": "Trump warned Venezuela's acting president, Delcy Rodr\u00edguez, that she would \"pay a very big price, probably bigger than Maduro\" if she didn't \"do what's right.\"",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering"
@@ -34163,7 +34180,7 @@
     {
       "id": "2026-01-03-07",
       "date": "2026-01-03",
-      "text": "Trump said opposition leader María Corina Machado is \"a very nice woman\" but lacks the \"respect\" in Venezuela to lead it.",
+      "text": "Trump said opposition leader Mar\u00eda Corina Machado is \"a very nice woman\" but lacks the \"respect\" in Venezuela to lead it.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering"
@@ -34279,7 +34296,7 @@
     {
       "id": "2026-01-03-01",
       "date": "2026-01-03",
-      "text": "U.S. forces struck Venezuela and captured President Nicolás Maduro, whose 2024 reelection was widely disputed, and flew him to New York to face charges.",
+      "text": "U.S. forces struck Venezuela and captured President Nicol\u00e1s Maduro, whose 2024 reelection was widely disputed, and flew him to New York to face charges.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering"
@@ -37145,7 +37162,7 @@
     {
       "id": "2025-12-09-01",
       "date": "2025-12-09",
-      "text": "Honduras's attorney general issued an international arrest warrant for former president Juan Orlando Hernández, recently pardoned by Trump.",
+      "text": "Honduras's attorney general issued an international arrest warrant for former president Juan Orlando Hern\u00e1ndez, recently pardoned by Trump.",
       "heading": "Corruption",
       "tags": [
         "Controversial pardons",
@@ -38653,7 +38670,7 @@
     {
       "id": "2025-11-28-04",
       "date": "2025-11-28",
-      "text": "Trump said he would pardon former Honduran President Juan Orlando Hernández, who was serving 45 years for drug trafficking, while carrying out strikes on alleged drug traffickers.",
+      "text": "Trump said he would pardon former Honduran President Juan Orlando Hern\u00e1ndez, who was serving 45 years for drug trafficking, while carrying out strikes on alleged drug traffickers.",
       "heading": "Corruption",
       "tags": [
         "Controversial pardons",
@@ -44632,7 +44649,7 @@
         },
         {
           "url": "https://laopinion.com/2025/10/16/mujer-denuncia-que-ice-la-arresto-porque-su-pasaporte-no-es-real-es-ciudadana-de-ee-uu-con-raices-latinas/",
-          "outlet": "La Opinión"
+          "outlet": "La Opini\u00f3n"
         }
       ]
     },
@@ -45178,7 +45195,7 @@
     {
       "id": "2025-10-10-02",
       "date": "2025-10-10",
-      "text": "Asked about Trump's lobbying, Nobel committee chair Jørgen Watne Frydnes said the committee's decisions rest on \"courage and integrity\" and Nobel's will. He did not say this was why Trump lost.",
+      "text": "Asked about Trump's lobbying, Nobel committee chair J\u00f8rgen Watne Frydnes said the committee's decisions rest on \"courage and integrity\" and Nobel's will. He did not say this was why Trump lost.",
       "heading": "Truth and Fitness",
       "tags": [
         "Embarrassing us"
@@ -45197,7 +45214,7 @@
     {
       "id": "2025-10-10-01",
       "date": "2025-10-10",
-      "text": "Trump allies criticized the Nobel committee after María Corina Machado, not Trump, won the Peace Prize. The White House accused it of putting \"politics over peace.\"",
+      "text": "Trump allies criticized the Nobel committee after Mar\u00eda Corina Machado, not Trump, won the Peace Prize. The White House accused it of putting \"politics over peace.\"",
       "heading": "Truth and Fitness",
       "tags": [
         "Embarrassing us"
@@ -47536,7 +47553,7 @@
     {
       "id": "2025-09-24-05",
       "date": "2025-09-24",
-      "text": "The Pokémon Company said it did not give DHS permission to use its theme song in an immigration enforcement video.",
+      "text": "The Pok\u00e9mon Company said it did not give DHS permission to use its theme song in an immigration enforcement video.",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions"
@@ -49897,7 +49914,7 @@
     {
       "id": "2025-09-06-01",
       "date": "2025-09-06",
-      "text": "Trump weighed military strikes on cartel targets inside Venezuela as part of a pressure campaign on Nicolás Maduro.",
+      "text": "Trump weighed military strikes on cartel targets inside Venezuela as part of a pressure campaign on Nicol\u00e1s Maduro.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering"
@@ -51271,7 +51288,7 @@
       "sources": [
         {
           "url": "https://orsted.com/en/company-announcement-list/2025/08/revolution-wind-receives-offshore-stop-work-order--145387701",
-          "outlet": "Ørsted"
+          "outlet": "\u00d8rsted"
         },
         {
           "url": "https://www.boem.gov/sites/default/files/documents/renewable-energy/Director%26%23039%3BsOrder-20250822.pdf",
@@ -53256,7 +53273,7 @@
         },
         {
           "url": "https://english.elpais.com/international/2025-08-08/trump-orders-us-army-to-combat-foreign-drug-cartels.html",
-          "outlet": "El País"
+          "outlet": "El Pa\u00eds"
         }
       ]
     },
@@ -54099,7 +54116,7 @@
     {
       "id": "2025-08-01-04",
       "date": "2025-08-01",
-      "text": "The U.S. sent Andry Hernández Romero, a Venezuelan makeup artist who came for an asylum appointment, to El Salvador's CECOT prison. After his release he said he was tortured and sexually abused there.",
+      "text": "The U.S. sent Andry Hern\u00e1ndez Romero, a Venezuelan makeup artist who came for an asylum appointment, to El Salvador's CECOT prison. After his release he said he was tortured and sexually abused there.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
@@ -54784,7 +54801,7 @@
     {
       "id": "2025-07-26-07",
       "date": "2025-07-26",
-      "text": "Trump called for Kamala Harris, Beyoncé and Oprah Winfrey to be prosecuted over what he falsely claimed were illegal payments for endorsements.",
+      "text": "Trump called for Kamala Harris, Beyonc\u00e9 and Oprah Winfrey to be prosecuted over what he falsely claimed were illegal payments for endorsements.",
       "heading": "Abuse of Power",
       "tags": [
         "Malicious prosecutions"
@@ -55029,7 +55046,7 @@
     {
       "id": "2025-07-24-06",
       "date": "2025-07-24",
-      "text": "The FCC approved the Skydance–Paramount merger after Skydance pledged a CBS News ombudsman and an end to DEI programs. The approval came weeks after Paramount settled Trump's lawsuit for $16 million.",
+      "text": "The FCC approved the Skydance\u2013Paramount merger after Skydance pledged a CBS News ombudsman and an end to DEI programs. The approval came weeks after Paramount settled Trump's lawsuit for $16 million.",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions"
@@ -55163,7 +55180,7 @@
     {
       "id": "2025-07-23-07",
       "date": "2025-07-23",
-      "text": "A House Oversight subcommittee voted 8–2 to subpoena the Justice Department for the Epstein files, with three Republicans joining Democrats.",
+      "text": "A House Oversight subcommittee voted 8\u20132 to subpoena the Justice Department for the Epstein files, with three Republicans joining Democrats.",
       "heading": "Abuse of Power",
       "tags": [
         "Malicious prosecutions",
@@ -56823,7 +56840,7 @@
     {
       "id": "2025-07-13-01",
       "date": "2025-07-13",
-      "text": "Farmworker Jaime Alanís died after falling from a greenhouse roof during an immigration raid at a Camarillo, California, farm. DHS said he was not being pursued.",
+      "text": "Farmworker Jaime Alan\u00eds died after falling from a greenhouse roof during an immigration raid at a Camarillo, California, farm. DHS said he was not being pursued.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Acts of cruelty",
@@ -58338,7 +58355,7 @@
     {
       "id": "2025-07-03-03",
       "date": "2025-07-03",
-      "text": "ICE arrested Mexican boxer Julio César Chávez Jr. for overstaying his visa and lying on a green card application, officials said. He faced organized crime charges in Mexico.",
+      "text": "ICE arrested Mexican boxer Julio C\u00e9sar Ch\u00e1vez Jr. for overstaying his visa and lying on a green card application, officials said. He faced organized crime charges in Mexico.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
@@ -58640,7 +58657,7 @@
     {
       "id": "2025-07-01-04",
       "date": "2025-07-01",
-      "text": "The Senate passed the One Big Beautiful Bill Act 51–50, with Vice President J.D. Vance breaking the tie. Sen. Lisa Murkowski voted yes after securing concessions for Alaska.",
+      "text": "The Senate passed the One Big Beautiful Bill Act 51\u201350, with Vice President J.D. Vance breaking the tie. Sen. Lisa Murkowski voted yes after securing concessions for Alaska.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary",
@@ -59025,7 +59042,7 @@
     {
       "id": "2025-06-28-02",
       "date": "2025-06-28",
-      "text": "The One Big Beautiful Bill Act cleared a key procedural vote in the Senate, 51–49.",
+      "text": "The One Big Beautiful Bill Act cleared a key procedural vote in the Senate, 51\u201349.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
@@ -59193,7 +59210,7 @@
         },
         {
           "url": "https://www.rte.ie/news/middle-east/2025/0627/1520710-netanyahu-corruption-trial/",
-          "outlet": "RTÉ"
+          "outlet": "RT\u00c9"
         }
       ]
     },
@@ -59338,7 +59355,7 @@
     {
       "id": "2025-06-26-03",
       "date": "2025-06-26",
-      "text": "The Supreme Court ruled 6–3 that Medicaid patients cannot sue to challenge South Carolina's exclusion of Planned Parenthood from its Medicaid program.",
+      "text": "The Supreme Court ruled 6\u20133 that Medicaid patients cannot sue to challenge South Carolina's exclusion of Planned Parenthood from its Medicaid program.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science"
@@ -59604,7 +59621,7 @@
     {
       "id": "2025-06-24-08",
       "date": "2025-06-24",
-      "text": "White House Deputy Chief of Staff Stephen Miller's financial disclosure showed a stake of $100,001–$250,000 in Palantir, an ICE contractor.",
+      "text": "White House Deputy Chief of Staff Stephen Miller's financial disclosure showed a stake of $100,001\u2013$250,000 in Palantir, an ICE contractor.",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions",
@@ -60241,7 +60258,7 @@
     {
       "id": "2025-06-20-08",
       "date": "2025-06-20",
-      "text": "Vice President JD Vance referred to Sen. Alex Padilla as \"José Padilla.\" His spokesperson said he mixed up two names.",
+      "text": "Vice President JD Vance referred to Sen. Alex Padilla as \"Jos\u00e9 Padilla.\" His spokesperson said he mixed up two names.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Racism: Nazi or Nazi-adjacent"
@@ -61441,7 +61458,7 @@
     {
       "id": "2025-06-12-09",
       "date": "2025-06-12",
-      "text": "Cary López Alvarado, a pregnant U.S. citizen, said immigration agents shoved her and detained her in Hawthorne, California. DHS said she obstructed agents.",
+      "text": "Cary L\u00f3pez Alvarado, a pregnant U.S. citizen, said immigration agents shoved her and detained her in Hawthorne, California. DHS said she obstructed agents.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Acts of cruelty",
@@ -61830,7 +61847,7 @@
     {
       "id": "2025-06-10-09",
       "date": "2025-06-10",
-      "text": "The administration planned to send thousands of migrants, including Europeans, to Guantánamo Bay. The plan was reportedly paused days later.",
+      "text": "The administration planned to send thousands of migrants, including Europeans, to Guant\u00e1namo Bay. The plan was reportedly paused days later.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
@@ -62905,7 +62922,7 @@
     {
       "id": "2025-06-03-04",
       "date": "2025-06-03",
-      "text": "Defense Secretary Pete Hegseth ordered the USNS Harvey Milk renamed during Pride Month. The Navy also considered renaming ships honoring Harriet Tubman, César Chávez and others.",
+      "text": "Defense Secretary Pete Hegseth ordered the USNS Harvey Milk renamed during Pride Month. The Navy also considered renaming ships honoring Harriet Tubman, C\u00e9sar Ch\u00e1vez and others.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI",
@@ -64919,7 +64936,7 @@
     {
       "id": "2025-05-19-01",
       "date": "2025-05-19",
-      "text": "Seventeen relatives of Ovidio Guzmán López, son of cartel leader \"El Chapo,\" entered the U.S. Mexico's security chief said it appeared tied to Guzmán's negotiations with U.S. prosecutors; U.S. officials did not confirm the terms.",
+      "text": "Seventeen relatives of Ovidio Guzm\u00e1n L\u00f3pez, son of cartel leader \"El Chapo,\" entered the U.S. Mexico's security chief said it appeared tied to Guzm\u00e1n's negotiations with U.S. prosecutors; U.S. officials did not confirm the terms.",
       "heading": "Immigration and ICE",
       "tags": [
         "Immigration",
@@ -68032,7 +68049,7 @@
     {
       "id": "2025-04-17-02",
       "date": "2025-04-17",
-      "text": "Merwil Gutiérrez, a 19-year-old Venezuelan with no criminal record, according to his family and lawyers, was deported to a prison in El Salvador. DHS later said he was associated with Tren de Aragua.",
+      "text": "Merwil Guti\u00e9rrez, a 19-year-old Venezuelan with no criminal record, according to his family and lawyers, was deported to a prison in El Salvador. DHS later said he was associated with Tren de Aragua.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations"
@@ -68051,7 +68068,7 @@
     {
       "id": "2025-04-17-01",
       "date": "2025-04-17",
-      "text": "ICE agents smashed a car window to arrest Juan Francisco Méndez, a Guatemalan asylum seeker with no criminal record, in New Bedford, Massachusetts. He was later released on bond.",
+      "text": "ICE agents smashed a car window to arrest Juan Francisco M\u00e9ndez, a Guatemalan asylum seeker with no criminal record, in New Bedford, Massachusetts. He was later released on bond.",
       "heading": "Immigration and ICE",
       "tags": [
         "Immigration"
