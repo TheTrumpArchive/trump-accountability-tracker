@@ -96,6 +96,31 @@
   },
   "entries": [
     {
+      "id": "2026-11-10-05",
+      "date": "2026-11-10",
+      "text": "On November 10, amid Republican-led articles of impeachment against Defense Secretary Pete Hegseth over operations in Iran, Yemen, the capture of Nicolás Maduro, and strikes on suspected drug boats, Hegseth defended the actions by stating they were “lawful operation[s] ordered by the commander-in-chief, then ordered by myself, notified to Congress, and executed by American warriors who did their jobs.” Secretary of State Marco Rubio echoed the line, telling reporters in Paris that “Ultimately our job is to execute on the president’s orders” and that Hegseth had carried out “a direct order from the Commander-in-Chief.” Critics described the remarks as a “just following orders” (or Nuremberg) defense. Democrats signaled plans for broader investigations and potential impeachment proceedings against Hegseth, Rubio, Commerce Secretary Howard Lutnick, and others once they take control of Congress in January, including probes related to the Nvidia/China export-control controversy. Lutnick has separately been reported as telling senators he was merely carrying out a China-trade plan drawn up by Treasury Secretary Scott Bessent.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach",
+        "Administration drama and dysfunction",
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/pete-hegseth-impeachment-press-conference-reactions-b3082707.html",
+          "outlet": "The Independent"
+        },
+        {
+          "url": "https://www.huffpost.com/entry/rubio-hegseth-accountability-trump_n_6af360d9e4b01d00eda8a016",
+          "outlet": "HuffPost"
+        },
+        {
+          "url": "https://www.foxnews.com/politics/top-trump-officials-democrats-admit-hit-list-investigations-new-congress",
+          "outlet": "Fox News"
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-10",
       "date": "2026-12-10",
       "text": "On December 10, the U.S. Air Force restricted access to Platform One, its flagship software delivery platform, after the national-security AI firm American Intelligence discovered Chinese-made code in 22 Iron Bank hardened container images. Those images depended on code published by Alibaba, Tencent, Huawei, and Baidu (firms on the Pentagon’s list of Chinese military companies); at least one also used Russian Yandex code, and others contained actively exploited vulnerabilities. American Intelligence had alerted the military around November, warning that a malicious update from those companies could reach Pentagon systems undetected by standard vulnerability scans. This is the second major Air Force IT lockdown in two months, following a reported breach of the Cloud One cloud platform that hosts Platform One. The same day, Microsoft released an emergency out-of-band patch for a critical flaw in its Internet Information Services (IIS) web-server software (CVE-2026-105519) that was under active attack—the second such IIS flaw disclosed that week—urging immediate installation on internet-facing and business-critical servers. The incidents add to a continuing series of cyber intrusions and supply-chain concerns affecting U.S. military and government systems.",
