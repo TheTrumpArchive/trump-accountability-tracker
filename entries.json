@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,26 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-14-01",
+      "date": "2026-12-14",
+      "text": "On Monday, Dec. 14, U.S. District Judge Trevor McFadden in Washington, a Trump appointee, dismissed the Justice Department's criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a reporter in 2016. In October, prosecutors filed the charges in a \"criminal information,\" a charging document that does not require a grand jury, to try to preserve the case before the 10-year statute of limitations ran out. McFadden found that the department had missed the deadline for bringing an indictment and called the charges a \"legal nullity,\" though he said the ruling \"does not bar a grand jury from investigating Comey or a timely indictment against him.\" It is the second time a federal judge has dismissed criminal charges against Comey since Trump returned to office; a judge dismissed the earlier false-statements case in November 2025 (see 2025-11-24-03). A separate case charging Comey over an \"86 47\" seashell photo remains pending (see 2026-04-28-06). Comey has disputed the allegations.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Malicious prosecutions",
+        "Weaponizing the DOJ"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/comey-trump-classified-leak-justice-82b662c2631bdd52ae4c3007cf546a98",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us-judge-dismisses-trump-dojs-latest-prosecution-ex-fbi-chief-comey-2026-12-14/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-05",
       "date": "2026-12-13",
