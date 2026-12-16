@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-14",
+    "lastUpdated": "2026-12-15",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,110 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-15-04",
+      "date": "2026-12-15",
+      "text": "On Tuesday, Dec. 15, the Hennepin County Attorney's Office in Minnesota charged U.S. Border Patrol agent Jesus Ochoa with second-degree murder in the Jan. 24 shooting death of Alex Pretti, a 37-year-old ICU nurse, in Minneapolis (see 2026-01-24-01). Prosecutors said Ochoa fired eight of the 10 shots that struck Pretti while others restrained him, and a judge issued an arrest warrant for Ochoa. Wired reported, citing the Minneapolis Star Tribune, that Ochoa faces two felony counts, including second-degree murder, and that county attorney Mary Moriarty said a second agent involved in the shooting remains under criminal investigation.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Acts of cruelty"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+          "outlet": "BBC"
+        },
+        {
+          "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+          "outlet": "Wired"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-03",
+      "date": "2026-12-15",
+      "text": "The Justice Department has asked the U.S. Court of Appeals for the District of Columbia Circuit to lift two preliminary injunctions that block construction of President Trump's proposed 250-foot triumphal arch in Washington (see 2026-12-03-24). In a filing late Monday, Dec. 14, the government called the project \"a Military and National Security Emergency,\" saying the arch is needed for \"drone and countersniper fire\" and that without it, \"Washington D.C., including our beautiful Arlington National Cemetery and the Pentagon itself, is totally vulnerable to attack.\" Trump has said the arch would also serve as a military complex able to host drones and snipers and store ammunition. U.S. District Judge Tanya Chutkan, who issued the injunctions, had described the administration's national security concerns as vague and unsupported.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-arch-appeal-lawsuit-veterans-7561f2faf0550cced26f0668a3e98061",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/trump-administration-asks-court-let-arch-work-begin-citing-drone-threat-2026-12-15/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-02",
+      "date": "2026-12-15",
+      "text": "On Tuesday, Dec. 15, a federal prosecutor told a judge in Washington that a federal grand jury had declined to return an indictment the previous Friday against former FBI Director James Comey in the classified leak case. A day earlier, U.S. District Judge Trevor McFadden had dismissed the Justice Department's charges against Comey (see 2026-12-14-01). The Washington Post reported that a federal magistrate judge scolded the prosecutor for failing to properly disclose that the grand jury had rejected the government's attempt to indict Comey. The Justice Department said it respects the grand jury process and that \"This investigation continues, as it should in the pursuit of justice.\"",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Malicious prosecutions",
+        "Weaponizing the DOJ"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://www.washingtonpost.com/national-security/2026/12/15/grand-jury-rejected-justice-dept-attempt-prosecute-james-comey-judge-says/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-01",
+      "date": "2026-12-15",
+      "text": "At a news conference at the conclusion of the G20 summit at his Doral golf resort on Tuesday, Dec. 15, President Trump said of the war in Ukraine, \"I believe that Putin wants to make a deal. I don't believe that Zelenskyy wants to make a deal,\" adding, \"Now, I may be wrong.\" He cited his \"gut\" and his conversations with Russian President Vladimir Putin. The Washington Post reported that Trump repeatedly praised Putin and blamed Ukrainian President Volodymyr Zelenskyy for the continued war, after European leaders at the summit had said Putin was the one who could end it. Asked why he had not criticized Russia during the summit, Trump said, \"I'm a deal person.\" The same day, Russia and Ukraine began a prisoner exchange of at least 500 prisoners of war from each side, negotiated at U.S.-mediated talks.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/15/trump-says-zelensky-doesnt-want-end-ukraine-war/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+          "outlet": "BBC"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-09",
+      "date": "2026-12-14",
+      "text": "On Monday, Dec. 14, the Federal Emergency Management Agency halted all disaster aid to Minnesota. In an email reviewed by The New York Times and The Associated Press, Fred Kaehler, acting administrator for FEMA Region 5, told staff the halt was \"effective immediately\" and applied to all grants and disaster assistance for the state. The halt came days after White House budget director Russell Vought wrote on X that Minnesota is \"a grossly mismanaged state where fraud runs rampant and citizens are unsafe\" and warned of \"major actions\" against it. Minnesota Gov. Tim Walz, a Democrat, said the state received no explanation and called the move \"the most brazen escalation of Trump's campaign of retribution to date.\" The state receives about $40 million a year in FEMA reimbursements and has nearly $52 million in federal grant payments outstanding, according to Walz's office; FEMA did not respond to requests for comment.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Impoundment violations"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://apnews.com/article/minnesota-fema-disasters-omb-russ-vought-fraud-a238124da3e10fe781f1a36c1cfb32bc",
+          "outlet": "AP"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-08",
       "date": "2026-12-14",
