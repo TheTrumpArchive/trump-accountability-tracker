@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-16",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,116 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-16-05",
+      "date": "2026-12-16",
+      "text": "An Associated Press review published Dec. 16 found more than 40 instances since early 2025 in which federal judges determined that Immigration and Customs Enforcement officers provided false information in testimony or records while pursuing the Trump administration's deportation campaign. AP reported that officers claimed to have warrants that did not exist, falsely said noncitizens had been convicted of crimes, and created documents to make operations appear targeted rather than part of broader sweeps; the false statements came from new officers, veteran officers and supervisors. U.S. District Judge Brian Murphy of Massachusetts recently described an apparent \"culture of outright lying\" to win in court. The Department of Homeland Security declined to comment on individual cases but said it disagreed with many of the judges' conclusions and that employees found to have provided false testimony or records could face disciplinary action.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "sources": [
+        {
+          "url": "https://www.independent.co.uk/news/immigration-and-customs-enforcement-donald-trump-department-of-homeland-security-iowa-massachusetts-b3103506.html",
+          "outlet": "The Independent (AP)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-04",
+      "date": "2026-12-16",
+      "text": "On Wednesday, Dec. 16, the Trump administration launched the \"SI Workforce Hub,\" an initiative to monitor how artificial intelligence is reshaping the U.S. economy, which AP described as an effort to reassure a skeptical public about AI's potential benefits for workers. AP reported that the hub's initial analysis found AI so far appears to be transforming jobs rather than eliminating them, pointing to job openings for construction workers tied to building data centers, chip factories and other AI facilities. The administration is working with companies driving AI expansion on the project.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-ai-jobs-nvidia-hacks-278819ecc55d96fa621cc0d75a5e80cc",
+          "outlet": "AP"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-03",
+      "date": "2026-12-16",
+      "text": "In an AP \"FACT FOCUS\" published Dec. 16, The Associated Press reported that President Trump made multiple false and misleading claims at the two-day G20 summit at his Doral golf resort, many of which he has repeated numerous times. AP said he incorrectly claimed that the Biden administration saw the highest inflation in U.S. history, that his predecessor let 25 million people enter the country illegally, and that the U.S. brought in $25 trillion in investments during his second administration. AP also said he made erroneous statements about Russia's annexation of Crimea, Ukrainian NATO membership and Germany's stance on wind power.",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Blatant lies"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/aa0693d38f0e05d25677f99c7855631d",
+          "outlet": "AP"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-02",
+      "date": "2026-12-16",
+      "text": "China's official account of President Trump's private dinner with Chinese President Xi Jinping at Trump National Doral on Tuesday night, Dec. 15, said Trump told Xi that \"the United States is willing to export more chips to China\" and that the two sides agreed to work together on chips. It also said Trump told Xi that U.S. policy on Taiwan \"has not changed\" and that the United States \"does not support the views and actions of the leader of the Taiwan region.\" The White House had not released its own account, and Taiwan's Foreign Ministry said Wednesday that Beijing was \"attempting to mislead the international community.\" In an interview with Reuters on Wednesday, Trump said he had discussed AI guardrails during \"a great conversation\" over dinner with Xi.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://apnews.com/live/trump-politics-congress-updates-12-16-2026",
+          "outlet": "AP"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-01",
+      "date": "2026-12-16",
+      "text": "On Wednesday, Dec. 16, the Supreme Court agreed to review the $83.3 million defamation verdict that writer E. Jean Carroll won against President Trump in 2024, after he said in 2019 that she had made up her accusation that he sexually abused her. The court took up a petition from the Justice Department arguing that, under the Westfall Act, Trump was acting as president when he made the comments, so the federal government should have been the defendant instead of Trump. A federal appeals court had upheld the verdict in 2025 (see 2025-09-08-05). A DOJ spokesperson said the department was \"pleased\" the court granted review, and a spokesman for Trump's personal legal team called the cases \"hoaxes.\" Trump has denied wrongdoing. The court did not set a date for arguments.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Weaponizing the DOJ"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/supreme-court-trump-e-jean-carroll-85555853c50ef52603ab13d1da4f9331",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+          "outlet": "BBC"
+        },
+        {
+          "url": "https://www.wsj.com/us-news/law/supreme-court-to-hear-appeal-of-83-million-e-jean-carroll-verdict-against-trump-ef043eda",
+          "outlet": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-05",
+      "date": "2026-12-15",
+      "text": "At his news conference closing the G20 summit at Trump National Doral on Tuesday, Dec. 15, President Trump angrily dismissed questions about corruption and self-dealing over his decision to host the summit at his golf resort (see 2026-12-11-02), saying the property was \"the best location\" and \"happens to be next to the airport.\" When CNN's Kaitlan Collins asked about polling showing voters saw corruption as a major factor in the midterm elections, Trump raised his voice and said, \"Listen to me! There's no corruption from me. I'm not a corrupt person. You're a corrupt person because you only do fake news.\" He said hotel costs were \"peanuts a day\" and that he did not want to make money from the event; the White House says the resort hosted the summit at cost. Trump also said the real corruption was fraud in Democratic-led states such as Minnesota and California.",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest"
+      ],
+      "sources": [
+        {
+          "url": "https://www.newser.com/article/581fbb14c0355814e7f8657aeb9c9912/trump-says-theres-no-corruption-from-me-when-asked-about-hosting-g20-at-his-resort.html",
+          "outlet": "Newser (AP)"
+        },
+        {
+          "url": "https://apnews.com/live/trump-politics-congress-updates-12-16-2026",
+          "outlet": "AP"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-04",
       "date": "2026-12-15",
