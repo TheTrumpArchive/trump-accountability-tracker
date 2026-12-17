@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,22 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-17-01",
+      "date": "2026-12-17",
+      "heading": "Corruption",
+      "tags": [
+        "Epstein",
+        "Transparency"
+      ],
+      "text": "On Dec. 16\u201317, 2026, President Trump vetoed the Epstein Files Transparency Act II minutes before it would have become law. The bill, which passed the House 419-4 and the Senate unanimously, would have strengthened enforcement of the original 2025 Epstein Files Transparency Act by allowing victims, members of Congress, and state prosecutors to sue the Justice Department over withheld or improperly redacted records. Trump called the measure \u201cpatently unconstitutional\u201d and claimed it would harm victims and witnesses. Congress is expected to attempt a veto override. Sources: Reuters, BBC, The Guardian, NPR.",
+      "sources": [
+        "https://www.reuters.com/legal/government/trump-vetoes-new-bill-requiring-release-epstein-files-2026-12-17/",
+        "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+        "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
+        "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+      ]
+    },
     {
       "id": "2026-12-16-05",
       "date": "2026-12-16",
