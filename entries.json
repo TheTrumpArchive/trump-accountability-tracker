@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-17",
+    "lastUpdated": "2026-12-18",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,124 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-17-08",
+      "date": "2026-12-17",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "text": "U.S. District Judge Randolph D. Moss of Washington, D.C., blocked the Trump administration from enforcing key parts of a Justice Department rule that would speed up appeals of deportation orders to the Board of Immigration Appeals, a day before the rule was set to take effect. Moss paused provisions that would cut the deadline for filing a notice of appeal from 30 days to 10 days and allow the board to summarily dismiss most appeals, while litigation over the rule proceeds. Immigrant rights groups challenging the rule say the changes would deny migrants due process. Moss had issued a similar order earlier in 2026 against an earlier version of the regulation. The ruling concerns immigration courts run by the Justice Department, not ICE.",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-administration-accelerating-immigration-appeals-2026-12-17/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-07",
+      "date": "2026-12-17",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "text": "European Union leaders in Brussels on Thursday, Dec. 17, publicly backed Ukrainian President Volodymyr Zelenskyy, welcoming him to an EU summit after President Trump said at the G20 summit that he believed Putin wants a deal to end the war but Zelenskyy does not (see 2026-12-15-01). EU officials and Zelenskyy said they signed an agreement to further integrate their defense industries and to open new parts of Ukraine's negotiations on joining the bloc, and Reuters reported that EU leaders agreed Ukraine can take a further step in its membership bid. European Commission President Ursula von der Leyen said, \"This is what we mean when we say you have Europe's full support.\" Zelenskyy called Trump's G20 comment \"nonsense\" and said it showed Trump \"is taking Russia's side.\"",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/eu-leaders-show-support-zelenskiy-after-trumps-g20-criticism-2026-12-16/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.reuters.com/world/eu-leaders-agree-ukraine-can-take-further-step-membership-bid-2026-12-17/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-06",
+      "date": "2026-12-17",
+      "heading": "Cruelty and Bigotry",
+      "tags": [
+        "Dehumanization of vulnerable people"
+      ],
+      "text": "At an emergency hearing in Washington on Thursday, Dec. 17, U.S. District Judge Ana Reyes said her earlier ruling blocking the Pentagon from expelling transgender service members also bars it from requiring them to serve according to the sex they were assigned at birth. The plaintiffs in Talbott v. Trump said the Pentagon told them they would be reinstated as soon as Dec. 28 but would have to follow uniform, grooming, fitness and restroom standards matching their sex at birth. Reyes said there was \"no universe\" in which her injunction could be read to permit that, called the government's reading \"arguably in bad faith,\" and warned that failing to follow her order could lead to contempt proceedings. This follows her Dec. 3 decision certifying the case as a class action (see 2026-12-03-30).",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/government/pentagon-requiring-reinstated-transgender-troops-serve-in-their-birth-sex-2026-12-17/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-05",
+      "date": "2026-12-17",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "text": "On Thursday, Dec. 17, District of Columbia Attorney General Brian Schwalb sued the Trump administration, the Interior Department, the National Park Service and the National Capital Planning Commission, saying they were bypassing required review to push through construction projects championed by President Trump, including at East Potomac Park, the Tidal Basin and the Lincoln Memorial Promenade. The lawsuit says the agencies ignored a planning process set by Congress more than a century ago, depriving D.C. and its residents of a voice in projects that would significantly affect the District. Schwalb is seeking a temporary restraining order to block a Dec. 31 vote on the projects, saying it is \"an illegal attempt to force these massive projects through at the eleventh hour, before control of Congress changes hands.\" This follows a Dec. 13 ruling blocking the administration from closing East Potomac Park and its public golf course (see 2026-12-13-05). The White House did not immediately respond to a request for comment.",
+      "sources": [
+        {
+          "url": "https://apnews.com/article/washington-dc-lawsuit-trump-construction-projects-735d2daf7a99f2cc600d15e8cbdd1126",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/17/dc-sues-stop-special-meeting-intended-rush-trump-projects/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://www.reuters.com/legal/government/local-officials-seek-halt-vote-trumps-washington-construction-projects-2026-12-18/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-04",
+      "date": "2026-12-17",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "text": "President Trump fired his deputy U.N. ambassador, Tammy Bruce, a former Fox News host, an administration official said Thursday, Dec. 17, following reports of turmoil at the U.S. mission to the United Nations. According to the official, Bruce was dismissed on Wednesday, effective immediately. Bruce said Thursday on social media, \"Yesterday was my last day serving in the Trump administration,\" adding, \"And soon, on my own terms, I'll tell my story.\" The firing comes as U.N. Ambassador Mike Waltz is set to become White House press secretary in January 2027.",
+      "sources": [
+        {
+          "url": "https://apnews.com/article/tammy-bruce-mike-waltz-united-nations-trump-3492e35079bfe9f59f5a67d420ab9072",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/trump-fires-deputy-un-envoy-after-reports-friction-us-mission-2026-12-17/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-03",
+      "date": "2026-12-17",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "text": "On Thursday, Dec. 17, Commerce Secretary Howard Lutnick faced more than three hours of combative, bipartisan questioning from the Senate Banking Committee over his department's handling of export controls on advanced AI chips, including why it did not add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month. Lutnick said it was not his job to block Megaspeed, blamed Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer for delays in cracking down on Chinese firms, and said he expected former Megaspeed executive Alice Huang and an associate to be indicted \"very soon.\" Senators from both parties questioned him about possible conflicts of interest involving his family's former firm, Cantor Fitzgerald, which he denied; Cantor said he is fully divested. Several Democrats called on him to resign or said he was unfit for the job, while a White House official told NPR that Trump \"maintains complete confidence\" in him. Banking Committee Chairman Sen. Tim Scott said he would seek testimony from Bessent and Greer.",
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://apnews.com/live/trump-lutnick-nvidia-politics-updates-12-17-2026",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony",
+          "outlet": "The Wall Street Journal"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-02",
       "date": "2026-12-17",

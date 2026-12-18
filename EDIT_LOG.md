@@ -19097,3 +19097,14 @@ James approved #2 and #5 only (pt241u); #1, #3, #4 and #6 not added. Added:
 - `2026-12-11-04`: D.C. Circuit rules 2-1 that the Pentagon cannot punish Sen. Mark Kelly over the video urging troops to refuse illegal orders; Hegseth says he will appeal. Follow-up to `2026-02-12-02`. Sources: AP, NYT, Reuters, Washington Post. Heading Abuse of Power; tag Authoritarian overreach.
 - `2026-12-11-05`: Supreme Court agrees to review the administration's installation of U.S. attorneys without Senate confirmation (Nevada and New York cases). References `2026-12-09-07`. Source: NYT. Heading Abuse of Power; tag Authoritarian overreach.
 meta.lastUpdated set to 2026-12-12. No photos. CNAME and Pages settings untouched.
+
+## 2026-12-18 ~8:45 AM ET
+
+James approved #2–#7 of the Dec 17–18 briefing (pt261u); #1 (Epstein veto override) skipped at his request as already on the tracker. Added:
+- `2026-12-17-03`: Lutnick's combative Senate Banking Committee testimony on Nvidia chip exports and Megaspeed. Sources: NPR, Washington Post, AP, WSJ. Heading War, National Security, and Foreign Policy; tag Trump as a national security threat.
+- `2026-12-17-04`: Trump fires deputy U.N. ambassador Tammy Bruce. Sources: AP, Reuters. Heading Government Dysfunction; tag Administration drama and dysfunction.
+- `2026-12-17-05`: D.C. AG Schwalb sues to block the Dec. 31 vote on Trump projects. Sources: AP, Washington Post, Reuters. Heading Abuse of Power; tag Authoritarian overreach. References `2026-12-13-05`.
+- `2026-12-17-06`: Judge Reyes says the Pentagon cannot require reinstated transgender troops to serve in their "birth sex." Source: Reuters. Heading Cruelty and Bigotry; tag Dehumanization of vulnerable people. References `2026-12-03-30`.
+- `2026-12-17-07`: EU leaders back Zelenskyy after Trump's G20 remarks and advance Ukraine's membership bid. Sources: Reuters (2). Heading War, National Security, and Foreign Policy; tag Trump as a national security threat. References `2026-12-15-01`.
+- `2026-12-17-08`: Judge Moss blocks key parts of the DOJ rule speeding up immigration appeals. Source: Reuters. Heading Immigration and ICE; tag Immigration.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated set to 2026-12-18. Note: the tracker has the veto (`2026-12-17-01`) and the House override (`2026-12-17-02`), but no entry yet for the Senate's 98-1 override or the bill becoming law.
