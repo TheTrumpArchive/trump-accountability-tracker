@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-19",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,22 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-19-01",
+      "date": "2026-12-19",
+      "heading": "Military",
+      "tags": [
+        "Iran War",
+        "Suicide",
+        "Moral injury",
+        "Air Force"
+      ],
+      "text": "On Aug. 16, 2026, U.S. Air Force Staff Sgt. Nigel Wayne Pajakowski, 24, died by suicide at the Grand Canyon in Arizona, weeks after returning from a deployment supporting the Iran war. According to an Intercept investigation based on messages shared by his father, Pajakowski expressed profound distress over civilian casualties, writing that \u201cWe aren\u2019t \u2018defending\u2019 anything \u2026 we are killing KIDS.\u201d He had been extended past his original return date when the war began on his 24th birthday (Feb. 28), the same day a U.S. strike hit a school in Minab, Iran. After returning in June he sought inpatient psychiatric care, was diagnosed with major depressive disorder, bipolar II, and anxiety, and was discharged after about 10 days despite warning he would likely die by suicide if released. Nearly four months later the Air Force still holds his phones and a note. Sources: The Intercept, South Bend Tribune obituary.",
+      "sources": [
+        "https://theintercept.com/2026/12/18/iran-war-suicide-air-force-nigel-pajakowski/",
+        "https://www.southbendtribune.com/obituaries/psbn1552542"
+      ]
+    },
     {
       "id": "2026-12-17-08",
       "date": "2026-12-17",
