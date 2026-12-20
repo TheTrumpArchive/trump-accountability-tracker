@@ -19108,3 +19108,12 @@ James approved #2–#7 of the Dec 17–18 briefing (pt261u); #1 (Epstein veto ov
 - `2026-12-17-07`: EU leaders back Zelenskyy after Trump's G20 remarks and advance Ukraine's membership bid. Sources: Reuters (2). Heading War, National Security, and Foreign Policy; tag Trump as a national security threat. References `2026-12-15-01`.
 - `2026-12-17-08`: Judge Moss blocks key parts of the DOJ rule speeding up immigration appeals. Source: Reuters. Heading Immigration and ICE; tag Immigration.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated set to 2026-12-18. Note: the tracker has the veto (`2026-12-17-01`) and the House override (`2026-12-17-02`), but no entry yet for the Senate's 98-1 override or the bill becoming law.
+
+## 2026-12-19 ~8:05 PM ET
+
+Approved: #1, #3, #4, #5 of the Dec 18–19 briefing (pt263u). Not added: #2 (already `2026-12-19-03`), #6 (on hold), #7 (declined). Added:
+- `2026-12-19-04`: Vice President Vance booed and interrupted at Turning Point USA's AmericaFest in Phoenix. Sources: AP, WSJ. Heading Government Dysfunction; tag Administration drama and dysfunction.
+- `2026-12-18-03`: Trump threatens to pull U.S. troops from South Korea unless Seoul reaches a deal on trade and military costs. Sources: Reuters, AP (via PBS). Heading War, National Security, and Foreign Policy; tag Trump as a national security threat.
+- `2026-12-18-02`: Oklahoma AG Drummond sues DOJ over withheld Epstein files. Source: Reuters. Heading Epstein Files and Sexual Predators; tag Epstein files. References `2026-12-17-01`, `2026-12-17-02`, `2026-12-19-02`.
+- `2026-12-18-01`: Rubio determines Somali refugees without green cards present "serious adverse foreign policy consequences." Sources: BBC, NPR. Heading Immigration and ICE; tag Immigration.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-19.

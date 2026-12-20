@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-19-04",
+      "date": "2026-12-19",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "text": "On Saturday, Dec. 19, Vice President JD Vance was repeatedly booed and interrupted by protesters, mostly young men, during his speech at Turning Point USA's AmericaFest in Phoenix. Security escorted the protesters out; people in the room told The Wall Street Journal that about 150 were ejected, and some chanted the name of John McEntee, a former White House official seen as a possible 2028 Republican presidential candidate. Vance dismissed the protesters as \"ankle biters\" and challenged them to come onstage, but no one did by the end of his speech. AP reported that Vance acknowledged disappointment among young conservatives after the midterm defeats, and that the event highlighted divisions on the right as he considers a presidential run.",
+      "sources": [
+        {
+          "url": "https://apnews.com/article/vance-turning-point-2028-presidential-race-trump-60480ddf32029c1b30ea2bd3c04def4a",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5",
+          "outlet": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-03",
       "date": "2026-12-19",
       "heading": "Corruption",
@@ -145,6 +164,59 @@
       "sources": [
         "https://theintercept.com/2026/12/18/iran-war-suicide-air-force-nigel-pajakowski/",
         "https://www.southbendtribune.com/obituaries/psbn1552542"
+      ]
+    },
+    {
+      "id": "2026-12-18-03",
+      "date": "2026-12-18",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "text": "During a meeting with South Korean President Lee Jae Myung at Mar-a-Lago on Friday, Dec. 18, President Trump said the United States could pull its troops from South Korea unless Seoul reaches a deal to bolster trade and reduce military costs. \"Hopefully we can work something out. And if we can't, we'll have to leave,\" Trump said; asked what a withdrawal would mean for deterring North Korea, he said, \"Well, they'll have to think about that. They make a lot of money. They can pay us.\" Trump also said he plans to meet North Korean leader Kim Jong Un next year. About 28,500 U.S. troops are stationed in South Korea, and Congress has restricted Trump's ability to reduce troop levels there in its annual defense policy bill. Sen. Andy Kim, D-N.J., called the threat \"reckless.\"",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more-2026-12-18/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+          "outlet": "AP (via PBS)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-02",
+      "date": "2026-12-18",
+      "heading": "Epstein Files and Sexual Predators",
+      "tags": [
+        "Epstein files"
+      ],
+      "text": "On Friday, Dec. 18, Oklahoma Attorney General Gentner Drummond, a Republican, sued the Justice Department to force the release of Epstein-related records he says were unlawfully withheld or redacted. Reuters reported that Oklahoma became the first state known to sue the administration over its release of the Epstein files after Congress overrode President Trump's veto of the Epstein Files Transparency Act II (see 2026-12-17-01, 2026-12-17-02 and 2026-12-19-02). Drummond said the department refused to release records including a 2020 FBI tip alleging that Epstein had raped a woman who was found dead in Oklahoma two weeks later, and that it concealed the identities of the tipster, the woman and another witness; he said the lawsuit does not allege the tip is true or untrue. He asked the court to order the department to release the records within 30 days. Attorney General Todd Blanche has said the Justice Department expects legal challenges to what he calls an unconstitutional law.",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/government/republican-led-state-becomes-first-sue-doj-over-epstein-after-trump-veto-2026-12-18/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-01",
+      "date": "2026-12-18",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "text": "On Friday, Dec. 18, Secretary of State Marco Rubio determined that Somali refugees in the United States who have not become lawful permanent residents \"present serious adverse foreign policy consequences,\" clearing the way for the Department of Homeland Security to begin removal proceedings against them. The White House said more than 4,400 Somali nationals are affected. The State Department cited a \"persistent terrorist threat\" from Somalia and said conditions there made proper vetting impossible, and it also claimed that Somali refugees disproportionately receive federal welfare. Laurie Ball Cooper of the International Refugee Assistance Project told NPR that the legal provision is rarely used and is typically applied to individuals rather than a group of thousands, calling it \"a blanket determination\" against refugees admitted at the invitation of the United States.",
+      "sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+          "outlet": "BBC"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+          "outlet": "NPR"
+        }
       ]
     },
     {
