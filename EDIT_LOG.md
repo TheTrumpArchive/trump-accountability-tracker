@@ -19134,3 +19134,9 @@ Approved all six stories from the Dec 20–21 briefing (pt265u). Added:
 Approved: Trump's Dec. 20 post saying a classified election fraud and foreign interference report was submitted (pt267u). Added:
 - `2026-12-20-05`: Trump says a "Report on Election Fraud and Foreign Election Interference" was submitted and is "temporarily classified." Sources: Reuters, New York Post, The Guardian. Heading Truth and Fitness; tag Unhinged and odd social media posts. References `2026-07-16-06` and `2026-12-01-04`.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
+
+## 2026-12-21 ~3:25 AM ET
+
+Approved: Hegseth's "bibles, babies, borders, and bullets" remarks (pt269u). Added:
+- `2026-12-18-06`: Defense Secretary Hegseth's "four Bs" speech at Turning Point USA's AmericaFest in Phoenix on Dec. 18. Sources: AP, Washington Post, Military.com. Heading Cruelty and Bigotry; tag Dehumanization of vulnerable people. References `2026-08-14-01` and `2026-11-20-03`.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
