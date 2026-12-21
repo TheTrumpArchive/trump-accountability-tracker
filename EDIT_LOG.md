@@ -19117,3 +19117,14 @@ Approved: #1, #3, #4, #5 of the Dec 18–19 briefing (pt263u). Not added: #2 (al
 - `2026-12-18-02`: Oklahoma AG Drummond sues DOJ over withheld Epstein files. Source: Reuters. Heading Epstein Files and Sexual Predators; tag Epstein files. References `2026-12-17-01`, `2026-12-17-02`, `2026-12-19-02`.
 - `2026-12-18-01`: Rubio determines Somali refugees without green cards present "serious adverse foreign policy consequences." Sources: BBC, NPR. Heading Immigration and ICE; tag Immigration.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-19.
+
+## 2026-12-21 ~3:00 AM ET
+
+Approved all six stories from the Dec 20–21 briefing (pt265u). Added:
+- `2026-12-20-01`: Senate confirms a package of 103 Trump executive branch nominees, 50-47. Sources: AP (via PBS), Washington Post. Heading Government Dysfunction; tag Administration drama and dysfunction.
+- `2026-12-20-02`: Senate does not advance Eric Ueland to lead the GAO. Source: AP (via PBS). Heading Abuse of Power; tag Authoritarian overreach. References `2026-11-30-14`.
+- `2026-12-20-03`: Senate fails to advance the NDAA, 56-42, amid Democratic efforts to limit offensive action against Iran. Source: AP (via PBS). Heading War, National Security, and Foreign Policy; tag Warmongering. References `2026-12-14-04`.
+- `2026-12-20-04`: Senate unanimously passes three AI chip export control bills. Source: AP (via ABC News). Heading War, National Security, and Foreign Policy; tag Trump as a national security threat. References `2026-12-17-03`.
+- `2026-12-18-04`: Rochester and Monroe County sue over renaming Lake Ontario "Lake America" (filed Dec. 18). Source: AP. Heading Abuse of Power; tag Authoritarian overreach.
+- `2026-12-18-05`: ICE story. Groups sue over TSA passenger data used for ICE airport arrests (filed Dec. 18). Source: Reuters. Heading Immigration and ICE; tag ICE: Unlawful detentions and deportations.
+#5 and #6 dated by filing date, consistent with earlier lawsuit entries. Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated set to 2026-12-21.

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-19",
+    "lastUpdated": "2026-12-21",
     "headings": [
       {
         "name": "Corruption",
@@ -96,6 +96,70 @@
   },
   "entries": [
     {
+      "id": "2026-12-20-04",
+      "date": "2026-12-20",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "text": "Early Sunday, Dec. 20, the Senate unanimously approved a package of three export control bills designed to stem the flow of advanced artificial intelligence chips to foreign adversaries, passing them without objection during an overnight session as senators wrapped up their work for the year. AP reported the vote came amid a widening congressional investigation into the Trump administration's handling of exports as Nvidia's most advanced AI chips reached China despite U.S. restrictions, following Commerce Secretary Howard Lutnick's combative Senate Banking Committee testimony on Dec. 17 (see 2026-12-17-03). Lawmakers had hoped to include the export controls in the annual defense policy bill; when that legislation faltered, they passed the package on its own. The House planned a brief session Monday and was expected to approve similar legislation.",
+      "sources": [
+        {
+          "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299",
+          "outlet": "AP (via ABC News)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-03",
+      "date": "2026-12-20",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "text": "Early Sunday, Dec. 20, the Senate failed to advance the annual defense policy bill, the National Defense Authorization Act, estimated at about $1 trillion, by a vote of 56-42, short of the 60 votes needed. AP reported that Democrats led the opposition as they tried to restrain President Trump from further offensive military action against Iran, ending for now a 65-year record of Congress approving the annual bill, which sets pay raises for troops. The administration pushed back on the Iran provisions: Mike Waltz, the U.S. ambassador to the United Nations and incoming White House press secretary, called such limits \"unconstitutional\" and \"irresponsible.\" Trump had said at the G20 summit that he might veto the bill if it included restrictions on funding for military action in Iran (see 2026-12-14-04).",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/politics/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
+          "outlet": "AP (via PBS)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-02",
+      "date": "2026-12-20",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "text": "Early Sunday, Dec. 20, the Senate did not advance the nomination of Eric Ueland, President Trump's pick to serve a 15-year term as comptroller general leading the Government Accountability Office, Congress's primary investigative arm and auditor. AP reported that Democrats opposed Ueland, currently a deputy director at the White House Office of Management and Budget, warning his selection was an attempt to weaken the agency, and that retiring Republican Sen. Thom Tillis of North Carolina also spoke out against him and helped sink the nomination. The GAO has repeatedly found that officials at the budget office illegally impounded funds appropriated by Congress, rulings the administration has dismissed as partisan. Senate Democratic leader Chuck Schumer said, \"We thwarted Donald Trump's desire to turn the GAO from a watchdog into a lapdog.\" This follows Trump's nomination of Ueland (see 2026-11-30-14).",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
+          "outlet": "AP (via PBS)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-01",
+      "date": "2026-12-20",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "text": "Early Sunday, Dec. 20, the Senate confirmed a package of 103 of President Trump's executive branch nominees on a 50-47 vote, as Republicans tried to fill as many positions as possible before Democrats take control of Congress in January. AP reported that the largely noncontroversial nominees included a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission, five U.S. attorneys, assistant secretaries and undersecretaries across Cabinet agencies, about two dozen ambassadors and a new director of the National Counterterrorism Center. The confirmations used Senate rules Republicans adopted in September 2025 that allow large groups of lower-level nominees to be confirmed together by a simple majority. The Senate also confirmed several of Trump's judicial nominees for lifetime appointments.",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
+          "outlet": "AP (via PBS)"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/trump-senate-executive-branch-nominees-republicans-majority/f08d9c22-fc3c-11f1-bec4-04625276562d_story.html",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-04",
       "date": "2026-12-19",
       "heading": "Government Dysfunction",
@@ -164,6 +228,36 @@
       "sources": [
         "https://theintercept.com/2026/12/18/iran-war-suicide-air-force-nigel-pajakowski/",
         "https://www.southbendtribune.com/obituaries/psbn1552542"
+      ]
+    },
+    {
+      "id": "2026-12-18-05",
+      "date": "2026-12-18",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "text": "On Friday, Dec. 18, immigrant rights groups and labor unions sued the Trump administration in federal court in Boston over the use of airline passenger data for immigration arrests at airports, Reuters reported. The plaintiffs say the Transportation Security Administration began sharing Secure Flight traveler information, collected for aviation security screening, with Immigration and Customs Enforcement in May 2025, and they challenge an ICE policy that widened the categories of people agents can pursue at airports. They argue under the Administrative Procedure Act that TSA lacked authority to hand screening data to immigration enforcement. The Department of Homeland Security did not respond to a request for comment.",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/government/trump-administration-sued-over-use-airline-passenger-data-immigration-arrests-2026-12-19/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-04",
+      "date": "2026-12-18",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "text": "On Friday, Dec. 18, the city of Rochester and Monroe County in upstate New York sued President Trump, the Interior Department and Interior Secretary Doug Burgum over the administration's renaming of Lake Ontario as \"Lake America,\" which the plaintiffs called \"petty and unlawful.\" AP reported that the lawsuit argues Trump lacked the authority to order the change, which he directed by executive order in August amid a trade war with Canada, and that the administration ignored a legal requirement to seek input from the public, tribal governments and Canada. The suit asks the court to find the executive order unlawful and nullify the name change. A White House spokesperson said Sunday, \"The President is putting America First \u2014 across the board \u2014 just as he promised.\"",
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-lake-ontario-america-lawsuit-cc6327ecb47a356e5dcb906949d7657e",
+          "outlet": "AP"
+        }
       ]
     },
     {
