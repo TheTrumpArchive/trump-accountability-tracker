@@ -19128,3 +19128,9 @@ Approved all six stories from the Dec 20–21 briefing (pt265u). Added:
 - `2026-12-18-04`: Rochester and Monroe County sue over renaming Lake Ontario "Lake America" (filed Dec. 18). Source: AP. Heading Abuse of Power; tag Authoritarian overreach.
 - `2026-12-18-05`: ICE story. Groups sue over TSA passenger data used for ICE airport arrests (filed Dec. 18). Source: Reuters. Heading Immigration and ICE; tag ICE: Unlawful detentions and deportations.
 #5 and #6 dated by filing date, consistent with earlier lawsuit entries. Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated set to 2026-12-21.
+
+## 2026-12-21 ~3:10 AM ET
+
+Approved: Trump's Dec. 20 post saying a classified election fraud and foreign interference report was submitted (pt267u). Added:
+- `2026-12-20-05`: Trump says a "Report on Election Fraud and Foreign Election Interference" was submitted and is "temporarily classified." Sources: Reuters, New York Post, The Guardian. Heading Truth and Fitness; tag Unhinged and odd social media posts. References `2026-07-16-06` and `2026-12-01-04`.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.

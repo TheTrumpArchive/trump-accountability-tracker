@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2026-12-20-05",
+      "date": "2026-12-20",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Unhinged and odd social media posts"
+      ],
+      "text": "On Sunday, Dec. 20, President Trump wrote on Truth Social: \"We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner.\" He added that it is \"both comprehensive and highly accurate\" and \"at this moment, temporarily classified, but will be declassified at the appropriate time.\" He gave no findings or evidence and did not say who wrote the report or when it would be released. He thanked Director of National Intelligence Jay Clayton and the White House Government Transparency Task Force, saying the task force's time \"has been extended because their finds are extensive.\" Two days earlier, on Friday, Dec. 18, the Office of the Director of National Intelligence said the intelligence community had completed its required assessment of the 2026 midterm elections and was transmitting the classified report to the president, relevant Cabinet members and Congress. That assessment is required within 45 days of a federal election by Executive Order 13848, which Trump signed in 2018. Trump did not say whether his report was the same document. The New York Post noted that ABC News and the Associated Press reviewed the task force's first batch of files, released alongside Trump's July prime-time address, and found foreign attempts to collect voter data and sway opinion online but no evidence that anyone changed votes (see 2026-07-16-06). Trump has repeatedly claimed the 2020 election was stolen (see 2026-12-01-04).",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-says-report-election-fraud-foreign-interference-submitted-time-2026-12-20/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://nypost.com/2026/12/20/us-news/trump-says-election-fraud-report-is-complete-but-keeps-it-classified/",
+          "outlet": "New York Post"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+          "outlet": "The Guardian"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-04",
       "date": "2026-12-20",
       "heading": "War, National Security, and Foreign Policy",
