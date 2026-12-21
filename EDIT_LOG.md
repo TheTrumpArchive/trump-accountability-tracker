@@ -19140,3 +19140,9 @@ Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUp
 Approved: Hegseth's "bibles, babies, borders, and bullets" remarks (pt269u). Added:
 - `2026-12-18-06`: Defense Secretary Hegseth's "four Bs" speech at Turning Point USA's AmericaFest in Phoenix on Dec. 18. Sources: AP, Washington Post, Military.com. Heading Cruelty and Bigotry; tag Dehumanization of vulnerable people. References `2026-08-14-01` and `2026-11-20-03`.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
+
+## 2026-12-21 ~10:45 AM ET
+
+Requested by James (pt270u): workers' share of gross domestic income fell to 49.6% in Q3 2026. Added:
+- `2026-12-03-32`: Workers' pay and benefits fell to 49.6% of GDI in Q3 2026; WSJ (Dec. 3) says 2026 is on track to be the only time since 1929 that less than half of U.S. income went to workers. Dated by the Dec. 3 WSJ report (BEA released the data Nov. 25). Sources: Wall Street Journal, New York Post, Bureau of Economic Analysis. Heading Government Dysfunction; tag Economy.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
