@@ -19152,3 +19152,14 @@ Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUp
 Requested by James (pt271u): Trump told Maria Bartiromo that Epstein fought him hard in the election. Added:
 - `2026-12-17-09`: In a Dec. 17 phone interview with Maria Bartiromo at the America Business Forum in Miami, Trump said of Epstein, "he fought me very hard in the election, and he has for a long time." Epstein died in August 2019. Sources: Senate Democratic Caucus transcript, Daily Express, The Daily Beast. Heading Truth and Fitness; tag Incoherent remarks. References 2026-12-17-01, 2026-12-17-02 and 2026-12-19-02.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
+
+## 2026-12-22 ~1:20 AM ET
+
+Approved by James from the Dec. 22 briefing (pt273u): #1, #2, #3, #5, #6, #7. #4 (House chip bill) declined. Added:
+- `2026-12-21-01`: GSA agrees to sell Red Cross HQ complex to Trump's library foundation for $25 million. Sources: Washington Post, Reuters, Politico. Corruption; Conflict of interest. References 2026-12-01-07.
+- `2026-12-20-06`: Trump's "Trump Graveyard" Truth Social post, posted late Sunday, Dec. 20 (NY Post, Raw Story); dated by the post. Sources: Washington Post, New York Post. Truth and Fitness; Unhinged and odd social media posts.
+- `2026-12-21-02`: U.S. strike on Iranian-backed militia in southern Iraq. Sources: Washington Post, Reuters. War, National Security, and Foreign Policy; Warmongering.
+- `2026-12-21-03`: David Hearn files $3.3 million claim over Reflecting Pool prosecution. Sources: AP, Wall Street Journal. Abuse of Power; Malicious prosecutions. References 2026-06-19-04 and 2026-08-03-04.
+- `2026-12-21-04`: Burgum orders reorganization of NPS, FWS, BLM and OSM. Sources: AP, Washington Post. Government Dysfunction; Administration drama and dysfunction.
+- `2026-12-21-05`: HHS proposes child care subsidies for some stay-at-home parents. Sources: Washington Post, AP. Government Dysfunction; Economy. References 2026-09-06-01. No child tax credit entry exists to link.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
