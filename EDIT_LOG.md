@@ -19146,3 +19146,9 @@ Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUp
 Requested by James (pt270u): workers' share of gross domestic income fell to 49.6% in Q3 2026. Added:
 - `2026-12-03-32`: Workers' pay and benefits fell to 49.6% of GDI in Q3 2026; WSJ (Dec. 3) says 2026 is on track to be the only time since 1929 that less than half of U.S. income went to workers. Dated by the Dec. 3 WSJ report (BEA released the data Nov. 25). Sources: Wall Street Journal, New York Post, Bureau of Economic Analysis. Heading Government Dysfunction; tag Economy.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
+
+## 2026-12-22 ~12:55 AM ET
+
+Requested by James (pt271u): Trump told Maria Bartiromo that Epstein fought him hard in the election. Added:
+- `2026-12-17-09`: In a Dec. 17 phone interview with Maria Bartiromo at the America Business Forum in Miami, Trump said of Epstein, "he fought me very hard in the election, and he has for a long time." Epstein died in August 2019. Sources: Senate Democratic Caucus transcript, Daily Express, The Daily Beast. Heading Truth and Fitness; tag Incoherent remarks. References 2026-12-17-01, 2026-12-17-02 and 2026-12-19-02.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
