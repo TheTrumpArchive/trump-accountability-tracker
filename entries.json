@@ -96,6 +96,22 @@
   },
   "entries": [
     {
+      "id": "2026-12-22-01",
+      "date": "2026-12-22",
+      "heading": "Corruption",
+      "tags": [
+        "Trump crypto",
+        "Conflict of interest"
+      ],
+      "text": "On Tuesday, Dec. 22, 2026, ProPublica reported that it had identified crypto wallets used to move $366 million from World Liberty Financial, the cryptocurrency firm President Trump started with his sons, to wallets associated with the Trumps, including more than $256 million to the president, about a fifth of the $1.4 billion he brought in from crypto in 2025. The wallets are identified online only by long codes, not names, and ProPublica said that without internal records it is impossible to know for certain who owns them. But it found that the dates and amounts of many payments precisely matched public disclosures by Trump and World Liberty, including a $56,036,445 payout that matched Trump's 52.5% share of two payments totaling $106.7 million, down to the dollar. ProPublica was tipped off by a software worker who used artificial intelligence to detect patterns across tens of thousands of transactions, and it checked his findings with cryptocurrency experts. The records show that three days after an account tied to Aqua1, a fund based in the United Arab Emirates, completed an $80 million investment in 2025, all of it appeared to be paid out to the founders, including $42 million to accounts linked to Trump. ProPublica also reported that crypto billionaire Justin Sun, then being sued for fraud by the SEC, invested $45 million in late 2024 and early 2025; two weeks later, accounts linked to Trump received large transfers, and three weeks after that the SEC asked to pause its case. In February 2025, within hours of the Trumps apparently being paid nearly $200 million worth of Ether, Eric Trump promoted the coin on X, and the next month Trump said Bitcoin and Ether \"will be the heart of\" his proposed Crypto Strategic Reserve. World Liberty denied misleading anyone and said it had always disclosed where its money could go. Trump, his sons and the White House did not respond to requests for comment. (See 2026-02-01-04, 2026-08-10-02 and 2025-04-27-07.)",
+      "sources": [
+        {
+          "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+          "outlet": "ProPublica"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-05",
       "date": "2026-12-21",
       "heading": "Government Dysfunction",

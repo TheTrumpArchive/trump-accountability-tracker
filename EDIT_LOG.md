@@ -19163,3 +19163,9 @@ Approved by James from the Dec. 22 briefing (pt273u): #1, #2, #3, #5, #6, #7. #4
 - `2026-12-21-04`: Burgum orders reorganization of NPS, FWS, BLM and OSM. Sources: AP, Washington Post. Government Dysfunction; Administration drama and dysfunction.
 - `2026-12-21-05`: HHS proposes child care subsidies for some stay-at-home parents. Sources: Washington Post, AP. Government Dysfunction; Economy. References 2026-09-06-01. No child tax credit entry exists to link.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
+
+## 2026-12-23 ~7:45 AM ET
+
+Approved by James (pt275u): ProPublica investigation identifying Trump's crypto wallets. Added:
+- `2026-12-22-01`: ProPublica (Dec. 22, 2026) traced $366 million from World Liberty Financial to wallets associated with Trump and his sons, including more than $256 million to Trump. Source: ProPublica. Heading Corruption; tags Trump crypto, Conflict of interest. References 2026-02-01-04, 2026-08-10-02 and 2025-04-27-07.
+Source stored as {url, outlet} object. Source returned 200. meta.lastUpdated left at 2026-12-21.
