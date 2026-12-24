@@ -19186,3 +19186,4 @@ Approved by James (pt279u): #1 Hope Certificate post, #3 South Korea troop talks
 - `2026-12-21-07`: South Korea says no talks with U.S. on troop withdrawal. Source: Reuters. War, National Security, and Foreign Policy; Trump as a national security threat. References 2026-12-18-03.
 - `2026-12-14-10`: Supreme Court declines to hear challenges to Texas and Louisiana Ten Commandments school laws (Dec. 14). 2026-12-14-02 was already used, so next free number. Sources: New York Times, Reuters, Washington Post, BBC. Cruelty and Bigotry; Anti-intellectualism. References 2025-06-21-06.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
+- Follow-up: added CNBC (Dec. 22) as a source for `2026-12-21-06` because it quotes the later post ("We're about to win the war with Iran, and the Democrats want to stop all military funding..."), which the Al Jazeera article does not.
