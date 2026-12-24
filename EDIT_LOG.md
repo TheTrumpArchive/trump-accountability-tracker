@@ -19178,3 +19178,11 @@ Approved by James from the Dec. 23 briefing (pt277u): #1, #2, #4, #5. #3 (Eisenk
 - `2026-12-23-01`: Somali refugee self-deport deadline (Dec. 22) and judge's stay through Jan. 8 (Dec. 23); dated by the ruling. Sources: Washington Post, AP via PBS, Reuters. Immigration and ICE; Immigration.
 - `2026-12-23-02`: Trump hints at vetoing chip export bill. Source: Axios. War, National Security, and Foreign Policy; Trump as a national security threat. References 2026-12-20-04.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
+
+## 2026-12-23 ~11:15 PM ET
+
+Approved by James (pt279u): #1 Hope Certificate post, #3 South Korea troop talks, #4 Ten Commandments. #2 (Taiwan chips "made in China") declined. Added:
+- `2026-12-21-06`: Trump's Dec. 21 "Hope Certificate" Truth Social post. Sources: Al Jazeera, Washington Times. War, National Security, and Foreign Policy; Warmongering. References 2026-12-20-03.
+- `2026-12-21-07`: South Korea says no talks with U.S. on troop withdrawal. Source: Reuters. War, National Security, and Foreign Policy; Trump as a national security threat. References 2026-12-18-03.
+- `2026-12-14-10`: Supreme Court declines to hear challenges to Texas and Louisiana Ten Commandments school laws (Dec. 14). 2026-12-14-02 was already used, so next free number. Sources: New York Times, Reuters, Washington Post, BBC. Cruelty and Bigotry; Anti-intellectualism. References 2025-06-21-06.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
