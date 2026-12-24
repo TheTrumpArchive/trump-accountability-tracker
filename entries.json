@@ -96,6 +96,90 @@
   },
   "entries": [
     {
+      "id": "2026-12-23-02",
+      "date": "2026-12-23",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "text": "In an interview with The Wall Street Journal on Tuesday, Dec. 22, 2026, and a follow-up text message early Wednesday, Dec. 23, President Trump criticized the chip export-control bill that the House and Senate passed unanimously this week, saying it would \"likely cause a large-scale trade war.\" He told the Journal the restrictions could hurt chip makers' stocks, interfere with deals he negotiated on farm exports and potentially spur China to attack Taiwan, and said, \"Be strong, but respectful of China.\" Axios described his comments as heavy hints that he might veto the bill. He has until the end of the year to act, and Reuters reported that Chinese officials are considering a ban on rare earth exports if the bill becomes law. (See 2026-12-20-04.)",
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+          "outlet": "Axios"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-01",
+      "date": "2026-12-23",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "text": "On Tuesday, Dec. 22, 2026, Homeland Security Secretary Markwayne Mullin said on X that \"Somali nationals with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, OR face immediate deportation and removal.\" On Wednesday, Dec. 23, U.S. District Judge Myong Joun in Boston temporarily halted the Trump administration's plan to deport thousands of Somali refugees, granting an administrative stay through Jan. 8. The ruling came a day after several refugee organizations sued to block the plan, which followed Secretary of State Marco Rubio's Dec. 18 determination that Somalis admitted as refugees who have not become permanent residents may be deported. The plaintiffs argue the plan violates equal protection and due process and exceeds the administration's authority. (See 2026-12-18-01.)",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/immigration/2026/12/22/dhs-secretary-markwayne-mullin-urges-somalis-leave-us-voluntarily/",
+          "outlet": "Washington Post"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
+          "outlet": "AP (via PBS News)"
+        },
+        {
+          "url": "https://www.reuters.com/world/us-judge-temporarily-blocks-trump-effort-deport-somali-refugees-2026-12-23/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-03",
+      "date": "2026-12-22",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Unhinged and odd social media posts"
+      ],
+      "text": "On Tuesday, Dec. 22, 2026, at 12:31 p.m. ET, President Trump posted a lengthy rant on Truth Social attacking The New York Times over its year-end review of his foreign policy. He wrote: \"The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it's worth or, Venezuela, which was a Complete and Total Victory.\" He added, \"Venezuela was a PERFECT Military Attack, and will go down in History as such but, likewise, Iran has been a PERFECT Attack,\" and said, \"I got Greenland, got Venezuela, and am very close to closing out Iran.\" He wrote that the Times' editorials \"are the exact opposite of the TRUTH\" and that the Times and The Wall Street Journal \"are getting smaller and smaller by the day because they no longer have credibility.\" TheWrap reported that a chart attached to the post put U.S. military deaths in the Iran war at 18, while the Pentagon's official casualty database, as reported by Stars and Stripes, showed 23 as of Oct. 29.",
+      "sources": [
+        {
+          "url": "https://truthsocial.com/@realDonaldTrump/117831150056298432",
+          "outlet": "Truth Social (Trump post)"
+        },
+        {
+          "url": "https://www.thewrap.com/media-platforms/journalism/trump-attacks-new-york-times-truth-social-iran-war/",
+          "outlet": "TheWrap"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+          "outlet": "New York Times"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-02",
+      "date": "2026-12-22",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest"
+      ],
+      "text": "On Tuesday, Dec. 22, 2026, President Trump confirmed that his administration had agreed to sell the historic American Red Cross headquarters near the White House to his presidential library foundation for $25 million. In a Truth Social post, he said the \"main purpose\" of the purchase would be to make the building \"part of the adjoining White House Complex,\" and he told the Wall Street Journal it would be an \"office-conference\" space for the White House that he would donate after leaving office. He also told The Washington Post, \"I don't know that we're going to be able to do it,\" and raised the possibility of using only part of the site or calling off the deal entirely, depending on the Red Cross's needs. Democrats condemned the deal, with House Democratic Leader Hakeem Jeffries calling it \"the classic definition of corrupt self-dealing.\" Incoming House Judiciary Committee Chair Jamie Raskin said Democrats would use their powers to \"shut this down,\" and Sen. Maggie Hassan, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, demanded documents from the General Services Administration. The GSA's inspector general said it was \"actively monitoring developments.\" (See 2026-12-21-01.)",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
+          "outlet": "Washington Post"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+          "outlet": "BBC"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/trump-administration-agrees-sell-red-cross-hq-to-trumps-library-foundation-2026-12-22/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-01",
       "date": "2026-12-22",
       "heading": "Corruption",

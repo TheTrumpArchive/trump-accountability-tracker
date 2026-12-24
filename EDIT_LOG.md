@@ -19169,3 +19169,12 @@ Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUp
 Approved by James (pt275u): ProPublica investigation identifying Trump's crypto wallets. Added:
 - `2026-12-22-01`: ProPublica (Dec. 22, 2026) traced $366 million from World Liberty Financial to wallets associated with Trump and his sons, including more than $256 million to Trump. Source: ProPublica. Heading Corruption; tags Trump crypto, Conflict of interest. References 2026-02-01-04, 2026-08-10-02 and 2025-04-27-07.
 Source stored as {url, outlet} object. Source returned 200. meta.lastUpdated left at 2026-12-21.
+
+## 2026-12-23 ~11:10 PM ET
+
+Approved by James from the Dec. 23 briefing (pt277u): #1, #2, #4, #5. #3 (Eisenkot) and #6 (farm bill) declined. Added:
+- `2026-12-22-02`: Red Cross deal backlash; Trump floats backing off. Sources: Washington Post, BBC, Reuters. Corruption; Conflict of interest. References 2026-12-21-01.
+- `2026-12-22-03`: Trump's Dec. 22 Truth Social rant against the NYT (posted 12:31 PM ET). Sources: Truth Social post, TheWrap, New York Times. Truth and Fitness; Unhinged and odd social media posts.
+- `2026-12-23-01`: Somali refugee self-deport deadline (Dec. 22) and judge's stay through Jan. 8 (Dec. 23); dated by the ruling. Sources: Washington Post, AP via PBS, Reuters. Immigration and ICE; Immigration.
+- `2026-12-23-02`: Trump hints at vetoing chip export bill. Source: Axios. War, National Security, and Foreign Policy; Trump as a national security threat. References 2026-12-20-04.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
