@@ -19187,3 +19187,14 @@ Approved by James (pt279u): #1 Hope Certificate post, #3 South Korea troop talks
 - `2026-12-14-10`: Supreme Court declines to hear challenges to Texas and Louisiana Ten Commandments school laws (Dec. 14). 2026-12-14-02 was already used, so next free number. Sources: New York Times, Reuters, Washington Post, BBC. Cruelty and Bigotry; Anti-intellectualism. References 2025-06-21-06.
 Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
 - Follow-up: added CNBC (Dec. 22) as a source for `2026-12-21-06` because it quotes the later post ("We're about to win the war with Iran, and the Democrats want to stop all military funding..."), which the Al Jazeera article does not.
+
+## 2026-12-24 ~12:15 AM ET
+
+Approved by James (pt281u): six stories. Added:
+- `2026-12-24-04`: NYT analysis (Dec. 24) that ballroom excavation exposed the presidential bunker's exact location under the former East Wing. Sources: New York Times, The Independent, Raw Story, The Daily Beast. War, National Security, and Foreign Policy; Trump as a national security threat. References 2025-10-23-03 and 2026-08-24-01.
+- `2026-12-24-03`: DOJ did not turn over Epstein records Rep. Garcia requested under EFTA II by the Dec. 24 deadline. Sources: House Oversight Democrats, ABC News, IBTimes. Epstein Files and Sexual Predators; Epstein files. References 2026-12-17-01, 2026-12-17-02, 2026-12-17-09, 2026-12-19-02.
+- `2026-12-24-02`: Patel's AI-generated Christmas Eve FBI video. Sources: The Independent, Mediaite, Raw Story. Truth and Fitness; Embarrassing us.
+- `2026-12-24-01`: Trump's NORAD Tracks Santa calls, "Nobody plays games with us," and Iran/Venezuela remarks to service members and reporters. Sources: Newsday (AP), Newsweek, The Independent. Truth and Fitness; Embarrassing us.
+- `2026-12-23-03`: NPR (Dec. 23) on Trump's transformation of inspectors general offices. Source: NPR. Abuse of Power; Authoritarian overreach. References 2025-01-24-01.
+- `2026-12-22-04`: Trump's 28 Truth Social posts in 34 minutes, 10:26-11 p.m. ET, Dec. 22. Sources: Raw Story, Wonderwall. Truth and Fitness; Unhinged and odd social media posts. References 2026-12-17-01, 2026-12-17-02, 2026-12-17-09.
+Sources stored as {url, outlet} objects. No source returned 404/410. meta.lastUpdated left at 2026-12-21.
