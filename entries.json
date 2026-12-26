@@ -1159,6 +1159,31 @@
       ]
     },
     {
+      "id": "2026-12-15-08",
+      "date": "2026-12-15",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Iran",
+        "Military",
+        "Conscientious objectors"
+      ],
+      "text": "Air Force 2nd Lt. Alejandro Muniz became the first known U.S. service member to receive an honorable discharge as a conscientious objector over the Iran war. Muniz, a pilot trainee at Vance Air Force Base in Oklahoma who entered active duty in October 2024, filed his application on May 21 and was separated from active duty around December 14\u201315. He cited the February 28 U.S. strike on a school in Minab, Iran (which killed more than 150 people, including over 120 children, according to UN reports), as well as subsequent official rhetoric, as key factors in his decision that he could no longer participate. Advocacy groups reported a sharp rise in conscientious objector inquiries and applications since the war began; an Air Force spokesperson confirmed the service had received 14 such applications in 2026, with seven approved as of mid-December.",
+      "sources": [
+        {
+          "url": "https://www.militarytimes.com/news/your-military/2026/12/16/air-force-officer-gets-first-conscientious-objector-discharge-amid-iran-war/",
+          "outlet": "Military Times"
+        },
+        {
+          "url": "https://theintercept.com/2026/12/16/minab-iran-military-air-force-conscientious-objector/",
+          "outlet": "The Intercept"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war",
+          "outlet": "Al Jazeera"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-10",
       "date": "2026-12-14",
       "heading": "Cruelty and Bigotry",
@@ -1550,35 +1575,6 @@
         "https://www.scrippsnews.com/investigations/ice-inc/children-freed-from-ice-detention-visit-capitol-hill",
         "https://www.commondreams.org/news/dilley-detention-center-children",
         "https://www.ibtimes.co.uk/seven-year-old-73-days-immigration-detention-capitol-hill-1838261"
-      ]
-    },
-    {
-      "id": "2026-12-10-11",
-      "date": "2026-12-10",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Science and research policy",
-        "Censorship",
-        "Executive overreach"
-      ],
-      "text": "A study published in JAMA Health Forum and reported by Nature, MedPage Today and others found that NIH grant renewals containing certain 'flagged' or disfavored words (drawn from a list of about 235 terms related to DEI, gender, climate change, vaccine hesitancy and similar topics) were delayed nearly four times more often in 2025\u2013mid-2026 than before. Delays rose from 4.9% to 18.7% overall, and were higher still for grants whose subject matter matched the flagged language. This builds on earlier reporting and lawsuits (including First Amendment challenges) documenting that NIH has used keyword screening of applications and existing grants, pressuring researchers to remove terms or risk funding delays, terminations or renegotiation. NIH Director Jay Bhattacharya has denied the existence of a formal banned-word list, but court filings and analyses have confirmed the use of such search terms to identify projects the administration no longer wished to fund.",
-      "sources": [
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04062-3",
-          "outlet": "Nature"
-        },
-        {
-          "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124254",
-          "outlet": "MedPage Today"
-        },
-        {
-          "url": "https://www.statnews.com/2026/09/16/lawsuit-argues-nih-violated-researcher-first-amendment-rights-aclu/",
-          "outlet": "STAT"
-        },
-        {
-          "url": "https://www.upi.com/Top_News/US/2026/10/14/nih-banned-keyword-list-censorship-first-amendment-lawsuit/7321791983669/",
-          "outlet": "UPI"
-        }
       ]
     },
     {
