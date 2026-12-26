@@ -1115,6 +1115,25 @@
       ]
     },
     {
+      "id": "2026-12-15-06",
+      "date": "2026-12-15",
+      "heading": "Economy and Trade",
+      "tags": [
+        "Housing",
+        "Recession",
+        "Mortgage rates",
+        "Economy",
+        "Bloomberg"
+      ],
+      "text": "Bloomberg reported that a housing recession is taking hold across the United States. With mortgage rates stuck above 7%, buyers are priced out while sellers are unwilling to cut prices enough to clear the market. Existing-home sales fell to the lowest level since 2010, new-home sales later dropped to the slowest pace since 2022, and housing starts declined. The market is described as one of the biggest casualties of elevated borrowing costs, even as the broader economy has remained relatively strong. Markets including Atlanta, Austin, Denver, and Seattle are among those feeling the pressure. Sources: Bloomberg, Axios, Reuters.",
+      "sources": [
+        "https://www.bloomberg.com/news/newsletters/2026-12-15/why-buyers-and-sellers-are-stuck-in-a-housing-rut",
+        "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
+        "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022",
+        "https://www.reuters.com/world/us/us-new-home-sales-drop-more-than-four-year-low-november-2026-12-23/"
+      ]
+    },
+    {
       "id": "2026-12-14-10",
       "date": "2026-12-14",
       "heading": "Cruelty and Bigotry",
@@ -1276,26 +1295,6 @@
           "url": "https://www.reuters.com/world/us-judge-dismisses-trump-dojs-latest-prosecution-ex-fbi-chief-comey-2026-12-14/",
           "outlet": "Reuters"
         }
-      ]
-    },
-    {
-      "id": "2026-12-14-13",
-      "date": "2026-12-14",
-      "heading": "Truth and Fitness",
-      "tags": [
-        "G20",
-        "Health",
-        "Sleep",
-        "Fitness",
-        "Doral"
-      ],
-      "text": "During the G20 Leaders\u2019 Summit that President Trump hosted at Trump National Doral in Miami on Dec. 14\u201315, cameras repeatedly captured the 80-year-old president with his eyes closed, head drooping or leaning heavily to one side for several seconds while other leaders spoke. Footage from both days (including during remarks by Xi Jinping, Emmanuel Macron, and others) circulated widely, prompting mockery as \u201cSleepy Don\u201d and comparisons to past \u201cSleepy Joe\u201d attacks. Trump still introduced speakers and later urged leaders to \u201cgo very fast\u201d because the session was running behind. Snopes reviewed AP and Reuters video and found examples of closed eyes and lowered head but said the footage alone does not definitively prove he was asleep. The White House has previously denied similar claims (e.g., at APEC). Sources: Snopes, Newsweek, The Daily Beast, The Independent, New York Magazine, The New Republic, HuffPost.",
-      "sources": [
-        "https://www.snopes.com/news/2026/12/16/sleepy-trump-g20-summit/",
-        "https://www.newsweek.com/trump-isnt-the-only-world-leader-accused-of-falling-asleep-at-g20-12829884",
-        "https://www.thedailybeast.com/trump-80-struggles-to-keep-his-eyes-open-at-g20-summit-at-trump-national-doral-miami-florida",
-        "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-sleeping-nod-off-b3102767.html",
-        "https://nymag.com/intelligencer/article/trump-falls-aslee-g20-summit-sleepy-don.html"
       ]
     },
     {
