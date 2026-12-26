@@ -96,23 +96,24 @@
   },
   "entries": [
     {
-      "id": "2026-12-11-11",
-      "date": "2026-12-11",
-      "heading": "National Security and Cybersecurity",
+      "id": "2026-12-14-12",
+      "date": "2026-12-14",
+      "heading": "War, National Security, and Foreign Policy",
       "tags": [
-        "Cybersecurity",
-        "AI",
-        "Hack",
-        "CISA",
-        "Microsoft",
-        "Government agencies"
+        "G20",
+        "Putin",
+        "Ukraine",
+        "UK",
+        "Burnham",
+        "Trump"
       ],
-      "text": "Chinese-speaking hackers used an AI tool (reportedly ARTEX) to exploit a critical Microsoft IIS/.NET vulnerability (NemesIIS / CVE-2026-142748) the day after it was patched, compromising roughly 80 U.S. government websites and systems in about 13 hours. Affected entities included multiple federal agencies (Department of Energy, NASA, U.S. Patent and Trademark Office, U.S. Geological Survey, and others with national security responsibilities), federal courts, Oak Ridge National Laboratory, the Nevada National Security Site, plus state and municipal bodies. On some servers the attackers obtained full system control. The campaign also reached the Department of Justice (including an emergency alert system). CISA and agencies have been responding; broader AI-enabled attacks have also hit state unemployment and payment systems. Sources: CNN, Cybernews, Forbes, Kyiv Post/Reuters, Infrawatch.",
+      "text": "At the G20 summit hosted by President Trump at Trump National Doral in Miami, UK Prime Minister Andy Burnham directly confronted Vladimir Putin (appearing by video link) over Russia\u2019s invasion of Ukraine. Burnham said he would stay in the room rather than walk out, then told leaders the UK \u201ccondemns the illegal invasion of Ukraine unreservedly,\u201d would stand by Ukraine \u201cfor as long as it takes,\u201d and that \u201cthere is one person who could end the killing now\u2026 and that is President Putin.\u201d He called on Putin to end the war immediately, cited heavy Russian casualties, and said Britain does not seek escalation or Russia\u2019s \u201cstrategic defeat.\u201d Putin later called the remarks \u201cinappropriate\u201d and was \u201ccompelled to respond,\u201d rejecting the \u201cillegal invasion\u201d framing. Trump had earlier urged leaders to be \u201crespectful\u201d toward Putin and said \u201cit takes two to tango.\u201d Sources: BBC, The Times, The Guardian, The Independent, Express.",
       "sources": [
-        "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
-        "https://cybernews.com/security/ai-hackers-breach-us-government-servers-nemesiis/",
-        "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
-        "https://www.kyivpost.com/post/92941"
+        "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+        "https://www.thetimes.com/uk/politics/article/burnham-call-out-putin-g20-summit-miami-trump-qttcdg7s7",
+        "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+        "https://www.independent.co.uk/voices/burnham-g20-trump-putin-russia-ukraine-war-b3102600.html",
+        "https://www.express.co.uk/news/world/2277109/putin-savages-burnham-inappropriate-g20-summit"
       ]
     },
     {
