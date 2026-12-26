@@ -1553,6 +1553,35 @@
       ]
     },
     {
+      "id": "2026-12-10-11",
+      "date": "2026-12-10",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Science and research policy",
+        "Censorship",
+        "Executive overreach"
+      ],
+      "text": "A study published in JAMA Health Forum and reported by Nature, MedPage Today and others found that NIH grant renewals containing certain 'flagged' or disfavored words (drawn from a list of about 235 terms related to DEI, gender, climate change, vaccine hesitancy and similar topics) were delayed nearly four times more often in 2025\u2013mid-2026 than before. Delays rose from 4.9% to 18.7% overall, and were higher still for grants whose subject matter matched the flagged language. This builds on earlier reporting and lawsuits (including First Amendment challenges) documenting that NIH has used keyword screening of applications and existing grants, pressuring researchers to remove terms or risk funding delays, terminations or renegotiation. NIH Director Jay Bhattacharya has denied the existence of a formal banned-word list, but court filings and analyses have confirmed the use of such search terms to identify projects the administration no longer wished to fund.",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/d41586-026-04062-3",
+          "outlet": "Nature"
+        },
+        {
+          "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124254",
+          "outlet": "MedPage Today"
+        },
+        {
+          "url": "https://www.statnews.com/2026/09/16/lawsuit-argues-nih-violated-researcher-first-amendment-rights-aclu/",
+          "outlet": "STAT"
+        },
+        {
+          "url": "https://www.upi.com/Top_News/US/2026/10/14/nih-banned-keyword-list-censorship-first-amendment-lawsuit/7321791983669/",
+          "outlet": "UPI"
+        }
+      ]
+    },
+    {
       "id": "2026-11-10-05",
       "date": "2026-11-10",
       "text": "On November 10, amid Republican-led articles of impeachment against Defense Secretary Pete Hegseth over operations in Iran, Yemen, the capture of Nicol\u00e1s Maduro, and strikes on suspected drug boats, Hegseth defended the actions by stating they were \u201clawful operation[s] ordered by the commander-in-chief, then ordered by myself, notified to Congress, and executed by American warriors who did their jobs.\u201d Secretary of State Marco Rubio echoed the line, telling reporters in Paris that \u201cUltimately our job is to execute on the president\u2019s orders\u201d and that Hegseth had carried out \u201ca direct order from the Commander-in-Chief.\u201d Critics described the remarks as a \u201cjust following orders\u201d (or Nuremberg) defense. Democrats signaled plans for broader investigations and potential impeachment proceedings against Hegseth, Rubio, Commerce Secretary Howard Lutnick, and others once they take control of Congress in January, including probes related to the Nvidia/China export-control controversy. Lutnick has separately been reported as telling senators he was merely carrying out a China-trade plan drawn up by Treasury Secretary Scott Bessent.",
