@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-26",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,24 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-14-11",
+      "date": "2026-12-14",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest",
+        "Trump Organization",
+        "Trade deal",
+        "Vietnam"
+      ],
+      "text": "On Dec. 14, 2026, during the G20 summit in Florida, President Trump and Vietnamese President To Lam signed a joint statement announcing substantial conclusion of a reciprocal trade agreement. Vietnam agreed to eliminate tariffs on substantially all U.S. industrial and agricultural goods and remove other barriers; the two sides also announced over $19 billion in commercial deals, including a $13.2 billion Boeing sale. Days earlier, Hanoi authorities formally approved a $920 million, 86-story Trump Tower project in the capital after a fast-tracked review. Vietnamese officials told the New York Times the tower approval was part of efforts to secure a better trade deal and avoid threatened tariffs of up to 35%. Trump denied any involvement, saying his sons handled the licensing deal (signed in 2024) and that he has \u201cno interest in business\u201d while president. Critics, including Rep. Ted Lieu, called the timing suggestive of corruption. Sources: Forbes, The Diplomat, Mother Jones, White House fact sheet, AP/LA Times.",
+      "sources": [
+        "https://www.forbes.com/sites/zacharyfolk/2026/12/14/trump-signs-trade-deal-with-vietnam-after-trump-tower-approved-in-hanoi/",
+        "https://thediplomat.com/2026/12/us-vietnam-conclude-trade-agreement-on-sidelines-of-g20-summit/",
+        "https://www.motherjones.com/politics/2026/12/vietnam-trump-tower-tariffs-trade-organization/",
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+      ]
+    },
     {
       "id": "2026-12-24-04",
       "date": "2026-12-24",
