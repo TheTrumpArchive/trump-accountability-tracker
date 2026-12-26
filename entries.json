@@ -1159,31 +1159,6 @@
       ]
     },
     {
-      "id": "2026-12-15-08",
-      "date": "2026-12-15",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Iran",
-        "Military",
-        "Conscientious objectors"
-      ],
-      "text": "Air Force 2nd Lt. Alejandro Muniz became the first known U.S. service member to receive an honorable discharge as a conscientious objector over the Iran war. Muniz, a pilot trainee at Vance Air Force Base in Oklahoma who entered active duty in October 2024, filed his application on May 21 and was separated from active duty around December 14\u201315. He cited the February 28 U.S. strike on a school in Minab, Iran (which killed more than 150 people, including over 120 children, according to UN reports), as well as subsequent official rhetoric, as key factors in his decision that he could no longer participate. Advocacy groups reported a sharp rise in conscientious objector inquiries and applications since the war began; an Air Force spokesperson confirmed the service had received 14 such applications in 2026, with seven approved as of mid-December.",
-      "sources": [
-        {
-          "url": "https://www.militarytimes.com/news/your-military/2026/12/16/air-force-officer-gets-first-conscientious-objector-discharge-amid-iran-war/",
-          "outlet": "Military Times"
-        },
-        {
-          "url": "https://theintercept.com/2026/12/16/minab-iran-military-air-force-conscientious-objector/",
-          "outlet": "The Intercept"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war",
-          "outlet": "Al Jazeera"
-        }
-      ]
-    },
-    {
       "id": "2026-12-14-10",
       "date": "2026-12-14",
       "heading": "Cruelty and Bigotry",
@@ -1344,6 +1319,31 @@
         {
           "url": "https://www.reuters.com/world/us-judge-dismisses-trump-dojs-latest-prosecution-ex-fbi-chief-comey-2026-12-14/",
           "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-11",
+      "date": "2026-12-14",
+      "heading": "Diplomacy and Foreign Relations",
+      "tags": [
+        "Mexico",
+        "Sexism",
+        "G20"
+      ],
+      "text": "At a G20 dinner at Mar-a-Lago, Trump referred to Mexican President Claudia Sheinbaum as \u201ca great ballet dancer\u201d and questioned how she went from ballerina to president of Mexico. The remark echoed comments he made at an October rally in South Carolina, where he said he did not know \u201chow the hell she went from ballerina to the president of Mexico.\u201d The next day, Sheinbaum responded at a G20 session by acknowledging her ballet training as a child and young woman, then noting that she had also earned a PhD in energy engineering and taught for 20 years. Sheinbaum is a physicist and former mayor of Mexico City.",
+      "sources": [
+        {
+          "url": "https://www.newsweek.com/mexicos-president-responds-to-trump-over-her-ballerina-training-12829592",
+          "outlet": "Newsweek"
+        },
+        {
+          "url": "https://mexiconewsdaily.com/politics/sheinbaum-not-just-a-ballerina/",
+          "outlet": "Mexico News Daily"
+        },
+        {
+          "url": "https://www.dallasnews.com/opinion/editorials/article/trump-sheinbaum-ballet-mexican-president-22586443.php",
+          "outlet": "Dallas Morning News"
         }
       ]
     },
