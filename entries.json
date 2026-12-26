@@ -1136,16 +1136,25 @@
     {
       "id": "2026-12-15-07",
       "date": "2026-12-15",
-      "text": "President Trump agreed to sit for a seven-hour deposition under oath on January 19 and 20, 2027, in his $10 billion defamation lawsuit against the BBC. The suit concerns a Panorama documentary that spliced together different sections of his January 6, 2021, speech. Trump had previously canceled an October deposition date, leading a judge to set a firm deadline.",
-      "heading": "Abuse of Power",
+      "heading": "War, National Security, and Foreign Policy",
       "tags": [
-        "Weaponizing the DOJ",
-        "Authoritarian overreach"
+        "National security",
+        "China",
+        "AI and technology"
       ],
+      "text": "Nvidia CEO Jensen Huang, a Trump ally whom the president took credit for reinstating after Huang's brief resignation over an affair with a suspected Chinese intelligence-linked businesswoman, admitted in a closed-door House Intelligence Committee hearing around Dec. 10 that he had sexual relationships with more foreign nationals than previously disclosed. According to reports citing sources familiar with the testimony, this included a woman in Taiwan and (per CNBC) a Slovenian woman, in addition to the earlier admitted affairs with Alice Huang and at least one Nvidia employee. Huang had previously told the House Foreign Affairs Committee that he did not believe he had other affairs with foreign nationals besides Alice Huang since Jan. 1, 2023; his spokesperson said the new disclosures do not contradict that testimony. The admissions heightened concerns about potential blackmail or espionage risks given Nvidia's central role in advanced AI chips and U.S. export controls on China.",
       "sources": [
         {
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
-          "outlet": "BBC"
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/15/technology/nvidia-jensen-huang-affairs.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://www.reuters.com/technology/nvidia-ceo-huang-admitted-more-affairs-foreign-nationals-sources-say-2026-12-15/",
+          "outlet": "Reuters"
         }
       ]
     },
