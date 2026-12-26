@@ -96,27 +96,6 @@
   },
   "entries": [
     {
-      "id": "2026-12-14-12",
-      "date": "2026-12-14",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "G20",
-        "Putin",
-        "Ukraine",
-        "UK",
-        "Burnham",
-        "Trump"
-      ],
-      "text": "At the G20 summit hosted by President Trump at Trump National Doral in Miami, UK Prime Minister Andy Burnham directly confronted Vladimir Putin (appearing by video link) over Russia\u2019s invasion of Ukraine. Burnham said he would stay in the room rather than walk out, then told leaders the UK \u201ccondemns the illegal invasion of Ukraine unreservedly,\u201d would stand by Ukraine \u201cfor as long as it takes,\u201d and that \u201cthere is one person who could end the killing now\u2026 and that is President Putin.\u201d He called on Putin to end the war immediately, cited heavy Russian casualties, and said Britain does not seek escalation or Russia\u2019s \u201cstrategic defeat.\u201d Putin later called the remarks \u201cinappropriate\u201d and was \u201ccompelled to respond,\u201d rejecting the \u201cillegal invasion\u201d framing. Trump had earlier urged leaders to be \u201crespectful\u201d toward Putin and said \u201cit takes two to tango.\u201d Sources: BBC, The Times, The Guardian, The Independent, Express.",
-      "sources": [
-        "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
-        "https://www.thetimes.com/uk/politics/article/burnham-call-out-putin-g20-summit-miami-trump-qttcdg7s7",
-        "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
-        "https://www.independent.co.uk/voices/burnham-g20-trump-putin-russia-ukraine-war-b3102600.html",
-        "https://www.express.co.uk/news/world/2277109/putin-savages-burnham-inappropriate-g20-summit"
-      ]
-    },
-    {
       "id": "2026-12-24-04",
       "date": "2026-12-24",
       "heading": "War, National Security, and Foreign Policy",
@@ -1300,6 +1279,27 @@
       ]
     },
     {
+      "id": "2026-12-14-12",
+      "date": "2026-12-14",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "G20",
+        "Putin",
+        "Ukraine",
+        "UK",
+        "Burnham",
+        "Trump"
+      ],
+      "text": "At the G20 summit hosted by President Trump at Trump National Doral in Miami, UK Prime Minister Andy Burnham directly confronted Vladimir Putin (appearing by video link) over Russia\u2019s invasion of Ukraine. Burnham said he would stay in the room rather than walk out, then told leaders the UK \u201ccondemns the illegal invasion of Ukraine unreservedly,\u201d would stand by Ukraine \u201cfor as long as it takes,\u201d and that \u201cthere is one person who could end the killing now\u2026 and that is President Putin.\u201d He called on Putin to end the war immediately, cited heavy Russian casualties, and said Britain does not seek escalation or Russia\u2019s \u201cstrategic defeat.\u201d Putin later called the remarks \u201cinappropriate\u201d and was \u201ccompelled to respond,\u201d rejecting the \u201cillegal invasion\u201d framing. Trump had earlier urged leaders to be \u201crespectful\u201d toward Putin and said \u201cit takes two to tango.\u201d Sources: BBC, The Times, The Guardian, The Independent, Express.",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+        "https://www.thetimes.com/uk/politics/article/burnham-call-out-putin-g20-summit-miami-trump-qttcdg7s7",
+        "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+        "https://www.independent.co.uk/voices/burnham-g20-trump-putin-russia-ukraine-war-b3102600.html",
+        "https://www.express.co.uk/news/world/2277109/putin-savages-burnham-inappropriate-g20-summit"
+      ]
+    },
+    {
       "id": "2026-12-13-05",
       "date": "2026-12-13",
       "heading": "Abuse of Power",
@@ -1332,16 +1332,20 @@
     {
       "id": "2026-12-13-03",
       "date": "2026-12-13",
-      "heading": "Abuse of Power",
+      "heading": "War, National Security, and Foreign Policy",
       "tags": [
-        "Authoritarian overreach",
-        "Civil service"
+        "Putin",
+        "G20",
+        "Ukraine",
+        "UK",
+        "Respect"
       ],
-      "text": "The Trump administration is arguing in federal court that the president has broad Article II authority to fire inferior officers and potentially a wide range of federal employees at will, for any reason, without civil service protections. In arguments before the Federal Circuit involving fired immigration judges, DOJ counsel stated the government\u2019s view that all inferior officers should be removable at will. Critics and employee advocates warn this could allow firings based on race, age, gender, political views, or refusal of unlawful orders, undermining Title VII, ADEA, whistleblower protections, and other laws. The administration has also implemented Schedule Policy/Career (revived Schedule F), converting about 8,000 senior positions to at-will status. Sources: Government Executive, Federal News Network, CBS News.",
+      "text": "On Dec. 13, 2026, en route to the G20 summit he was hosting at Trump National Doral in Miami, President Trump said he expected other world leaders to be \u201crespectful\u201d when Vladimir Putin joined by video link. \u201cI\u2019m sure they\u2019ll be respectful. I would think they\u2019d be respectful,\u201d he told reporters. The comments came after UK Prime Minister Andy Burnham said he would stay in the room and \u201cunequivocally call out Russia\u2019s illegal invasion of Ukraine\u201d and demand an immediate ceasefire, and that Putin would not be invited to the 2027 G20 in Manchester. European leaders later confronted Putin\u2019s video appearance over responsibility for the war; Trump responded that \u201cit takes two to tango\u201d and that Ukraine also needed to make concessions. Sources: Kyiv Post/AFP, Arab News, TRT World, The Independent.",
       "sources": [
-        "https://www.govexec.com/workforce/2026/12/appeals-judges-appear-skeptical-article-ii-firing-rationale/417724/",
-        "https://federalnewsnetwork.com/litigation/2026/12/appeals-court-hears-arguments-in-case-on-presidential-firing-powers/",
-        "https://www.cbsnews.com/news/trump-firings-federal-workers-presidential-power/"
+        "https://www.kyivpost.com/post/92853",
+        "https://www.arabnews.com/world/trump-urges-respect-for-putin-as-uk-vows-to-confront-russia-over-ukraine-at-g20-3016376",
+        "https://www.trtworld.com/article/8b6ef71564fc",
+        "https://www.independent.co.uk/news/world/europe/g20-russia-ukraine-war-live-updates-trump-burnham-putin-b3102752.html"
       ]
     },
     {
@@ -1402,19 +1406,6 @@
         "https://www.congress.gov/bill/119th-congress/house-resolution/1211",
         "https://en.wikipedia.org/wiki/Proposed_expungements_of_the_impeachments_of_Donald_Trump",
         "https://www.foxnews.com/politics/gop-lawmaker-unveils-historic-move-expunge-maliciously-false-impeachments-trump"
-      ]
-    },
-    {
-      "id": "2026-12-11-11",
-      "date": "2026-12-11",
-      "heading": "Corruption",
-      "tags": [
-        "Trump crypto",
-        "Conflict of interest"
-      ],
-      "text": "Forbes reports that Eric Trump\u2019s estimated net worth fell from approximately $1.3 billion in September 2025 to about $270 million, a decline of roughly $1 billion (about 80%) over 15 months. The drop is driven primarily by a 98% decline in shares of American Bitcoin (where he serves as chief strategy officer), reducing the value of his stake from about $990 million to roughly $20 million. World Liberty Financial, which he co-founded, has also seen its token fall about 99% from its peak, and its stablecoin briefly depegged. These are largely paper losses tied to the broader crypto market decline. Sources: Forbes.",
-      "sources": [
-        "https://www.forbes.com/sites/danalexander/2026/12/11/how-eric-trump-lost-1-billion/"
       ]
     },
     {
@@ -1527,6 +1518,26 @@
         "https://www.scrippsnews.com/investigations/ice-inc/children-freed-from-ice-detention-visit-capitol-hill",
         "https://www.commondreams.org/news/dilley-detention-center-children",
         "https://www.ibtimes.co.uk/seven-year-old-73-days-immigration-detention-capitol-hill-1838261"
+      ]
+    },
+    {
+      "id": "2026-12-11-11",
+      "date": "2026-12-11",
+      "heading": "National Security and Cybersecurity",
+      "tags": [
+        "Cybersecurity",
+        "AI",
+        "Hack",
+        "CISA",
+        "Microsoft",
+        "Government agencies"
+      ],
+      "text": "Chinese-speaking hackers used an AI tool (reportedly ARTEX) to exploit a critical Microsoft IIS/.NET vulnerability (NemesIIS / CVE-2026-142748) the day after it was patched, compromising roughly 80 U.S. government websites and systems in about 13 hours. Affected entities included multiple federal agencies (Department of Energy, NASA, U.S. Patent and Trademark Office, U.S. Geological Survey, and others with national security responsibilities), federal courts, Oak Ridge National Laboratory, the Nevada National Security Site, plus state and municipal bodies. On some servers the attackers obtained full system control. The campaign also reached the Department of Justice (including an emergency alert system). CISA and agencies have been responding; broader AI-enabled attacks have also hit state unemployment and payment systems. Sources: CNN, Cybernews, Forbes, Kyiv Post/Reuters, Infrawatch.",
+      "sources": [
+        "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+        "https://cybernews.com/security/ai-hackers-breach-us-government-servers-nemesiis/",
+        "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
+        "https://www.kyivpost.com/post/92941"
       ]
     },
     {
