@@ -370,6 +370,29 @@
       ]
     },
     {
+      "id": "2026-12-21-08",
+      "date": "2026-12-21",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Weaponizing the DOJ"
+      ],
+      "text": "CNN reported on Monday, Dec. 21, 2026, that employees at FBI headquarters spent part of the weekend redacting troves of documents bound for declassification, including some related to foreign election interference investigations and Trump-related probes dating back to 2016, according to people familiar with the matter. CNN said the work was the latest in a series of last-minute efforts by the FBI to push out documents requested by Republican congressional leaders, the White House and other federal agencies before Democrats assume power on Capitol Hill. In recent weeks, FBI Director Kash Patel ordered employees to process hundreds of responses to congressional requests for information, some dating to last year, one person familiar with the effort said, and the order prompted a rush by some divisions to review information before the FBI sent letters to lawmakers. Some of the last-minute review was in response to requests from Director of National Intelligence Jay Clayton and top Republican lawmakers, including Sen. Tom Cotton, seeking the declassification of counterintelligence documents, sources said. Documents related to testimony from former FBI Director James Comey and the Crossfire Hurricane investigation into 2016 Russian election interference and potential ties to Trump's campaign are among those being reviewed for declassification, one source told CNN. An FBI spokesperson did not immediately respond to CNN's request for comment. CNN noted that on Sunday, Trump said in a social media post that Clayton had prepared a report on alleged fraud and election interference that would be declassified at some point, and said it was unclear what connection, if any, that report has to the documents the FBI was reviewing and redacting. The New York Post reported the same day, citing a source familiar with what it called a \"multi-agency effort,\" that the FBI and other agencies are declassifying documents on Crossfire Hurricane before Democrats retake Congress next month, in response to specific congressional requests, and that other documents on alleged election interference are also being declassified. (See 2026-12-20-05.)",
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2026/12/21/politics/fbi-workers-declassified-documents",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://nypost.com/2026/12/21/us-news/fbi-races-to-declassify-russiagate-other-records-before-dems-take-congress-source/",
+          "outlet": "New York Post"
+        },
+        {
+          "url": "https://www.rawstory.com/kash-patel-fbi-files/",
+          "outlet": "Raw Story"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-07",
       "date": "2026-12-21",
       "heading": "War, National Security, and Foreign Policy",
