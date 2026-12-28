@@ -236,6 +236,37 @@
       ]
     },
     {
+      "id": "2026-12-23-04",
+      "date": "2026-12-23",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy"
+      ],
+      "text": "On Wednesday, Dec. 23, 2026, the Commerce Department reported that the personal consumption expenditures price index, the Federal Reserve's preferred inflation gauge, rose 0.1% in November and 3.8% from a year earlier. The annual rate was down from 3.9% in October, but it was higher than the 3.7% that economists polled by Dow Jones had expected, CNBC reported. Excluding food and energy, core PCE prices rose 0.2% from October and 3.4% from a year earlier, up from 3.3% in October and the highest annual core reading since November 2023. The Washington Post reported that core inflation was slightly higher than many economists expected, and CNBC reported that the 3.4% core rate was above the 3.3% Dow Jones consensus. Reuters reported that the monthly increases of 0.1% overall and 0.2% for core PCE were in line with economists' forecasts, and that a sharp drop in gasoline prices held down the monthly headline figure. (See 2026-12-10-09.)",
+      "sources": [
+        {
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "outlet": "Bureau of Economic Analysis"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2026/12/23/core-pce-inflation-hits-3-year-high-fed-weighs-more-rate-hikes/",
+          "outlet": "Washington Post"
+        },
+        {
+          "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://abcnews.com/US/wireStory/feds-favored-inflation-measure-shows-prices-climbed-38-139145464",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "outlet": "CNBC"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-03",
       "date": "2026-12-23",
       "heading": "Abuse of Power",
