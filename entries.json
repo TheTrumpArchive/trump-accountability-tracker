@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-28",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,35 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-28-01",
+      "date": "2026-12-28",
+      "heading": "War and National Security",
+      "tags": [
+        "Cuba",
+        "Military strikes",
+        "Foreign policy"
+      ],
+      "text": "Early on December 28, 2026, President Trump announced that the United States had launched precision airstrikes against Cuba, targeting a military facility and naval shipyard in the Port of Havana. Trump said the strikes were intended to eliminate Cuba\u2019s \u201coffensive drone and missile program,\u201d claiming the facilities were used to build, assemble, and test amphibious and aerial attack drones that could threaten the United States. He declared the operation \u201ccompletely successful\u201d and warned that any Cuban retaliation would be met with a much more powerful attack. Defense Secretary Pete Hegseth said the strikes were led by U.S. Southern Command and carried out by F-35 fighter jets, destroying air and sea attack drones. The action marks the first U.S. military strike on Cuba since the 1961 Bay of Pigs invasion, following months of heightened U.S. pressure on the Cuban government.",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+          "outlet": "The Guardian"
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/28/us-strikes-cuban-drone-missile-sites-trump-says/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-04",
       "date": "2026-12-24",
