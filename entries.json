@@ -96,6 +96,37 @@
   },
   "entries": [
     {
+      "id": "2026-12-28-07",
+      "date": "2026-12-28",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "text": "At a press conference at Mar-a-Lago on the morning of December 28, 2026, President Trump was asked about Mexican President Claudia Sheinbaum's call for Cuba's sovereignty to be respected after the U.S. strikes on Cuba. The reporter also noted that Trump had previously raised the possibility of direct U.S. military action in Mexico. According to Rev's transcript, Trump said: \"Well, the president of Mexico is a friend of mine. She's a very nice person, but she ought to take care of her own business because Mexico's totally controlled by the cartels, and a lot of drugs are coming out of Mexico.\" After claiming that drugs coming in by sea were \"97% down,\" he said, \"And now we're going to start working on land. We want drugs out of our country.\" He added that Mexico \"should not allow the cartels to be running Mexico.\" The Latin Times reported that Trump did not specify whether he meant Mexican soil and identified no targets or timetable for military action. Earlier that morning, at her press conference in Mexico City, Sheinbaum was asked about the possibility of U.S. operations against criminal groups in Mexico after the Cuba strikes. In the Latin Times's translation, she said, \"We have no information, no warning, nothing to suggest there could be a U.S. intervention in Mexico.\" The Associated Press reported that she emphasized ongoing communication with the U.S. government, particularly on security matters. In January 2026, Trump had similarly said the U.S. would \"start now hitting land\" against cartels. (See 2026-12-28-01, 2026-12-28-03, 2026-01-09-08, 2026-01-03-03 and 2025-11-03-01.)",
+      "sources": [
+        {
+          "url": "https://www.latintimes.com/trump-sheinbaum-cartel-land-operation-threat-603566",
+          "outlet": "Latin Times"
+        },
+        {
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+          "outlet": "Rev"
+        },
+        {
+          "url": "https://apnews.com/article/mexico-eeuu-ataque-cuba-carteles-29be37ed1c89b7372cc1c0428ef3b58b",
+          "outlet": "Associated Press"
+        },
+        {
+          "url": "https://latinus.us/mexico/2026/12/28/no-tenemos-ninguna-informacion-que-haga-suponer-que-puede-haber-una-intervencion-de-eu-en-mexico-sheinbaum-186519.html",
+          "outlet": "Latinus"
+        },
+        {
+          "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-descarta-riesgo-de-intervencion-militar-de-estados-unidos-en-mexico-no-tenemos-ninguna-informacion/",
+          "outlet": "El Universal"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-06",
       "date": "2026-12-28",
       "heading": "War, National Security, and Foreign Policy",
