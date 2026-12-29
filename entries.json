@@ -273,6 +273,25 @@
       ]
     },
     {
+      "id": "2026-12-25-03",
+      "date": "2026-12-25",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy"
+      ],
+      "text": "On Friday, Dec. 25, 2026, The Wall Street Journal reported that U.S. companies continued to raise prices and that most customers were paying them, which the newspaper said could make inflation harder for the Federal Reserve to control. The Journal traced the change to the pandemic, followed by tariffs in 2025, an energy shock from the Iran war in 2026 and an AI-driven scramble for chips. In a quarterly survey by Duke University and the Richmond and Atlanta Federal Reserve banks, chief financial officers' average expected price increase for 2026 rose from 3.6% in the first quarter to 6% by November. They expected prices to rise an average of 4.4% in 2027. The Journal also reported that firms that received tariff refunds in 2026 mostly kept the money, and few used it to cut prices. Netgear raised prices on its business network switches by about 10% twice in 2026, initially to cover rising component costs, particularly memory chips. Whirlpool was putting through its third major U.S. price increase of the year in December as costs for steel, resin and tariffs rose; Richmond Fed President Tom Barkin said the company was raising prices by 7%. Stanley Black & Decker planned a price increase around the turn of the year; its finance chief told investors that the company expected \"meaningful inflation to address in 2027.\" Kraft Heinz's chief executive said the company would need to raise prices in 2027 as fuel, logistics and commodity costs climbed. The Journal wrote that if companies continued raising prices this way, inflation could settle around 3% instead of 2%. (See 2026-12-23-04, 2026-11-24-01 and 2026-11-16-04.)",
+      "sources": [
+        {
+          "url": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587",
+          "outlet": "Wall Street Journal"
+        },
+        {
+          "url": "https://www.richmondfed.org/press_room/press_releases/2026/the_cfosurvey_20261216",
+          "outlet": "Federal Reserve Bank of Richmond"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-07",
       "date": "2026-12-24",
       "heading": "Epstein Files and Sexual Predators",
