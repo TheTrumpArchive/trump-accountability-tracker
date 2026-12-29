@@ -96,6 +96,50 @@
   },
   "entries": [
     {
+      "id": "2026-12-28-04",
+      "date": "2026-12-28",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Blatant lies",
+        "Warmongering"
+      ],
+      "text": "On the morning of Monday, December 28, 2026, President Trump held a press conference at Mar-a-Lago, beginning at about 9:48 a.m. ET, to defend the U.S. strikes on Cuba earlier that day. He said Cuban leaders had spent decades \"funding and fueling anti-American movements and activities in our own country and around the world,\" adding: \"They spent a lot of money in a place called Minnesota trying to stir up trouble. A lot of money on Black Lives Matter trying to stir up trouble.\" The Independent reported that Trump did not provide any evidence supporting those claims. The Intercept wrote that there was no known evidence that Black Lives Matter receives funding from the Cuban government. The Minnesota Star Tribune reported that the White House had not responded to its request for more information, and that a July State Department report describing alleged Cuban influence over Black Lives Matter did not appear to claim that Cuba directly funded the movement or any Minnesota protests. Cicley Gay, chair of the Black Lives Matter Global Network Foundation, told The Intercept, \"I have seen no evidence to substantiate these allegations,\" and pointed to the foundation's publicly available tax filings. The Star Tribune reported that Black Lives Matter Minnesota said Trump made the statement \"with no evidence and no factual basis.\" It also reported that Minnesota Governor Tim Walz responded on social media, writing that \"first they called Minnesotans domestic terrorists, now they're calling us Cuban spies.\" (See 2026-12-28-01, 2026-12-28-02 and 2026-12-26-02.)",
+      "sources": [
+        {
+          "url": "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/",
+          "outlet": "The Intercept"
+        },
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests",
+          "outlet": "Al Jazeera"
+        },
+        {
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+          "outlet": "Rev"
+        },
+        {
+          "url": "https://www.cbsnews.com/minnesota/news/trump-cuba-strikes-minnesota-remark-klobuchar-mccollum-carlbom-johnson/",
+          "outlet": "CBS Minnesota"
+        },
+        {
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-strike-minnesota-black-lives-matter-b3109264.html",
+          "outlet": "The Independent"
+        },
+        {
+          "url": "https://triblive.com/news/world/black-lives-matter-group-responds-to-trump-claim-that-cuban-government-gave-money-to-the-movement/",
+          "outlet": "Associated Press (via TribLIVE)"
+        },
+        {
+          "url": "https://www.startribune.com/trump-alleges-cuban-regime-funds-black-lives-matter-in-minnesota/601956107",
+          "outlet": "Minnesota Star Tribune"
+        },
+        {
+          "url": "https://www.forth.news/lists/whpool/CiUKeDwdUuF9BH2EwKb9c",
+          "outlet": "White House Press Pool (via Forth)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-03",
       "date": "2026-12-28",
       "heading": "War, National Security, and Foreign Policy",
