@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2026-12-28-06",
+      "date": "2026-12-28",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "text": "Military.com reported on December 28, 2026, that the U.S. strike on Cuba brought to eight the number of countries where U.S. forces conducted or participated in military strikes in 2026. Based on its review of presidential notices to Congress, military announcements and officials' public statements, Military.com listed Venezuela, Syria, Iran, Ecuador, Iraq, Nigeria, Cuba and Somalia. Its headline described this as more than former President Barack Obama's peak of seven. Military.com cited a Council on Foreign Relations analysis documenting U.S. bombings in seven countries in 2016, Obama's last full year in office, and noted that seven was also reported in 2017, the first year of Trump's first term. Military.com included Ecuador because Trump reported to Congress that U.S. forces participated in a March strike with Ecuador's military, with the Ecuadorian government's consent. Human Rights Watch found that Ecuador's army carried out the aerial bombing, according to Military.com. Excluding Ecuador, Military.com said, would reduce the 2026 total to seven, matching 2016 and 2017. (See 2026-12-28-01, 2026-01-03-01, 2026-02-28-01 and 2026-03-07-03.)",
+      "sources": [
+        {
+          "url": "https://www.military.com/trump-ordered-strikes-in-8-countries-in-2026-more-than-obamas-peak-of-7",
+          "outlet": "Military.com"
+        },
+        {
+          "url": "https://www.cfr.org/articles/how-many-bombs-did-united-states-drop-2016",
+          "outlet": "Council on Foreign Relations"
+        },
+        {
+          "url": "https://www.smh.com.au/world/north-america/the-eight-countries-where-trump-has-ordered-military-strikes-this-year-20261229-p61p5l.html",
+          "outlet": "The Sydney Morning Herald"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-05",
       "date": "2026-12-28",
       "heading": "War, National Security, and Foreign Policy",
