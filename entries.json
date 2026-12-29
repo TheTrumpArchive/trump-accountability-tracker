@@ -96,6 +96,53 @@
   },
   "entries": [
     {
+      "id": "2026-12-28-08",
+      "date": "2026-12-28",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "text": "On December 28, 2026, the day of the U.S. strikes on Cuba, President Trump posted photos on Truth Social of what he presented as Cuban weapons. Early that morning, at 2:36 a.m. ET, Defense Secretary Pete Hegseth posted photos on X, one of which showed an orange-and-white flying-wing drone. Trump wrote on Truth Social that the images showed \"just some of the very powerful weapons in the Cuba buildup which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc.\" The New York Times reported that one of the pictured drones \"appeared to be a widely available Skywalker X8 or a copy of its design,\" which it said is sold by a Chinese model aircraft company for less than $200, according to a Times analysis and weapons experts. The Daily Beast reported that both Trump and Hegseth had shared an image of that drone. Fabian Hinz, a researcher at Conflict Armament Research, told the i Paper that an orange drone in a photo shared by Hegseth was probably a Skywalker X8 surveillance drone with no real effective armed capability. WIRED quoted Wim Zwijnenburg, a drone expert at the Dutch organization PAX, as saying the orange drone was likely an off-the-shelf Chinese drone, like the Skywalker X8 or a similar model, equipped for surveillance. The Skywalker X8 is a civilian foam aircraft used by hobbyists and for aerial photography and mapping; Porcupine RC listed an X8 kit without electronics for $162.59. The Times reported that most of the photographed drones were unarmed, while one seemed to carry an explosive payload. The experts the Times interviewed said the drones were mostly short- to medium-range reconnaissance systems that likely did not pose an immediate security risk to the United States. At a news conference that morning, Trump said that some of the weapons pictured were less sophisticated but that his administration had found more sophisticated weapons delivered from elsewhere, and that it had additional photos the public would never see. The Daily Beast reported that neither the Pentagon nor the White House immediately responded to its request for comment. (See 2026-12-28-01, 2026-12-28-02 and 2026-12-28-05.)",
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/world/article-us-cuba-strike-analysis-trump-claim-drones-threat/",
+          "outlet": "The New York Times via The Globe and Mail"
+        },
+        {
+          "url": "https://x.com/PeteHegseth/status/2137452676585775348",
+          "outlet": "Pete Hegseth on X"
+        },
+        {
+          "url": "https://inews.co.uk/news/what-cubas-drone-threat-looks-like-5012483",
+          "outlet": "i Paper"
+        },
+        {
+          "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+          "outlet": "WIRED"
+        },
+        {
+          "url": "https://www.thedailybeast.com/trump-humiliated-by-truth-about-cubas-bargain-bin-uav-drones/",
+          "outlet": "The Daily Beast"
+        },
+        {
+          "url": "https://www.suasnews.com/2026/12/us-strikes-havana-harbour-over-offensive-drone-programme-rubio-shows-decade-old-skywalker-x8/",
+          "outlet": "sUAS News"
+        },
+        {
+          "url": "https://www.porcupinerc.com/SkyWalker-2120mm-X8-FPV-RC-Plane-KIT-White-No-Electronics_p_82.html",
+          "outlet": "Porcupine RC"
+        },
+        {
+          "url": "http://skywalkermodel.com/en/76.html",
+          "outlet": "Skywalker"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-07",
       "date": "2026-12-28",
       "heading": "War, National Security, and Foreign Policy",
