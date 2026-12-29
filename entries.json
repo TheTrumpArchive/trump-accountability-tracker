@@ -140,6 +140,30 @@
       ]
     },
         {
+      "id": "2026-12-27-01",
+      "date": "2026-12-27",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat",
+        "Administration drama and dysfunction"
+      ],
+      "text": "On Sunday, Dec. 27, 2026, The New York Times reported that a secret study commissioned by the U.S. Air Force identified planning, targeting and communications failures in the initial stages of the war with Iran, which the report concluded would leave the United States vulnerable against a more capable adversary such as China. The roughly 80-page report, \"Lessons Learned from Operation Epic Fury,\" was commissioned by Air Combat Command and completed in late June by RAND Corporation analysts who embedded with the Air Force and interviewed dozens of its officers. The Times based its reporting on accounts from people with knowledge of the report's findings. RAND reviewed the first 40 days of the war, which began on Feb. 28. It found that military commanders had vastly underestimated the munitions needed for the bombing campaign ordered by President Trump. In less than six weeks, the Air Force used twice as many munitions as U.S. Central Command had forecast. RAND estimated that it would take five to 10 years to replenish offensive weapons to the level needed for a war with China, highlighting difficulties in quickly replacing Joint Air-to-Surface Standoff Missiles and some air-to-air missiles. The report said the Air Force entered the war without enough personnel to identify and vet targets or plan operations, and lacked adequate backup plans for unexpected problems. After U.S. forces bombed one Iranian missile base, the Air Force took two to three days to assess the damage; by then, Iran had begun using the base again. RAND also suggested that the Air Force had failed to learn lessons from earlier engagements, such as its 2025 air campaign against the Houthis in Yemen. Early in the war, Iran took down secure email and phone systems used by U.S. military personnel, and the Air Force had not pre-positioned enough of its alternative secure communications systems in the region, according to the report. During blackouts lasting up to 24 hours, officers used Signal and the military messaging platform ChatSurfer to relay targeting information. RAND described the communications breakdown as a contributing factor when Kuwaiti forces accidentally shot down three U.S. Air Force F-15E fighter jets two days into the war. The report referred only in passing to the Air Force's problems being worsened by \"micromanagement\" from the national command authority, a term the Times said typically refers to the president, the defense secretary or other top national security leaders. \"Current warfighting processes have shown we are unable to meet major combat operations,\" RAND wrote, according to people with knowledge of the report. RAND warned that without fixing the problems that emerged early in the campaign, the U.S. military \"will not be able to execute a China fight at the speed, scope and scale necessary for success.\" The Times said the findings contrasted with efforts by Trump and Defense Secretary Pete Hegseth to portray the war as a flawless campaign. The Trump administration declined to address the substance of the report. Chief Pentagon spokesperson Sean Parnell said U.S. forces in the Middle East had \"achieved historic success in fulfilling the president's military objectives,\" and White House spokesperson Anna Kelly said the military \"achieved all of the goals laid out during Operation Epic Fury.\" RAND said it had not provided the material to the Times and could not comment on its authenticity or contents. The Air Force declined to comment. (See 2026-12-09-09, 2026-08-30-02, 2026-03-01-09 and 2026-02-28-01.)",
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/27/nation/secret-report-air-force-unprepared-iran-war/",
+          "outlet": "The Boston Globe"
+        },
+        {
+          "url": "https://www.smh.com.au/world/north-america/iran-war-exposed-us-weaknesses-an-adversary-like-china-could-exploit-secret-military-report-finds-20261228-p61oxz.html",
+          "outlet": "The Sydney Morning Herald"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-01",
       "date": "2026-12-26",
       "heading": "Truth and Fitness",
