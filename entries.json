@@ -139,6 +139,37 @@
         }
       ]
     },
+        {
+      "id": "2026-12-26-01",
+      "date": "2026-12-26",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Unhinged and odd social media posts"
+      ],
+      "text": "On Saturday, Dec. 26, 2026, at 9:12 p.m. ET, President Trump posted a 15-second AI-generated video on Truth Social without a caption. The video showed a younger, slimmer version of Trump, wearing a navy suit and red tie, in place of former New York Giants wide receiver Odell Beckham Jr. making his famous one-handed touchdown catch. Beckham made the catch on a 43-yard pass from Eli Manning during the Giants' game against the Dallas Cowboys on Nov. 23, 2014. In the video, Trump leaps backward, catches the ball with one hand as Cowboys cornerback Brandon Carr grabs at him, and falls into the end zone. The Daily Beast reported that the video appeared to be based on footage of Beckham's catch and that its audio matched the original broadcast. The White House and the Pentagon did not immediately respond to the Daily Beast's requests for comment. (See 2026-10-14-01 and 2026-12-03-23.)",
+      "sources": [
+        {
+          "url": "https://truthsocial.com/@realDonaldTrump/117855848548247821",
+          "outlet": "Truth Social (Trump post)"
+        },
+        {
+          "url": "https://www.trumpstruth.org/statuses/44087",
+          "outlet": "Truth Social (via Trump's Truth archive)"
+        },
+        {
+          "url": "https://www.thedailybeast.com/donald-trump-80-shares-bizarre-ai-fantasy-as-cuba-tensions-mount",
+          "outlet": "The Daily Beast"
+        },
+        {
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-nfl-video-cuba-b3108845.html",
+          "outlet": "The Independent"
+        },
+        {
+          "url": "https://www.rawstory.com/trump-2678860089/",
+          "outlet": "Raw Story"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-02",
       "date": "2026-12-25",
