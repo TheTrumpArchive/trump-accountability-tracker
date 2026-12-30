@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-28",
+    "lastUpdated": "2026-12-29",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,38 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-21-12",
+      "date": "2026-12-21",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering",
+        "Health and science"
+      ],
+      "text": "On Monday, Dec. 21, 2026, NASA Administrator Jared Isaacman said the U.S. Space Force would be needed to provide security for any future permanent U.S. base on the moon, according to Stars and Stripes. Speaking during a discussion about the planned base at NASA's Johnson Space Center in Houston, he said, \"We're going to be looking toward our Space Force colleagues to look out for us and protect us.\" Al Jazeera and Reuters reported that he compared the Space Force's role to the U.S. Navy keeping \"sea lanes open to protect our interests,\" amid competition with China to build a lunar base. Stars and Stripes reported that no specific details were given about what form the protection might take. It also reported that initial work on a permanent base near the moon's south pole could begin as early as 2027. Futurism wrote about the remarks on Dec. 27, noting that NASA hopes to return to the lunar surface as soon as 2028. Futurism pointed to the Outer Space Treaty, which states that the moon is \"not subject to national appropriation by claim of sovereignty, by means of use or occupation, or by any other means.\" The Libertarian Institute noted that Article IV of the treaty reserves the moon and other celestial bodies \"exclusively for peaceful purposes\" and prohibits military bases on them, while allowing military personnel to carry out peaceful activities. (See 2026-12-24-06, 2026-09-06-04 and 2025-08-04-05.)",
+      "sources": [
+        {
+          "url": "https://www.stripes.com/branches/space_force/2026-12-21/nasa-lunar-missions-space-force-23826570.html",
+          "outlet": "Stars and Stripes"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets",
+          "outlet": "Al Jazeera"
+        },
+        {
+          "url": "https://futurism.com/space/nasa-moon-base-military-protection",
+          "outlet": "Futurism"
+        },
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+          "outlet": "NASA"
+        },
+        {
+          "url": "https://libertarianinstitute.org/news/nasa-chief-says-space-force-will-be-needed-to-protect-u-s-moon-base/",
+          "outlet": "Libertarian Institute"
+        }
+      ]
+    },
     {
       "id": "2026-12-28-08",
       "date": "2026-12-28",
