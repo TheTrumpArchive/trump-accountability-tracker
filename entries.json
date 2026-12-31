@@ -96,6 +96,33 @@
   },
   "entries": [
     {
+      "id": "2026-12-31-01",
+      "date": "2026-12-31",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "text": "On Thursday, Dec. 31, 2026, Reuters reported that analysts said President Trump's recent remarks describing Taiwan as part of China could embolden Beijing to increase pressure on Taiwan and potentially weaken Washington's ability to deter Chinese military activity. Patricia Kim, a senior fellow at the Brookings Institution, told Reuters: \"Chinese leaders have sought for decades to secure Washington's endorsement of Beijing's claims over Taiwan, and Trump appears to have handed Xi just that.\" Steve Tsang, director of the SOAS China Institute, cautioned that this did not mean Chinese aggression was imminent. \"Xi will decide on that based on a wide range of considerations, of which Trump's view is just one factor,\" he said. Bonnie Glaser of the German Marshall Fund told Reuters that Beijing was \"undoubtedly thrilled\" that Trump had adopted China's position, but said Chinese leaders knew Congress strongly supports Taiwan.\n\nReuters reported that China had stepped up military drills around Taiwan, including coast guard patrols east of the island and landing drills in a province facing it. In his New Year's Eve address that day, Chinese President Xi Jinping called on people in Taiwan to promote peaceful relations and \"reunification,\" striking a softer tone than in previous years, according to Reuters.\n\nStars and Stripes reported on Dec. 31 that several analysts told the publication Chinese leaders were unlikely to take Trump's Dec. 27 social media post alone as a green light to invade. Wen-Ti Sung, a nonresident fellow with the Atlantic Council's Global China Hub, described the post as \"music to Beijing's ears.\"\n\nThe same day, Taiwan's Cabinet spokeswoman Michelle Lee said the pending $14 billion U.S. arms package \"will go ahead,\" Focus Taiwan reported. Focus Taiwan reported that the package still awaits Trump's approval. Taiwan's Defense Ministry thanked Trump for signing the PORCUPINE Act on Dec. 30, a law intended to speed up future arms sales to Taiwan. A U.S. official told CNBC, in a report published Dec. 31, that U.S. policy on Taiwan was unchanged and that Washington opposed any unilateral change to the status quo. (See 2026-12-27-02, 2026-12-16-02 and 2026-05-15-01.)",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/china/trumps-taiwan-comments-become-backdrop-annual-speech-by-chinas-xi-2026-12-31/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-31/trump-taiwan-china-chips-23909499.html",
+          "outlet": "Stars and Stripes"
+        },
+        {
+          "url": "https://focustaiwan.tw/politics/202612310016",
+          "outlet": "Focus Taiwan"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+          "outlet": "CNBC"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-01",
       "date": "2026-12-30",
       "heading": "Immigration and ICE",
