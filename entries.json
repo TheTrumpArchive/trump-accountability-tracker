@@ -96,6 +96,69 @@
   },
   "entries": [
     {
+      "id": "2026-12-31-04",
+      "date": "2026-12-31",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "text": "On Thursday, Dec. 31, 2026, at 1:28 p.m. ET, President Trump posted a chart titled \"Military Deaths\" to Truth Social without accompanying text. The chart, which cited no sources, listed American Civil War, 650,000; World War II, 405,399; World War I, 116,516; Vietnam War, 58,220; Korean War, 36,574; American Revolutionary War, 25,000; War of 1812, 17,500; American-Mexican War, 13,283; Iraq War, 4,500; Philippine-American War, 4,200; Afghanistan War, 2,450; Spanish-American War, 2,446; and Gulf War, 383. Below those, it listed \"Iran Excursion,\" 18; \"Venezuela Operation,\" 0; and \"Cuba Attack,\" 0. Trump had posted earlier versions of the chart in December without the Cuba row.\n\nAt 2:19 p.m. ET the same day, Trump posted the chart again while denying a claim that he received \"graphic war pornography,\" which, according to Mediaite, Tucker Carlson had claimed Defense Secretary Pete Hegseth was supplying to him. Trump wrote: \"In referring to Iran, we’ve lost 18 people over a very long period of time, as opposed to hundreds of thousands of people being lost in other Wars, and I’ve won the Wars in both Venezuela and Iran. See chart attached.\"\n\nThe chart's Iran figure matches an earlier Pentagon count but is lower than more recent totals. In October, the Pentagon raised its official count from 18 to 21, adding noncombat deaths, The Washington Post reported, according to The Jerusalem Post. Hegseth had called the Post's earlier report that the official count was inaccurate \"a complete lie.\" On Dec. 23, Stars and Stripes reported, citing Pentagon figures, that 25 U.S. service members had died in connection with the Iran war: 11 in hostile action, 11 in nonhostile deaths, and three whose classifications were pending. Nearly 900 others were wounded in action, Stars and Stripes reported. On Dec. 31, The Washington Post repeated that 11 U.S. service members were killed in hostile action in 2026, all connected to the Iran war.\n\nThe chart does not list civilian deaths, deaths of foreign military personnel, or wounded service members. Quartz reported in November that the Human Rights Activists News Agency counted 3,636 people killed in Iran as of April 7, including 1,701 civilians. For the January operation in Venezuela, CBS News reported that the Trump administration said no U.S. service members were killed. Business Insider reported that seven U.S. troops were hurt. BBC reported that Cuba said 32 of its military and intelligence personnel were killed and that The New York Times, citing an unnamed Venezuelan official, reported a total death toll of 80. For the Dec. 28 strikes on Cuba, Military Times reported that all U.S. aircraft returned to their bases and that, according to Joint Chiefs Chairman Gen. Dan Caine, no shots were fired at U.S. aircraft or ships. Cuba's president said the strike injured one person.\n\nMost of the chart's historical figures correspond to standard or rounded counts of U.S. military deaths. The Defense Department's casualty database lists 4,417 deaths in Operation Iraqi Freedom, close to the chart's 4,500 for the Iraq War.\n\nIn July, after Trump posted a similar comparison of military deaths, Sen. Chris Van Hollen said Trump was \"downplaying\" the loss of American lives, and Sen. Chuck Schumer called the post \"beneath contempt,\" Newsweek reported. (See 2026-09-19-01, 2026-07-24-02, 2026-12-22-03, 2026-01-04-05 and 2026-12-28-01.)",
+      "sources": [
+        {
+          "url": "https://truthsocial.com/@realDonaldTrump/117882336072961049",
+          "outlet": "Truth Social"
+        },
+        {
+          "url": "https://truthsocial.com/@realDonaldTrump/117882536901441330",
+          "outlet": "Truth Social"
+        },
+        {
+          "url": "https://www.mediaite.com/politics/trump/trump-rips-tucker-carlsons-claim-that-hegseth-supplies-him-with-graphic-war-pornography-fake-news/",
+          "outlet": "Mediaite"
+        },
+        {
+          "url": "https://www.stripes.com/theaters/us/2026-12-23/remembering-fallen-combat-troops-23814913.html",
+          "outlet": "Stars and Stripes"
+        },
+        {
+          "url": "https://www.jpost.com/middle-east/iran-news/article-911252",
+          "outlet": "The Jerusalem Post"
+        },
+        {
+          "url": "https://qz.com/us-iran-war-numbers-deaths-costs",
+          "outlet": "Quartz"
+        },
+        {
+          "url": "https://www.cbsnews.com/video/no-us-service-members-killed-in-venezuela-operation-trump-says/",
+          "outlet": "CBS News"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cj9r0eyw0jno",
+          "outlet": "BBC"
+        },
+        {
+          "url": "https://www.businessinsider.com/us-troops-hurt-venezuela-raid-what-we-know-condition-2026-1",
+          "outlet": "Business Insider"
+        },
+        {
+          "url": "https://www.militarytimes.com/news/your-military/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
+          "outlet": "Military Times"
+        },
+        {
+          "url": "https://dcas.dmdc.osd.mil/dcas/conflictCasualties/oif/deathsAll",
+          "outlet": "Defense Casualty Analysis System"
+        },
+        {
+          "url": "https://www.newsweek.com/trump-accused-of-minimizing-iran-war-deaths-12226814",
+          "outlet": "Newsweek"
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-03",
       "date": "2026-12-31",
       "heading": "Government Dysfunction",
