@@ -122,6 +122,29 @@
         }
       ]
     },
+        {
+      "id": "2026-12-30-02",
+      "date": "2026-12-30",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy"
+      ],
+      "text": "On Wednesday, Dec. 30, 2026, during President Trump's second term, CNBC reported that U.S. restaurant bankruptcies reached a record high in 2026. At least 790 restaurants filed for bankruptcy protection as of Dec. 16, according to BankruptcyData, more than in any year since the platform began tracking filings in 2018. That was a 20% increase from the 656 filings in all of 2025. CNBC cited consumers dining out less frequently, rising costs and higher interest rates. Ben Schlafman, chief operating officer of BankruptcyData, told CNBC: \"Wages, food, rent and borrowing costs are up, and traffic is down.\" CNBC noted that a bankruptcy filing does not necessarily mean an operator's restaurants will close permanently. Separately, nearly 7,600 restaurant locations closed permanently across the U.S. in the first half of 2026, according to RestaurantData Research Center figures cited by CNBC.\n\nRestaurant Business reported on Dec. 21 that the war with Iran led to a spike in oil prices, raising fuel costs and damaging consumer confidence and industry traffic. It also cited the use of GLP-1 drugs, which hurt demand, and higher costs, especially for beef. TheStreet repeated the CNBC figures on Dec. 31. (See 2026-12-25-03, 2026-12-21-10 and 2026-10-12-02.)",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://restaurantbusinessonline.com/financing/bankruptcies-closures-shutdowns-dominated-tough-2026",
+          "outlet": "Restaurant Business"
+        },
+        {
+          "url": "https://www.thestreet.com/restaurants/record-number-of-restaurants-file-bankruptcy-as-major-chains-fall",
+          "outlet": "TheStreet"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-01",
       "date": "2026-12-30",
