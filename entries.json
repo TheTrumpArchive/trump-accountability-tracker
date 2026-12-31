@@ -96,6 +96,33 @@
   },
   "entries": [
     {
+      "id": "2026-12-31-03",
+      "date": "2026-12-31",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy"
+      ],
+      "text": "On Thursday, Dec. 31, 2026, the last trading day of the year, Reuters reported that the S&P 500 declined in each of the last four months of 2026 — September, October, November and December — for the first time since 1941. Reuters said it was the first such streak since the index was expanded to its current form in 1957.\n\nThe S&P 500 closed Thursday down 65.83 points, or 0.90%, at 7,265.61, its fourth straight daily loss, Reuters reported. Based on Yahoo Finance closing data, the index fell 5.04% in the fourth quarter, from 7,651.54 on Sept. 30. It was the index's first fourth-quarter decline since 2018, when it fell 13.97%. It closed December down 1.08%. For the full year, the S&P 500 gained 6.14%, its smallest annual gain since 2022, Reuters reported.\n\nReuters said much of Wall Street's concern in the latter part of the year surrounded the durability of the artificial intelligence boom. It also reported that the Federal Reserve raised interest rates twice in 2026 after the U.S.-Israeli war on Iran pushed oil prices well above $100 a barrel and increased inflation. On Dec. 31, oil prices surged after reports that President Trump was weighing a new round of attacks on Iran, sharply lifting Treasury yields, Reuters reported. NBC News reported that Trump's new tariff on refined copper also contributed to renewed fears of trade wars and inflation. USA Today listed military actions in Venezuela, Iran and Cuba, along with inflation and rising interest rates, among the year's setbacks for the market. (See 2026-12-30-06 and 2026-12-10-09.)",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+          "outlet": "Yahoo Finance"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/31/stock-market-performance-2026-sp500-nasdaq-nvidia/93440020007/",
+          "outlet": "USA Today"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-02",
       "date": "2026-12-31",
       "heading": "War, National Security, and Foreign Policy",
