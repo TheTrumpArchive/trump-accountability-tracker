@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2026-12-31-02",
+      "date": "2026-12-31",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "text": "On Thursday, Dec. 31, 2026, Reuters reported that U.S. intelligence assessments did not support President Trump's claim that Cuba was developing missiles capable of hitting the United States, according to three people familiar with the findings. Reuters reported that U.S. intelligence agencies \"have not determined that Cuba has a missile development program,\" citing the three people, who spoke on condition of anonymity. The sources also said the U.S. intelligence community had not determined that Cuba had been testing and producing missiles capable of hitting the U.S. mainland, and provided no further details.\n\nReuters reported that Trump said on Dec. 28, after ordering U.S. strikes in Havana, that the operation was meant to destroy a covert program building, developing and testing \"aerial drones, menacing missiles, and unmanned underwater attack systems.\" Reuters said photos released by Trump and top aides showed drones and a torpedo-shaped weapon, but no missiles. It also reported that the International Institute for Strategic Studies lists older Soviet-made missiles in Cuba's arsenal. Decker Eveleth, an expert at CNA, told Reuters he found no sites resembling missile production facilities in commercial satellite imagery. Some experts cautioned that classified intelligence and photos could reveal more advanced weapons, Reuters reported, and Reuters said it could not establish whether the administration had released all the photos it had of weapons it views as a threat.\n\nA CIA spokesperson told Reuters the agency had \"delivered exquisite intelligence in support of U.S. warfighters and contributed to the success\" of the attack on Cuba, but did not directly address whether Cuba had a missile development program. The White House did not respond to Reuters' request for comment. Cuba's ambassador to the United Nations, Ernesto Soberón Guzmán, wrote to Reuters that Cuba had not acquired or developed offensive weapons to attack U.S. territory and would not do so. (See 2026-12-28-01, 2026-12-28-02, 2026-12-28-08, 2026-12-29-03 and 2026-12-30-05.)",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/news/world/2026/12/31/us-intelligence-cuba-missiles/93435311007/",
+          "outlet": "Reuters via The Detroit News"
+        },
+        {
+          "url": "https://www.investing.com/news/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say-5108462",
+          "outlet": "Reuters via Investing.com"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-01",
       "date": "2026-12-31",
       "heading": "War, National Security, and Foreign Policy",
