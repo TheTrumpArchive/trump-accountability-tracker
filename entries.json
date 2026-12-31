@@ -96,6 +96,37 @@
   },
   "entries": [
     {
+      "id": "2026-12-30-01",
+      "date": "2026-12-30",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "text": "On December 30, 2026, White House border czar Tom Homan said on Newsmax’s National Report that Cubans ordered removed from the United States would be sent to other countries after Cuba suspended deportation flights from the U.S. Cuban Foreign Minister Bruno Rodríguez announced the suspension on December 28, hours after U.S. strikes on Havana, and also announced that Cuba was breaking diplomatic relations with the United States. Homan said: “If you’re an illegal alien from Cuba and you’re ordered removed from this country, we’re not gonna wait for Cuba to change their diplomatic stance with us right now.” He continued: “We’ll simply put them on a plane to Africa or South America.” Referring to people ordered removed by a judge, he said, “we’re going to remove them without apology.” He added that the U.S. had weekly deportation flights to Africa, South America, Europe and Asia. “We’ll simply put them on those planes, but they’re not going to stay here, so we’ll deport them some place else,” he said. (See 2026-12-28-01 and 2026-09-01-02.)",
+      "sources": [
+        {
+          "url": "https://www.mediaite.com/media/tv/white-house-border-czar-says-cuban-illegal-immigrants-will-be-put-on-a-plane-to-africa-if-cuba-refuses-to-take-them/",
+          "outlet": "Mediaite"
+        },
+        {
+          "url": "https://x.com/NEWSMAX/status/2138345689017151606",
+          "outlet": "Newsmax on X"
+        },
+        {
+          "url": "https://www.newsmax.com/newsmax-tv/tom-homan-border-cuba/2026/12/30/id/1281142",
+          "outlet": "Newsmax"
+        },
+        {
+          "url": "https://thehill.com/homenews/6308504-homan-third-country-cuban-deportations/",
+          "outlet": "The Hill"
+        },
+        {
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/cuba-deportation-tom-homan-border-czar-b3110339.html",
+          "outlet": "The Independent"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-03",
       "date": "2026-12-29",
       "heading": "War, National Security, and Foreign Policy",
