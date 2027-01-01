@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,46 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-30-08",
+      "date": "2026-12-30",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy",
+        "Incoherent remarks"
+      ],
+      "text": "On Wednesday, Dec. 30, 2026, President Trump vetoed S. 296, the Finish the Arkansas Valley Conduit Act. It was his second veto of such legislation; on Dec. 29, 2025, he vetoed a similar bill, H.R. 131. (See 2025-12-30-06.) The Arkansas Valley Conduit is a pipeline being built to carry water from Pueblo Reservoir to dozens of communities in southeastern Colorado along the Arkansas River, where some residents rely on groundwater contaminated with uranium. The bill, sponsored by Sen. Michael Bennet (D-Colo.), would have extended the repayment period from 50 to 100 years and eliminated interest payments. The Senate passed it by unanimous consent on Dec. 16, and the House passed it by voice vote on Dec. 21.\n\nIn his veto message to the Senate, Trump described the conduit as a \"failed project of the past\" and wrote: \"This has NOTHING to do with the State of Arkansas, which I love, and won in historic margins three times. I will not force American taxpayers to bear even more of the massive costs of a local water project, gone awry, in Colorado.\" He continued: \"For this, Colorado should be responsible, and would set a very bad precedent if they were not.\" He said eliminating interest payments would lead to other states not paying interest, potentially having \"a negative impact on the credit and credit rating of the United States.\" He said more than $278 million had already been spent and estimated the total cost at $1.3 billion. He wrote: \"Enough is enough. For the second time, I am vetoing an expensive and unfair Bill for this project.\" He described restoring fiscal sanity as his duty: \"It is my duty to end the massive cost of taxpayer handouts, and restore fiscal sanity, which is vital to economic growth of our Nation.\"\n\nBennet called it an \"incoherent veto\" and said the legislation \"adds nothing\" to the project's overall cost. He said he would reintroduce the bill when the new Congress begins. Sen. John Hickenlooper (D-Colo.) called the decision \"downright shameful.\" Rep. Jeff Hurd (R-Colo.) said he was \"deeply disappointed\" and planned to resume the effort in the next Congress. Former Rep. Lauren Boebert, who had backed the bill, called the veto \"a betrayal.\" As reported by the Denver Gazette, Colorado Gov. Jared Polis said: \"While today is a setback, the failure here isn’t the Arkansas Valley Conduit — it’s the White House.\" Polis said he hoped Congress would override Trump if he vetoed the bill a third time.\n\nTrump had also vetoed the Epstein Files Transparency Act II earlier in December 2026. (See 2026-12-17-01.)",
+      "sources": [
+        {
+          "url": "https://whitehouse.gov/wp-content/uploads/2026/12/2026_S.296Veto.pdf",
+          "outlet": "The White House"
+        },
+        {
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/296/all-actions",
+          "outlet": "Congress.gov"
+        },
+        {
+          "url": "https://www.bennet.senate.gov/2026/12/30/bennet-hickenlooper-hurd-boebert-statements-on-president-trumps-veto-of-the-finish-the-arkansas-valley-conduit-act/",
+          "outlet": "U.S. Senator Michael Bennet"
+        },
+        {
+          "url": "https://www.cpr.org/2026/12/30/trump-vetoes-arkansas-river-valley-water-conduit-bill-again/",
+          "outlet": "CPR News"
+        },
+        {
+          "url": "https://www.denvergazette.com/2026/12/30/trump-again-vetoes-boebert-bill-to-help-finance-colorado-water-project/",
+          "outlet": "Denver Gazette"
+        },
+        {
+          "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/",
+          "outlet": "The Hill"
+        },
+        {
+          "url": "https://www.western-water.com/2026/12/31/trump-again-vetoes-arkansas-valley-conduit-bill/",
+          "outlet": "Western Water"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-04",
       "date": "2026-12-31",
