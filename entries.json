@@ -95,6 +95,33 @@
     ]
   },
   "entries": [
+  {
+    "id": "2027-01-01-05",
+    "date": "2027-01-01",
+    "heading": "War, National Security, and Foreign Policy",
+    "tags": [
+      "Warmongering"
+    ],
+    "text": "On the evening of Friday, Jan. 1, 2027, the U.S. military dropped a GBU-43/B Massive Ordnance Air Blast bomb, known as the \"Mother of All Bombs\" or MOAB, on Iran during joint U.S.-Israeli strikes, according to U.S. officials who spoke to CNN, Axios and Air & Space Forces Magazine. A U.S. official told CNN that U.S. aircraft had dropped \"big bombs, including a MOAB.\" The bomb, the largest non-nuclear bomb in the U.S. arsenal, was dropped from a C-130 aircraft and aimed at an Islamic Revolutionary Guard Corps base, one U.S. official told Axios.\n\nAxios reported that it was the first time the military had used the bomb in a decade and that it was last used in Afghanistan against an Islamic State tunnel complex. CNN reported that President Trump authorized that earlier use in 2017. (See 2027-01-01-03.)",
+    "sources": [
+      {
+        "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-drops-mother-of-all-bombs-on-iran-f6Uq8UvmwOu44WoLO3Io",
+        "outlet": "The Wall Street Journal"
+      },
+      {
+        "url": "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
+        "outlet": "Axios"
+      },
+      {
+        "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes?post-id=cmydp4qr400013b6tov4nlemk&Date=20270102",
+        "outlet": "CNN"
+      },
+      {
+        "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/",
+        "outlet": "Air & Space Forces Magazine"
+      }
+    ]
+  },
     {
       "id": "2027-01-01-04",
       "date": "2027-01-01",
