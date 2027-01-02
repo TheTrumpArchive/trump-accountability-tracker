@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2027-01-01-02",
+      "date": "2027-01-01",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "text": "On Friday, Jan. 1, 2027, The Wall Street Journal reported that the Pentagon was moving offensive military equipment into place for a potential second round of strikes in Cuba if President Trump ordered one, according to U.S. officials. The preparations came four days after the Dec. 28 U.S. strikes on Cuba. Some officials cautioned that Trump had not made a final decision on ordering more strikes and wanted to give space for diplomacy, the Journal reported. Mediaite reported that officials could not specify which targets a second round of strikes would hit or when it would happen.\n\nThe Journal reported that the Trump administration had conveyed sweeping demands to Cuba's leaders since the Dec. 28 strikes and that its attempt to use those strikes to accelerate formal negotiations had so far faltered. According to the Journal, the Pentagon also directed Southern Command to \"refine short-term contingency plans\" in case Cuba retaliated against the U.S. base at Guantanamo Bay or U.S. assets in the region, and to prepare \"long-term contingency plans\" for the collapse of the Cuban government. Reuters, citing the Journal's report, said it could not immediately verify it. (See 2026-12-28-01.)",
+      "sources": [
+        {
+          "url": "https://www.wsj.com/politics/national-security/u-s-prepares-for-possible-second-round-of-cuba-strikes-renews-sweeping-demands-2532e965",
+          "outlet": "The Wall Street Journal"
+        },
+        {
+          "url": "https://www.thehindu.com/news/international/us-prepares-for-possible-second-round-of-strikes-in-cuba-wsj-reports/article71881530.ece",
+          "outlet": "Reuters via The Hindu"
+        },
+        {
+          "url": "https://www.mediaite.com/media/news/just-in-u-s-reportedly-moving-military-equipment-for-potential-round-two-of-strikes-on-cuba/",
+          "outlet": "Mediaite"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-01",
       "date": "2027-01-01",
       "heading": "Abuse of Power",
