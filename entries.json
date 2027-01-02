@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2027-01-01-03",
+      "date": "2027-01-01",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "text": "On the evening of Friday, Jan. 1, 2027, the U.S. and Israeli militaries conducted strikes against multiple targets in Iran, U.S. and Israeli officials said. Iranian state media reported strikes in Tehran, Qom, Isfahan, Karaj and several other cities, Axios reported. The Israeli military said the opening strikes targeted military commanders, missile launch sites and air defense systems in central and western Iran, according to the Associated Press. An Israeli official told Axios the operation was dubbed \"Operation True Alliance.\"\n\nPresident Trump wrote on Truth Social: \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era.\" He warned that if Iran retaliated with strikes on regional energy facilities, \"THEIR ENERGY, AND OTHER ELEMENTS OF THE IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED!\" U.S. Ambassador to Israel Mike Huckabee said embassy personnel had been notified that the U.S. and Israel had launched \"major combat operations\" against Iran and ordered staff to shelter in place, AP reported. Israel Defense Forces spokesperson Brig. Gen. Effie Defrin said the campaign aimed to degrade Iran's nuclear program and its efforts to develop non-conventional weapons. Reuters described the strikes as a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Iran's nuclear program.\n\nAfter the strikes began, the Israeli military reported detecting Iranian ballistic missiles launched toward Israel, and sirens sounded across Israel. Iran's state-run broadcaster said Iran had fired \"the first wave\" of missiles toward Israel, AP reported. (See 2026-12-30-06, 2026-11-17-03 and 2026-02-28-01.)",
+      "sources": [
+        {
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+          "outlet": "Associated Press via ABC News"
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-02",
       "date": "2027-01-01",
       "heading": "War, National Security, and Foreign Policy",
